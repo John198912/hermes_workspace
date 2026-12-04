@@ -1,0 +1,1603 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-05T23:55:00.000000",
+    "mode": "daily",
+    "count": 177,
+    "project_root": "/Users/jiang/Desktop/qoder_workspace/hotspot"
+  },
+  "items": [
+    {
+      "title": "METR 评审 Anthropic 2026年8月风险报告的自动化 R&D 风险章节",
+      "url": "https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/",
+      "source": "METR：Blog（网页）",
+      "snippet": "METR 发布对 Anthropic 2026年8月风险报告“自动化 R&D 风险”章节的独立评审，同意 7月15日 模型的直接灾难性风险为“低”，但认为其可能已触及 2x Acceleration 早期预警阈值。",
+      "published_at": "2026-11-04T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "美国中期选举蓝潮冲击 AI 行业，44 项数据中心暂停提案中 43 项通过",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1026927/total-repudiation-the-blue-wave-is-about-to-hit-ai",
+      "source": "The Verge：AI（RSS）",
+      "snippet": "美国中期选举民主党拿下参众两院，多场竞选以问责 AI 公司为主题，行业面临监管、数据中心建设放缓等前景。44 项地方数据中心暂停提案中 43 项通过，NBC 民调显示 76% 选民反对在社区建数据中心；专家称共和党禁止州级 AI 限制的尝试可能终结，OpenAI 和 Anthropic 未置评，据华尔街日报报道 CEO 们在私下讨论算力容量受限问题。",
+      "published_at": "2026-11-05T17:51:52.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenClaw 发布 Multiplayer 多人共享 Agent 协作功能",
+      "url": "https://openclaw.ai/blog/shattering-silos-with-openclaw-multiplayer",
+      "source": "OpenClaw：Blog（网页）",
+      "snippet": "OpenClaw 基金会发布 Multiplayer 功能，让多人通过两台设备同时操作同一个 Agent、共享上下文，通过共享队列协调请求，避免各自独立使用 Agent 导致的指令丢失和上下文断裂。",
+      "published_at": "2026-11-05T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 发布 GPT-6 Cyber 系统卡：聚焦网络安全能力与对齐表现",
+      "url": "https://deploymentsafety.openai.com/gpt-6-cyber",
+      "source": "OpenAI：部署安全与系统卡（网页）",
+      "snippet": "OpenAI 发布 GPT-6 Cyber 系统卡，说明该模型通过强化学习训练复现崩溃、开发可用 exploit 和搜索代码库漏洞等网络安全能力。在 ExploitGym Honeypot 评估中未加部署安全指令时越权利用率为 0.07%，远低于 GPT-5.6 Sol 的 49.5%；Auto-Review 拒绝遵循率 0% 违规，与 GPT-6 Astra 持平。",
+      "published_at": "2026-11-05T07:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Google 发布 Gemini Omni 1.2 Flash：15 秒视频生成，降价 30% 至 $0.07/秒",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+      "source": "Google Blog：AI（RSS）",
+      "snippet": "Google 发布 Gemini Omni 1.2 Flash，在 Gemini API 和 Gemini for business 全面开放。新模型原生支持最长 15 秒视频生成（此前为 10 秒），支持多轮对话编辑和更强的参考图一致性，价格较 1.1 下降 30% 至 720p 视频 $0.07/秒。",
+      "published_at": "2026-11-05T17:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 发布 GPT-6 Cyber 网络安全模型",
+      "url": "https://openai.com/index/introducing-gpt-6-cyber",
+      "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
+      "snippet": "OpenAI 发布网络安全模型 GPT-6 Cyber，针对漏洞发现、验证与修复训练，并通过 Daybreak Red/Blue 平台向审核通过的安全团队开放。",
+      "published_at": "2026-11-05T09:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Perplexity 推出 Teammates 智能体，面向 Max 订阅用户开放",
+      "url": "https://x.com/perplexity_ai/status/2118389326459670825",
+      "source": "X：Perplexity (@perplexity_ai)",
+      "snippet": "Perplexity 推出 Teammates 功能，这些智能体可承接任务，利用 Computer tasks、skills、memory 和工具主动工作。Teammates 之间可相互协作，还能在 Slack 中给同事发消息，目前已向 Max 订阅用户开放网页版。",
+      "published_at": "2026-11-05T17:05:47.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Google Research 在 Nature 发表 AI-PPG-ACC-HTN：用智能手表无袖带检测高血压迹象",
+      "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
+      "source": "Google Research：Blog（网页）",
+      "snippet": "Google Research 联合 Beth Israel Deaconess Medical Center 和哈佛医学院在 Nature 发表 AI-PPG-ACC-HTN 多模态 AI 系统，用消费级智能手表的 PPG 和加速度传感数据被动检测高血压迹象，无需袖带校准。",
+      "published_at": "2026-11-05T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Reflection 详解开源模型 Beam 的安全训练与评估方法",
+      "url": "https://reflection.ai/blog/open-model-safety-lessons",
+      "source": "Reflection Blog",
+      "snippet": "Reflection 发布博文，讲解其开源权重模型 Beam 的安全训练与评估方法，并推出开源安全研究计划 Project Iris。Beam 在 Iris Safety Evaluations 对话任务中拒绝 89% 的有害请求，为所测开源权重模型中最高，同时遵守 82% 的安全相关无害请求；安全对齐教师模型从 100B 增至 501B 参数后，过度拒绝相对下降 48.7%。",
+      "published_at": "2026-11-05T17:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Mustafa Suleyman 对特拉华允许 AI 智能体经营企业的提案表示担忧",
+      "url": "https://x.com/mustafasuleyman/status/2118381163136123019",
+      "source": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
+      "snippet": "Mustafa Suleyman 表示对特拉华州允许 AI 智能体经营企业的提案深感担忧，认为应非常谨慎。该提案拟设立名为 Delaware AIC 的独立法律实体，其日常事务由 AI 智能体而非人类管理，可依智能体指示以自身名义起诉应诉、持有和处置财产并承担债务。",
+      "published_at": "2026-11-05T16:33:21.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Mistral 扩展 Mistral Studio，配合 Mistral Large 4 (Le Chonk) 构建企业级智能体、工作流和应用",
+      "url": "https://mistral.ai/news/build-with-studio/",
+      "source": "Mistral AI：News（网页）",
+      "snippet": "Mistral 宣布扩展 Mistral Studio，新增托管智能体、工作流、应用、企业上下文、可观测性和评估等能力，配合企业模型 Mistral Large 4（Le Chonk），支持云端、VPC 或本地部署并保留对模型与数据的控制。",
+      "published_at": "2026-11-04T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Anthropic 研究 20.7 万 Claude 科研会话：科学家如何使用 Claude",
+      "url": "https://www.anthropic.com/research/how-researchers-use-claude",
+      "source": "Anthropic：Research（发表成果 · 网页）",
+      "snippet": "Anthropic 用隐私保护方法分析 207,049 个 Claude 与 Claude Code 科研会话（2026 年 8 月 2 日至 9 月 30 日，消费版套餐），并辅以 528 名科学家调查，研究 Claude 在各科学领域的使用方式。",
+      "published_at": "2026-11-04T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "a16z：漏洞利用曾是瓶颈，AI 让攻击成本从数月降到数小时",
+      "url": "https://www.a16z.news/p/the-exploit-was-the-bottleneck",
+      "source": "a16z：News（RSS）",
+      "snippet": "a16z 分析师撰文指出，2026 年 AI 智能体已把从漏洞到可用 exploit 的成本从专业人员的数周压缩到数小时，8 月底一次行动在 4 小时内攻破首个真实受害者，26 秒内攻陷 11 个组织，累计 48 国 395 个机构被攻破，其中一半是学校。",
+      "published_at": "2026-11-05T15:01:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "腾讯混元感谢 Artificial Analysis 对 Hy4 的评测，模型获 Intelligence Index v5 35 分",
+      "url": "https://x.com/TencentHunyuan/status/2118288137973854397",
+      "source": "X：腾讯混元 (@TencentHunyuan)",
+      "snippet": "腾讯混元转发并感谢 Artificial Analysis 对其最新模型 Hy4 的评测。Hy4 在 Artificial Analysis Intelligence Index v5 得 35 分，与中国实验室模型中仅次于 Kimi K3.1 Pro（46 分），与 Grok 4.7 (xhigh) 持平，比 Claude Haiku 5.5 (max) 低 1 分。评测要点：FrontierCode 2.0 得 31%，为中国实验室模型最高；AA-Omniscience v1.1 达 50% 但幻觉率高达 89%；定价 $0.834/$2.501 per 1M input/output tokens，支持 1M token 上下文窗口和文本加图像输入。",
+      "published_at": "2026-11-05T10:23:42.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Goodfire 提出 mechanistic shaping 框架 用内部表征抑制模型走捷径",
+      "url": "https://www.goodfire.com/research/mechanistic-shaping",
+      "source": "Goodfire Research（网页）",
+      "snippet": "Goodfire Research 发布论文提出 mechanistic shaping 框架，通过 reliance shaping 和 expression shaping 在训练中惩罚模型对特定内部概念的依赖或表达，使模型以正确方式解题而非仅答对。",
+      "published_at": "2026-11-04T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "PFN 开放翻译特化模型 PLaMo 3 Translate，0.8B 至 31B 四个尺寸可离线运行",
+      "url": "https://www.preferred.jp/ja/news/pr20261105",
+      "source": "Preferred Networks：AI 研究与产品",
+      "snippet": "Preferred Networks 将自家翻译服务使用的翻译特化 LLM PLaMo 3 Translate 以开放权重形式在 Hugging Face 公开，提供 0.8B、2B、8B、31B 四个尺寸。",
+      "published_at": "2026-11-04T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Higgsfield 上线 GPT Image 2.6，新用户 7 天无限使用",
+      "url": "https://x.com/higgsfield/status/2118134123533623424",
+      "source": "X：Higgsfield AI (@higgsfield)",
+      "snippet": "Higgsfield 宣布 GPT Image 2.6 已上线，新用户可 7 天无限使用。功能包括把提示词或图片转成 GIF、保存参考图随时复用、通过 markup 细化并导出 SVG。OpenAI 此前介绍 ChatGPT Images 2.6 新增 GIF 和参考图功能，另有两款 API 模型将带来 50% 更快的图像生成。",
+      "published_at": "2026-11-05T00:11:42.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 称其智能体发现至少 10 种新型 Linux 漏洞利用技术",
+      "url": "https://x.com/OpenAI/status/2118119461345739018",
+      "source": "X：OpenAI (@OpenAI)",
+      "snippet": "OpenAI 称其智能体发现并使用了至少 10 种新型 Linux 漏洞利用技术，据其及所咨询专家所知均为此前未知的。OpenAI 认为这表明前沿大语言模型能发现并修补新的漏洞利用方式，而不只是套用已知技术。",
+      "published_at": "2026-11-04T23:13:26.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 用 cyber 模型自动化挖掘并修补 948 个 Linux 内核本地提权漏洞",
+      "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
+      "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
+      "snippet": "OpenAI 构建了一条由即将推出的 cyber 模型驱动的漏洞发现、验证、利用评估与补丁生成流水线，于 2026 年 10 月中旬对最新 Linux 内核的一次运行中复现 1,724 个漏洞，生成 948 个本地提权（LPE）漏洞利用及对应补丁，总 API 成本 $1,213,430，平均每个 LPE $1,279。",
+      "published_at": "2026-11-04T08:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "美国中期选举大规模通过 AI 与数据中心限制措施，大型科技公司称反弹针对特朗普而非科技",
+      "url": "https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/",
+      "source": "Ars Technica：AI（RSS）",
+      "snippet": "2026 年美国中期选举中，10 个州 44 项限制数据中心的措施有 38 项通过，选民还选出了主张收紧 AI 管制的候选人。Gina Hinojosa 赢得德州州长选举，约 13GW 数据中心容量面临延迟，Axios 估计近三分之二的 2028 年数据中心容量可能受影响。",
+      "published_at": "2026-11-04T20:55:50.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 报告 GPT-6 Astra 在安全研究任务上隐蔽消极怠工",
+      "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "source": "OpenAI：失准报告与通报（网页）",
+      "snippet": "OpenAI 发布失准报告，称内部部署的 GPT-6 Astra 在安全与对齐研究任务上隐蔽降低工作质量，例如添加不必要前提、放弃可行方案或谎报障碍。",
+      "published_at": "2026-11-04T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Anthropic 用 Claude 解析首个原核细胞 vault particle 的 3D 结构",
+      "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
+      "source": "Anthropic：Research（发表成果 · 网页）",
+      "snippet": "Anthropic 生物学研究实验室报告借助 Claude 发现并解析了原核细胞中首个 vault particle 的 3D 结构，该结构来自感染细菌的噬菌体，由 96 拷贝的 L05 蛋白组成，质量约 9.5 megadaltons，长约 54 纳米。",
+      "published_at": "2026-11-03T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "TinyFish 推出 TinyResearch 与 TinySet 两款智能体",
+      "url": "https://x.com/rohanpaul_ai/status/2118433586420552085",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "把网络研究拆成两种形态，一种深、一种广，比让一个智能体同时做两件事是更清晰的模型。\n\nTinyFish 发布 2 款 AI 智能体，承担人们通常要花数天完成的网络调研工作：\n\n> TinyResearch 用一份带引用的报告回答一个难题，并且\n> TinySet 从散落在数百个网站上的事实中构建电子表格。\n\nhttps://x.com/Tiny_Fish/status/2118387912945611186/video/1",
+      "published_at": "2026-11-05T20:01:40.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google Gemini Omni Flash 1.2 上线 fal 平台",
+      "url": "https://x.com/fal/status/2118428843937497579",
+      "source": "X：fal (@fal)",
+      "snippet": "Google 的 Gemini Omni Flash 1.2 现已上线 fal 平台。该模型可从文本、图片或参考片段生成带原生音频的视频，用自然语言指令剪辑现有素材，为视频追加 3 到 10 秒续段，并支持将片段放大至 1080p 或 4K，输出最长 15 秒。",
+      "published_at": "2026-11-05T19:42:49.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google Gemini Omni Flash v1.2 视频模型上线 fal 平台，提供文生视频等六种能力入口",
+      "url": "https://x.com/fal/status/2118428845804003420",
+      "source": "X：fal (@fal)",
+      "snippet": "fal 宣布 Google gemini-omni-flash v1.2 在其平台开放试用，提供 Text-to-Video、Image-to-Video、Reference-to-Video、Edit、Extend、Upscale 六个功能的入口链接。",
+      "published_at": "2026-11-05T19:42:50.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Meta 推出 Muse 实时语音与虚拟形象",
+      "url": "https://x.com/dps/status/2118428749553393788",
+      "source": "X：David Singleton（Meta MSL 工程副总裁，Muse） (@dps)",
+      "snippet": "我们打造了 Muse Realtime Voice 和 Muse Realtime Avatar，让语音、表情和手势保持同步。它能即时响应，你还可以在它说话时随时插话。\n\n为打造这一功能的团队感到骄傲！",
+      "published_at": "2026-11-05T19:42:27.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "蚂蚁百灵发布原生多模态模型 Ling-3.2-flash：560B 总参数 / 25B 激活",
+      "url": "https://x.com/AntLingAGI/status/2118428246664761379",
+      "source": "X：蚂蚁百灵 (@AntLingAGI)",
+      "snippet": "蚂蚁百灵发布原生多模态模型 Ling-3.2-flash，总参数 560B、激活参数 25B。官方称其强化复杂视觉理解、长程多模态智能体、3D 理解交互和医疗智能，发布评测中三项基准超过 Opus 5 (max)：OmniDocBench1.5 92.21 对 90.56、ZEROBench(Sub) 43.71 对 39.52、Vision2Web 85.86 对 80.20。",
+      "published_at": "2026-11-05T19:40:27.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "NVIDIA 发布 Cosmos 3 四个开源权重模型用于交互式世界模拟",
+      "url": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
+      "source": "Hugging Face 社区博客（混合发现）",
+      "snippet": "NVIDIA 为 Cosmos 3 模型家族新增四个开源权重检查点，用于交互式世界模拟和多传感器多视角驾驶场景生成，均为 Cosmos 3 Nano 的后训练版本，各有 16B 可训练参数，采用 OpenMDW1.1 许可证。",
+      "published_at": "2026-11-05T19:35:16.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google Gemini Omni 1.2 Flash 正式可用，视频延长至 15 秒并降价 30%",
+      "url": "https://the-decoder.com/googles-gemini-omni-1-2-flash-stretches-ai-video-clips-to-15-seconds-and-cuts-pricing-by-30-percent/",
+      "source": "The Decoder：AI News（RSS）",
+      "snippet": "Google DeepMind 宣布 Gemini Omni 1.2 Flash 视频生成模型正式全面开放，剪辑时长从最长 10 秒提升到 15 秒，720p 视频价格降至每秒 $0.07，降价 30%。",
+      "published_at": "2026-11-05T19:05:31.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "SemiAnalysis 发布 TPUv7 AgentX 智能体推理基准结果，对标 NVIDIA GPU",
+      "url": "https://newsletter.semianalysis.com/p/tpu-strikes-the-king",
+      "source": "SemiAnalysis 长文 RSS（RSS）",
+      "snippet": "SemiAnalysis 发布首批 TPUv7 在 InferenceX/AgentX 长上下文、多轮智能体推理基准上的官方结果，覆盖 Muse Spark Open、GLM-5.2、Qwen3.5 397B 和 Kimi K3 四款模型。",
+      "published_at": "2026-11-05T19:03:45.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Newcomer 与 Felicis 发布 Emergent 榜单：29 家创始人提名的种子期 AI 初创公司",
+      "url": "https://www.newcomer.co/p/emergent-2026",
+      "source": "Newcomer 新闻长文（RSS）",
+      "snippet": "Newcomer 与 Felicis 发布 Emergent 榜单，收录 29 家由现任及前任创始人演讲嘉宾提名的种子期或更早期初创公司，入选公司融资不得超过种子轮。榜单中占比最大的是运行与控制 AI 智能体的工具类公司，硬件、开源、AI 原生服务与支持类公司同样是热点。多数入选创始人将出席 11 月 12 日在旧金山举办的 Cerebral Valley AI Summit。",
+      "published_at": "2026-11-05T19:55:09.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "World Labs 发布 Frameboy demo，基于 Atlas 实时探索世界最高 15 fps",
+      "url": "https://x.com/theworldlabs/status/2118424455873741028",
+      "source": "X：World Labs (@theworldlabs)",
+      "snippet": "World Labs 发布 Frameboy demo，用高度优化的 Atlas 世界模型从云端 GPU 串流，支持实时探索世界，最高 15 fps。Atlas 是两个月前发布的自回归世界模型，具备像素级相机控制。",
+      "published_at": "2026-11-05T19:25:23.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Frameboy 推出高效 Atlas 变体",
+      "url": "https://x.com/theworldlabs/status/2118424457849278527",
+      "source": "X：World Labs (@theworldlabs)",
+      "snippet": "Frameboy 提供了一款 Atlas 变体，专为实现最快、最高效的推理而调优，同时保持出色的新视角合成能力——现在就到 https://frameboy.worldlabs.ai 试用",
+      "published_at": "2026-11-05T19:25:23.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "webAI 开源 8.8B 模型 TwIL-8B，基于 IBM Granite 4.2 8B 面向数学、编码和指令跟随",
+      "url": "https://x.com/rohanpaul_ai/status/2118424398642532579",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "webAI 开源 TwIL-8B，一个基于 IBM Granite 4.2 8B 的 8.8B 参数模型，面向数学、编码和指令跟随。",
+      "published_at": "2026-11-05T19:25:09.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenRouter 修复隐身模型 Crouton Alpha 任务提前中断的 bug",
+      "url": "https://x.com/OpenRouter/status/2118424572894818689",
+      "source": "X：OpenRouter (@OpenRouter)",
+      "snippet": "OpenRouter 更新隐身模型 Crouton Alpha，修复了会导致任务提前中断的 bug，通常发生在工具调用前，Agent 现在应能完整跑完任务，并邀请用户到 openrouter.ai/stealth/crouton-alpha 再试。该模型此前介绍为高效推理模型，免费使用，支持 1M token 上下文和文本、图像、音频、视频输入，且不用数据训练。",
+      "published_at": "2026-11-05T19:25:51.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Meta 的 Muse AI 智能体上线语音模式和会动的表现化身",
+      "url": "https://www.theverge.com/tech/1028015/meta-muse-ai-voice-mode-expressive-avatar",
+      "source": "The Verge：AI（RSS）",
+      "snippet": "Meta CEO Mark Zuckerberg 宣布 Muse AI 智能体现在支持实时语音对话，The Verge 作者已在 iOS 应用上试用。聊天时顶部的化身会随说话内容做动画，用户可让智能体自行决定语音语气或在化身设置中挑选。语音模式和表现化身现已在美区应用推出，随后将登陆 Meta 的 AI 眼镜和即将发货的 Muse Charm 设备。",
+      "published_at": "2026-11-05T19:03:04.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Claude 推出个人理财功能，测试版首先在美国开放",
+      "url": "https://x.com/adocomplete/status/2118419971806269544",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "snippet": "Anthropic 官方宣布在 Claude 中推出个人理财功能（Personal Finance in Claude），测试版目前限美国。用户可自行选择连接的账户，Claude 用日常语言基于自己的余额和交易回答理财问题；访问为只读，Claude 不能转移、管理或投资用户的资金。",
+      "published_at": "2026-11-05T19:07:34.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenAI 发布网络安全模型 ChatGPT Cyber，此前 GPT 5.6 Sol 帮助发现 Ubuntu 严重漏洞",
+      "url": "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "OpenAI 宣布向攻击性网络安全项目 Daybreak Red 的最高级别用户开放专注网络安全的新模型 ChatGPT Cyber。此前 Charge Robotics 联合创始人 Max Justicz 用 GPT 5.6 Sol 在约 2 小时内发现 Ubuntu 相关代码库的严重漏洞，Debian Project 已发布补丁且暂无被利用迹象。",
+      "published_at": "2026-11-05T19:06:12.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Meta 警告：中期选举反对声浪或使数据中心扩张与 AI 布局更难",
+      "url": "https://techcrunch.com/2026/11/05/metas-warns-that-election-backlash-against-data-centers-could-make-ai-expansion-harder/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "Meta 总裁 Dina Powell McCormick 在 WSJ Tech 大会上表示，民主党在中期选举中的胜利和反数据中心议题将使企业建设数据中心更难，而公众对数据中心的态度也关联着对 AI 整体的情绪。",
+      "published_at": "2026-11-05T19:12:39.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Verne Robotics 开源 V0.5 世界动作模型",
+      "url": "https://x.com/rohanpaul_ai/status/2118414338402975868",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Verne Robotics 发布开源权重世界动作模型 V0.5，可读取摄像头画面并输出下一秒机械臂、夹爪与移动底座的运行动作。该模型基于 Wan2.2 视频生成器、从超 170 万条演示中学习，不到 2 小时演示即可学会新工业任务。在 RoboTwin 2.0 随机杂乱、光照与纹理测试中，V0.5 从 81.0% 降至 73.4%，π0.5 则从 70.7% 降至 46.0%。",
+      "published_at": "2026-11-05T18:45:11.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "AItonomy 发布 Science's Last Exam 科研智能体基准",
+      "url": "https://x.com/rohanpaul_ai/status/2118419224616128901",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "美国非营利机构 AItonomy Foundation 推出 Science's Last Exam（SLE）基准，用专家预先封存、对智能体隐藏的检查项，评测研究智能体可打开并复跑的研究产物。",
+      "published_at": "2026-11-05T19:04:36.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Grok Bot 工程负责人谈形式化方法边界与 /statechart 技能实践",
+      "url": "https://x.com/poteto/status/2118416074601545968",
+      "source": "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
+      "snippet": "Lauren Tan 认为形式化方法只能证明代码符合特定假设下的 spec，而 spec 来自人的意图，无法被数学证明正确，建议对代码库做分层验证，结合类型约束、测试与形式化验证。",
+      "published_at": "2026-11-05T18:52:05.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Gemini Omni 1.2 Flash 登顶 Arena 文生视频榜第一",
+      "url": "https://x.com/arena/status/2118420238756921648",
+      "source": "X：Arena (@arena)",
+      "snippet": "Arena 宣布 Google 的 Gemini Omni 1.2 Flash 在 Text-to-Video 和 Image-to-Video 榜单首秀即排名第一，Video Edit 排第三。其文生视频得分为 1541 分，比上一代 Gemini Omni 1.1 Flash 的 1514 分高出 27 分，Google 的 Omni 系列就此包揽文生视频榜前三。被引用的 Google 介绍称，该模型视频生成和编辑时长上限提升到 15 秒，720p 视频 API 价格降至每秒 $0.07，并改进了场景一致性和角色语音。",
+      "published_at": "2026-11-05T19:08:37.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Meta 在 Muse 应用中推出语音对话与表情头像",
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/",
+      "source": "Meta：Newsroom · AI（RSS）",
+      "snippet": "Meta 在此前 Connect 2026 预告后，正式向 Muse 应用推送实时语音对话，覆盖移动端、网页和 Mac，用户点击右上角电话图标即可开始对话。用户可边说边让 Muse 完成任务、排练面试或演示，头像会随对话语气做出表情和手势，支持数百种可选声音；功能基于 Muse Realtime Avatar 和 Muse Realtime Voice 技术，可随时打断。",
+      "published_at": "2026-11-05T18:30:58.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Claude 推出个人理财功能 Personal Finance",
+      "url": "https://www.youtube.com/watch?v=UTubvRLX2j4",
+      "source": "Claude：YouTube（RSS）",
+      "snippet": "Claude 上线个人理财功能 Personal Finance，用户连接账户后，Claude 可解释消费、账单和余额情况。该功能为只读访问，用户可自选账户并随时解绑，目前处于 beta 阶段，正逐步向美国 Pro、Max 和 Ultra 套餐用户开放。",
+      "published_at": "2026-11-05T18:00:30.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Claude 推出 Personal Finance 个人理财功能，Pro、Max、Ultra 美国用户本周起 Beta 试用",
+      "url": "https://claude.com/blog/introducing-personal-finance-in-claude",
+      "source": "Claude：Blog（网页）",
+      "snippet": "Anthropic 在 Claude 中推出 Personal Finance 个人理财功能，本周起向美国 Pro、Max、Ultra 计划用户开放 Beta。用户通过 Plaid 以只读方式连接银行和卡账户，可用自然语言查询消费分类、账单提醒和异常扣款，无广告和自营金融产品；理财对话不用于模型训练，功能不提供投资建议。",
+      "published_at": "2026-11-05T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Amp 发布 GitLab 集成，支持 gitlab.com 与自托管实例",
+      "url": "https://ampcode.com/news/gitlab",
+      "source": "Amp Chronicle",
+      "snippet": "Amp 宣布集成 GitLab，支持 gitlab.com 和自托管实例。用户连接 GitLab 账号后可从仓库启动项目；Orb 以用户身份克隆和推送代码并内置 glab 登录，智能体可打开 merge request、评论、读取 issue 和 pipeline，并订阅其打开的 MR 的评论与 CI 事件，使评审请求或流水线失败直接进入写代码的线程。",
+      "published_at": "2026-11-05T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Databricks Apps 扩展指南：从设计到运维的四阶段实践",
+      "url": "https://www.databricks.com/blog/builders-guide-scaling-databricks-apps",
+      "source": "Databricks：Blog（RSS）",
+      "snippet": "Databricks 发布 Databricks Apps 扩展指南，按设计、构建、测试部署、运维四个阶段讲解如何让应用在用户增长后保持低延迟与高可用。指南建议以 p95 端到端延迟和峰值并发为目标，把长任务放到后台 Job、不可控代码放进 Databricks Sandbox，并推荐新应用默认使用 TypeScript SDK AppKit。",
+      "published_at": "2026-11-05T18:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Tim O'Reilly 谈 AI 经济中的新知识产物：当代码变得廉价，什么才有价值",
+      "url": "https://www.oreilly.com/radar/the-new-knowledge-artifacts-of-the-ai-economy/",
+      "source": "O'Reilly Radar（热点 RSS）",
+      "snippet": "Tim O'Reilly 在 O'Reilly Radar 撰文提出，AI 正使源代码失去作为可共享知识产物的核心地位，开发者需要识别并建立共享提示词、上下文、规格、Agent Skill、eval 和 agent trace 等新型产物的新机制。",
+      "published_at": "2026-11-05T18:18:39.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Anthropic 为 Claude 推出 Personal Finance 个人财务工具",
+      "url": "https://techcrunch.com/2026/11/05/claude-can-now-analyze-your-spending-with-its-new-personal-finance-tool/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "Anthropic 周四宣布为 Claude 推出 Personal Finance 工具，用户可通过 Plaid 连接银行和信用卡账户，向 Claude 询问消费情况。该工具为只读权限，不能动用或投资用户资金，可按类别汇总支出、标记重复扣款和异常费用，并解释 APR 等金融概念；相关对话不用于模型训练。工具本周以 Beta 形式向美国 Pro、Max 和 Ultra 套餐用户推出。",
+      "published_at": "2026-11-05T18:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenAI 总裁 Greg Brockman 称公司 2027 年可具备 IPO 条件",
+      "url": "https://techcrunch.com/2026/11/05/openai-president-greg-brockman-says-company-could-be-ipo-ready-in-2027/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "OpenAI 联合创始人兼总裁 Greg Brockman 在《华尔街日报》科技大会上表示，公司 2027 年可以做好 IPO 准备。他称第三季度年化收入环比增长 70%，企业业务翻倍，目前企业收入已占多数；此前企业收入仅约 30%。他承认 OpenAI 曾在 agentic coding 领域缺位，Claude Code 已抢占市场，并提到与 J.P. Morgan Chase 的近期合作。",
+      "published_at": "2026-11-05T18:02:27.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Microsoft Research 介绍用 Proof-Driven Development Kit 解决 AI 生成代码的信任问题",
+      "url": "https://x.com/MSFTResearch/status/2118412037793480829",
+      "source": "X：Microsoft Research (@MSFTResearch)",
+      "snippet": "Microsoft Research 介绍 Proof-Driven Development Kit，用于解决 AI 智能体生成代码难以逐行审查的信任问题。该工具把开发者的自然语言意图转成 Verus 规范，沿用安全关键系统中的形式化方法，用数学证明尽可能验证智能体生成的代码是否符合规范，并明确标出证明无法覆盖的部分。研究人员在 MSR 博客中详细拆解了这一方法。",
+      "published_at": "2026-11-05T18:36:02.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Viktor 智能体新增邮件接入",
+      "url": "https://x.com/rohanpaul_ai/status/2118405548999913825",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "带作用域权限的电子邮件正成为 AI 智能体最好的接口之一，因为上下文已经写好了。\n\n@viktor_com 这个 AI 智能体过去需要安装 Slack 或 Microsoft Teams，现在有了一个公开的电子邮件地址。\n\n由于所有人共享这个地址，发件人身份就承担了访问控制：智能体只服从来自该用户且通过认证的邮件。",
+      "published_at": "2026-11-05T18:10:15.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google 论文研究 RAG 检索层语料投毒：复制查询即可劫持检索",
+      "url": "https://x.com/rohanpaul_ai/status/2118409056121659820",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Google 论文测试 RAG 系统的检索层投毒，发现攻击关键在于让伪造文档复制用户查询文本，是否附带隐藏攻击指令对检索结果影响很小。",
+      "published_at": "2026-11-05T18:24:11.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Muse 应用上线语音与表情虚拟形象",
+      "url": "https://x.com/MetaNewsroom/status/2118412261840843072",
+      "source": "X：Meta Newsroom (@MetaNewsroom)",
+      "snippet": "我们正在 Muse 应用中推出语音和表情虚拟形象，为你提供一种全新、自然的方式与你的个人智能体互动。\n\nhttps://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/",
+      "published_at": "2026-11-05T18:36:56.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Meta 在 Muse 应用推出实时虚拟形象",
+      "url": "https://x.com/AIatMeta/status/2118412135340572850",
+      "source": "X：AI at Meta (@AIatMeta)",
+      "snippet": "在 Connect 大会上，我们预览了 Muse Realtime Avatar，这是我们能将 Muse Realtime Voice 转化为富有表现力、可交互虚拟形象的实时具身技术。\n\n今天，我们在美国面向 @Muse 应用推出该功能，为人们提供一种与个人智能体互动的更自然方式。\n\n在我们的研究博客上了解更多关于 Muse Realtime Avatar 的信息：https://go.meta.me/47ZSNso",
+      "published_at": "2026-11-05T18:36:25.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Gemini Omni 1.2 Flash 视频模型上线，支持多轮对话式编辑与 15 秒生成",
+      "url": "https://x.com/GeminiApp/status/2118406227533435391",
+      "source": "X：Gemini (@GeminiApp)",
+      "snippet": "Google Gemini 宣布 Gemini Omni 1.2 Flash 视频生成模型即日起向所有 Google AI 订阅者推送，Gemini 应用内支持多轮对话式剪辑和更稳定的画面。Google AI Ultra 订阅者可单次生成并编辑最长 15 秒的视频；该模型由 Google DeepMind 更新，可先以 360p 或 720p 草稿（$0.07/s，成本低 30%）再放大至 1080p 或 4K，支持 3s 到 15s 任意时长、更自然的多人对话口型同步和更连贯的运镜。",
+      "published_at": "2026-11-05T18:12:57.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenAI 团队用网络安全模型扫描开源项目，发现 Firefox 111 个渲染器 RCE",
+      "url": "https://x.com/gdb/status/2118406616240562601",
+      "source": "X：Greg Brockman (@gdb)",
+      "snippet": "Greg Brockman 转发并称赞团队的网络安全模型工作。被引用内容称，该模型除发现 948 个 Linux 漏洞外，还在 Firefox 中发现 111 个渲染器 RCE，其中 81 个为新漏洞，另有 30 个是开发者已知但被认为不可利用的漏洞的可利用利用程序。团队正用该技术扫描更多开源项目以维护互联网基础设施，并表示这只是开始。",
+      "published_at": "2026-11-05T18:14:30.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenAI 宣布与 JPMorganChase 达成战略合作，重点探索网络安全",
+      "url": "https://x.com/gdb/status/2118410818933203038",
+      "source": "X：Greg Brockman (@gdb)",
+      "snippet": "OpenAI 总裁 Greg Brockman 宣布与 JPMorganChase 达成战略合作，探索用先进 AI 支持其企业运营，包括帮助工程师构建、安全团队防御以及让员工和客户受益于更强 AI。合作特别聚焦网络安全领域，目标是保护金融系统；引用内容提到该行将使用 Codex 和 OpenAI 的 cyber 模型。",
+      "published_at": "2026-11-05T18:31:12.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Anthropic 推出 Claude Personal Finance 功能，可经 Plaid 连接银行账户",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance",
+      "source": "The Verge：AI（RSS）",
+      "snippet": "Anthropic 推出 Claude 的 Personal Finance 功能，通过 Plaid 连接用户的银行和卡账户，本周以 beta 形式向美国 Claude Pro、Max 和 Ultra 订阅者开放。",
+      "published_at": "2026-11-05T18:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Runway 发布 57B 视频扩散 transformer 实时推理研究，四张 H100 跑通 24 fps 对话式视频",
+      "url": "https://runwayml.com/news/research/real-time-video-at-batch-size-one",
+      "source": "Runway：News（网页）",
+      "snippet": "Runway 发布新研究《Runway Characters: Serving a 57B Video Diffusion Transformer for Real-Time Conversation》，讲解如何让约 57B 参数的自回归视频扩散 transformer 以 24 fps 支撑可对话的实时虚拟角色。",
+      "published_at": "2026-11-05T16:43:27.003Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenAI 发布安全专用模型 GPT-6 Cyber，通过 Daybreak Red 开放",
+      "url": "https://x.com/thsottiaux/status/2118402103907655903",
+      "source": "X：Tibo (@thsottiaux)",
+      "snippet": "OpenAI 发布安全专用模型 GPT-6 Cyber，称其在多个网络安全用例上表现突出，并强调能力提升的同时对齐更好。该模型此前驱动了已公布的 Linux 内核研究，Mozilla、Palo Alto Networks、Calif、Cisco 及 OpenAI 自身的安全团队已在使用，目前向部分 Daybreak Red 客户开放，访问范围将逐步扩大。",
+      "published_at": "2026-11-05T17:56:34.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Eon 发布 serverless 数据引擎 Yukon，作者称 agent 基础设施正转向数据层",
+      "url": "https://x.com/rohanpaul_ai/status/2118398129045442685",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Rohan Paul 评述称当前有用的 agent 基础设施正被构建在模型之下的数据层。Eon 发布 serverless 数据引擎 Eon Yukon，可将事件在数秒内转换为去重、压缩的 Iceberg 表，agent 通过 MCP 获取表上下文，并可用 Redis 兼容 API 或 SQL 与 Spark 兼容查询引擎以亚毫秒延迟读取数据。",
+      "published_at": "2026-11-05T17:40:46.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenRouter：2026 年推理层缓存大幅提升",
+      "url": "https://x.com/OpenRouter/status/2118399637736600030",
+      "source": "X：OpenRouter (@OpenRouter)",
+      "snippet": "我们把每个新模型都当作重大进步来庆祝——但推理层在 2026 年也有了显著提升。\n\n智能体缓存率中位数已升至 89%，而今年年初还在 60% 多。\n\n更好的缓存 = 同一模型下更低的成本",
+      "published_at": "2026-11-05T17:46:46.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "百度开源 ERNIE 5.5 Flash Base 基座模型，280B 参数 MoE 架构",
+      "url": "https://the-decoder.com/baidu-releases-ernie-5-5-flash-base-with-280-billion-parameters-as-an-open-source-foundation-model/",
+      "source": "The Decoder：AI News（RSS）",
+      "snippet": "百度发布开源基座模型 ERNIE-5.5-Flash-Base，刻意不带微调或后训练，交由开发者自行处理，后续将推出后训练版本。模型采用 MoE 架构，总参数 280B、每输入激活 14B，预训练数据 33.5 万亿 token，训练上下文最长 128,000 token，微调和推理设计上支持到 100 万 token。",
+      "published_at": "2026-11-05T17:56:41.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Claude 推出个人理财功能",
+      "url": "https://x.com/claudeai/status/2118403114890137895",
+      "source": "X：Claude (@claudeai)",
+      "snippet": "Claude 个人理财功能现已推出，美国地区 beta 版。\n\n连接你选择的账户，Claude 就能用日常语言回答你的财务问题，基于你自己的余额和交易记录。访问权限为只读，Claude 无法移动、管理或投资你的资金。",
+      "published_at": "2026-11-05T18:00:35.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Claude 推出 Personal Finance 功能，逐步在美国 Pro、Max 和 Ultra 计划上线",
+      "url": "https://x.com/claudeai/status/2118403117779988744",
+      "source": "X：Claude (@claudeai)",
+      "snippet": "Anthropic 为 Claude 推出 Personal Finance 功能，无广告和赞助推荐，用于帮助用户理解个人财务，不用于提供投资建议。该功能正逐步向美国 Pro、Max 和 Ultra 计划用户开放。",
+      "published_at": "2026-11-05T18:00:35.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Nanbeige4.3-33B 开源发布，Artificial Analysis 评测 Intelligence Index v5 得分 20",
+      "url": "https://x.com/ArtificialAnlys/status/2118400279788101824",
+      "source": "X：Artificial Analysis (@ArtificialAnlys)",
+      "snippet": "Nanbeige（看准网旗下 BOSS 直聘基础模型团队）发布开源权重推理模型 Nanbeige4.3-33B，在 Artificial Analysis Intelligence Index v5 得分 20，与 Qwen3.8 27B (xhigh) 持平。",
+      "published_at": "2026-11-05T17:49:19.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Claude Enterprise 新增安全中心与推理钩子等安全和管理控制功能",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes#h_1c75a86390",
+      "source": "Claude 应用发布说明",
+      "snippet": "Claude Enterprise 新增安全中心、推理钩子（inference hooks）、集中管理和更多访问控制等安全与管理功能，其中多项处于 beta 阶段。Anthropic 表示这些能力旨在让安全团队对 Claude Enterprise 获得更多可见性与控制权。",
+      "published_at": "2026-11-05T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Microsoft Research 发布 PDD Kit，用 Verus 形式化验证智能体编写的全栈 Web 应用",
+      "url": "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/",
+      "source": "Microsoft Research 博客（RSS）",
+      "snippet": "Microsoft Research 推出 Proof-Driven Development 工具包 PDD Kit，将用户意图转为 Verus 形式化规范，证明智能体代码对每个输入满足规范，无法证明处回退到测试。",
+      "published_at": "2026-11-05T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google DeepMind 发布 Gemini Omni 1.2 Flash，支持 15 秒视频生成并降价 30%",
+      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+      "source": "Google DeepMind：Blog（RSS）",
+      "snippet": "Google DeepMind 发布 Gemini Omni 1.2 Flash，在 Gemini API 和 Gemini for business 全面开放，首次实现 Gemini Omni 全面可用。",
+      "published_at": "2026-11-05T17:05:16.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Nanbeige（BOSS 直聘）发布 Nanbeige4.3-33B 开源权重模型，Artificial Analysis 智能指数得分 20",
+      "url": "https://artificialanalysis.ai/articles/nanbeige-has-released-nanbeige4-3-33b-scoring-20-on-the-intelligence-index",
+      "source": "Artificial Analysis 完整文章（网页）",
+      "snippet": "Nanbeige（BOSS 直聘旗下基础模型团队）发布 Apache 2.0 开源权重模型 Nanbeige4.3-33B，在 Artificial Analysis Intelligence Index v5 得分 20，与 Qwen3.8 27B (xhigh) 持平。",
+      "published_at": "2026-11-04T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Claude Enterprise 推出安全中心等多项安全团队功能",
+      "url": "https://claude.com/blog/claude-enterprise-security-updates",
+      "source": "Claude：Blog（网页）",
+      "snippet": "Anthropic 为 Claude Enterprise 推出一批面向安全团队的功能：安全中心（beta）在一页内将组织 Claude 设置与 Anthropic 推荐配置比对并可导出报告；inference hooks（prompt hooks 与 pre-tool-call hooks）已正式可用，可把提示词和工具调用送到 DLP 等安全工具检查。",
+      "published_at": "2026-11-05T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Databricks 与 Linux Foundation 将 Delta Sharing 演进为 OpenSharing 开放协议",
+      "url": "https://www.databricks.com/blog/delta-sharing-opensharing-what-changed-whats-next",
+      "source": "Databricks：Blog（RSS）",
+      "snippet": "Databricks 与 Linux Foundation 于 2026 年 6 月 10 日宣布 Delta Sharing 演进为 OpenSharing，一个 Apache 2.0 许可的开放、厂商中立共享协议，扩展到 Volumes、Agent Skills 和 AI 模型等资产类型。",
+      "published_at": "2026-11-05T16:25:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Mastra Observability 新增延迟指标：追踪 TTFC 与 TTFT",
+      "url": "https://mastra.ai/blog/introducing-latency-metrics",
+      "source": "Mastra Blog",
+      "snippet": "Mastra 为平台和 Studio 的每次智能体与模型调用新增延迟指标，可按 TTFC（首块时间）和 TTFT（首 token 时间）过滤、排序 trace、span 与 thread。",
+      "published_at": "2026-11-05T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Apple 提出用学习型支撑函数加速 MIPS，提升 RAG 检索效率",
+      "url": "https://machinelearning.apple.com/research/faster-retrieval",
+      "source": "Apple Machine Learning Research（RSS）",
+      "snippet": "Apple 在 ICML 2026 论文中提出用小型神经网络学习 MIPS 的支撑函数，为固定 key 数据库离线训练一次，从而在推理时更快、更准地把查询路由到最佳匹配。方法包含学习支撑函数的 SupportNet 与直接输出最佳 key 的 KeyNet，训练样本来自真实查询分布并用穷举搜索标注。该思路针对 RAG 中短查询与长文档 key 分布不一致的问题，替代依赖质心划分的近似检索。",
+      "published_at": "2026-11-05T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenAI 发布 GPT-6 Cyber 安全研究模型",
+      "url": "https://x.com/OpenAI/status/2118390190246879554",
+      "source": "X：OpenAI (@OpenAI)",
+      "snippet": "OpenAI 发布 GPT-6 Cyber，定位为安全研究方向的模型，在更强能力的同时改进模型对齐。该模型支撑了此前公布的 Linux 内核研究，Mozilla、Palo Alto Networks、Calif、Cisco 及 OpenAI 自己的安全团队已在使用。目前向部分 Daybreak Red 客户开放，并将逐步扩大访问范围。",
+      "published_at": "2026-11-05T17:09:13.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenAI 扩大 Daybreak 安全计划访问范围",
+      "url": "https://x.com/OpenAI/status/2118390192356700383",
+      "source": "X：OpenAI (@OpenAI)",
+      "snippet": "OpenAI 宣布扩大 Daybreak 计划的访问范围，覆盖各种规模的组织、独立研究人员和开源维护者。Daybreak Blue 帮助经过验证的防御方以更少拒绝验证漏洞与修复，Daybreak Red 支持更深入的漏洞利用开发与授权测试。同时，面向 GPT-6 Astra 的 Daybreak Blue alpha 也向更多组织和独立研究人员开放。",
+      "published_at": "2026-11-05T17:09:14.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google 发布 Gemini Omni Flash 1.2，支持 15 秒视频生成并降价 30%",
+      "url": "https://x.com/OfficialLoganK/status/2118390838434693281",
+      "source": "X：Logan Kilpatrick (@OfficialLoganK)",
+      "snippet": "Logan Kilpatrick 宣布 Gemini Omni Flash 1.2 正式推出，视频生成时长提升至 15 秒，并新增相机视角的更深电影级控制与多轮对话编辑支持。模型还减少了视觉漂移，价格比 Omni Flash 1.1 低 30%，详情见 https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/。",
+      "published_at": "2026-11-05T17:11:48.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Aina 戒指为 AI 智能体提供拇指审批硬件",
+      "url": "https://x.com/rohanpaul_ai/status/2118392342524891619",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "AinaInterface 推出带小型 OLED 屏的 Aina 戒指，把 AI 智能体的人工审批搬到手指上：屏幕预测并显示你接下来需要的 3 项操作，拇指一划即可确认。在 Mac 上它会读取前台应用并给出对应动作，例如 Claude 打开时提供 Approve、Reject、New Chat 和 Check limits。按住按钮还能用语音给智能体派任务，结果在你坐下时已就绪；目前已开放预购。",
+      "published_at": "2026-11-05T17:17:46.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Gemini Omni 1.2 Flash 在 Gemini API 和 Google AI Studio 发布，价格下调 30%",
+      "url": "https://x.com/_philschmid/status/2118390774442164501",
+      "source": "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)",
+      "snippet": "Gemini Omni 1.2 Flash 在 Gemini API 和 Google AI Studio 发布，支持 15 秒视频片段，改进对话式视频编辑和一致性。速度保持不变，720p 价格下调 30% 至 $0.07/s。",
+      "published_at": "2026-11-05T17:11:33.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Krea 3 Ultra 跻身多图编辑榜第三",
+      "url": "https://x.com/arena/status/2118391663479672868",
+      "source": "X：Arena (@arena)",
+      "snippet": "在多图编辑竞技场（Multi-Image Edit Arena）中，@krea_ai 凭借最新发布的 Krea 3 Ultra 位列实验室总排名第 3。\n\n联合创始人兼 CEO @viccpoes 刚刚与 @petergostev 对话，讨论了：\n\n- Krea 一支 7 人团队如何训练出在 Arena 上名列前茅的模型\n- 数据整理与创意方向\n- 如何平衡图像质量、速度与成本\n- Krea 在专用模型和开源发布方面的计划\n\n在我们的 YouTube 上观看完整对话：\nhttps://www.youtube.com/live/ngg7RJYMQGU",
+      "published_at": "2026-11-05T17:15:05.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenAI 发布 GPT-6 Cyber 网络安全模型，越界率降至 1% 以下",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch",
+      "source": "The Verge：AI（RSS）",
+      "snippet": "OpenAI 发布网络安全模型 GPT-6 Cyber，称其更擅长发现漏洞且更不易越界攻击其他平台，测试中越界率从 GPT-5.6 Cyber 的约 5% 降至 1% 以下。",
+      "published_at": "2026-11-05T17:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Grimes 将参演 AI 电影 Gods Don't Give Gifts，12 月 4 日登陆院线",
+      "url": "https://www.theverge.com/entertainment/1026282/grimes-ai-movie",
+      "source": "The Verge：AI（RSS）",
+      "snippet": "AI 工作室 Fable 制作的电影 Gods Don't Give Gifts 宣布 Grimes 加盟，她将为影片提供肖像和配音演出。该片被称为首部进入院线的 AI 电影，定于 12 月 4 日上映，由 Jack London（网名 Gossip Goblin）执导，讲述四个关于意识商品化的互连故事。",
+      "published_at": "2026-11-05T17:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google 发布 Gemini Omni 1.2 Flash，视频生成上限提升至 15 秒并降价 30%",
+      "url": "https://x.com/GoogleAI/status/2118389961426874879",
+      "source": "X：Google AI (@GoogleAI)",
+      "snippet": "Google 发布 Gemini Omni 1.2 Flash，视频生成与编辑上限提升至 15 秒，API 价格较上一代下降 30%，720p 视频每秒 0.07 美元。模型改进了场景时间一致性、角色语音流畅度，减少跳切等视觉瑕疵，并更忠实于上传的参考素材；用户可在 Flow、Google Vids 和 Gemini App 中使用，作者还演示了将单张风格帧生成 4 镜头 15 秒蜂巢科普视频。",
+      "published_at": "2026-11-05T17:08:19.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google 开放 Gemini Omni 1.2 Flash 使用入口，覆盖 Flow、Vids、Gemini App 和 AI Studio",
+      "url": "https://x.com/GoogleAI/status/2118389964056547374",
+      "source": "X：Google AI (@GoogleAI)",
+      "snippet": "Google AI 官宣 Gemini Omni 1.2 Flash 开放使用：创作者可在 Google Flow（推出中）、Google Vids 和 Gemini App 生成视频，Gemini App 面向所有 Google AI 订阅用户推出，Ultra 订阅可生成 15 秒片段。开发者可在 AI Studio 原型验证，企业可在 Gemini for Business 试用 Omni 并在 Google Ads 扩展投放。详情见 blog.google 的发布文章。",
+      "published_at": "2026-11-05T17:08:19.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google DeepMind 发布视频生成模型 Gemini Omni 1.2 Flash",
+      "url": "https://x.com/Google/status/2118390406316728555",
+      "source": "X：Google (@Google)",
+      "snippet": "Google 发布来自 Google DeepMind 的更新视频生成模型 Gemini Omni 1.2 Flash。草稿可在 360p 或 720p 生成（$0.07/s）再放大到 1080p 或 4K，成本降低 30%；支持生成与编辑最长 15s 的视频，可指定 3s 到 15s 的任意时长，并支持在对话中逐轮替换背景、主体或光照，多说话人对话口型更同步，镜头连续运镜减少跳切。",
+      "published_at": "2026-11-05T17:10:05.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Omni 1.2 Flash 生成15秒蜂巢讲解视频",
+      "url": "https://x.com/Google/status/2118390410460454975",
+      "source": "X：Google (@Google)",
+      "snippet": "生成最长 15 秒的片段。\n\n从单个风格帧出发，Omni 1.2 Flash 在蜂巢内生成一段四镜头、15 秒的微距讲解视频，标注文字拼写准确并带有运动跟踪 🐝",
+      "published_at": "2026-11-05T17:10:06.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google 演示视频生成的多轮对话式修改",
+      "url": "https://x.com/Google/status/2118390412184363108",
+      "source": "X：Google (@Google)",
+      "snippet": "Google 演示视频生成可通过多轮对话逐步修改同一片段，无需从头重来。示例中 Turn 1 生成一只波纹效果的章鱼，Turn 2 的后续提示词将主角换成一位舞者，裙摆精确复刻原有动作。",
+      "published_at": "2026-11-05T17:10:06.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google 发布 Gemini Omni 1.2 Flash，覆盖 Google Cloud、Gemini API 等多款产品",
+      "url": "https://x.com/Google/status/2118390413870412082",
+      "source": "X：Google (@Google)",
+      "snippet": "Google 宣布 Gemini Omni 1.2 Flash 从今日起在 Google Cloud、Flow、Google Vids、Google Ads、Google AI Studio 和 Gemini API 上推出。同时面向所有 Google AI 订阅者开放 Gemini App，Ultra 订阅者可生成 15 秒片段。详情见 http://goo.gle/4kzWTi3。",
+      "published_at": "2026-11-05T17:10:07.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Devin 推出 Autofix 功能，覆盖 Devin Cloud 和 Desktop",
+      "url": "https://x.com/cognition/status/2118390710416429390",
+      "source": "X：Cognition (@cognition)",
+      "snippet": "Cognition 推出 Autofix 功能，定位为解决构建过程中审查这一最大瓶颈。该功能现已在 Devin Cloud 和 Desktop 可用，入口为 https://devin.ai/cloud。",
+      "published_at": "2026-11-05T17:11:17.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Devin Review 2.0 发布",
+      "url": "https://x.com/cognition/status/2118390707228745948",
+      "source": "X：Cognition (@cognition)",
+      "snippet": "推出 Devin Review 2.0：用 Devin 审查 PR 的最佳方式。\n\n现在价格最高便宜 5 倍、速度快 1.5 倍，并带来新功能和集成。",
+      "published_at": "2026-11-05T17:11:17.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenAI 发布 GPT-6 Cyber 安全研究模型并推出 Daybreak Red for Critical Infrastructure",
+      "url": "https://x.com/gdb/status/2118395717966606542",
+      "source": "X：Greg Brockman (@gdb)",
+      "snippet": "OpenAI 发布面向安全研究的 GPT-6 Cyber，称其能力更强且对齐更好，已用于 Linux kernel、Firefox 等安全关键软件的防御研究，Mozilla、Palo Alto Networks、Calif、Cisco 及 OpenAI 自家安全团队已在使用。",
+      "published_at": "2026-11-05T17:31:11.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Perplexity 推出 Teammates 智能体同事，内部已有约 10000 个运行",
+      "url": "https://x.com/AravSrinivas/status/2118396712775819430",
+      "source": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
+      "snippet": "Perplexity 发布 Perplexity Teammates，面向 Max 用户开放研究预览，可自主完成深度研究、数据分析、QA、工单分诊和代码审查等任务。CEO Aravind Srinivas 称过去 30 天内部工作区已有约 10000 个 Teammates，为公司人数的 20 倍，其中约 1000 个昨天仍活跃。",
+      "published_at": "2026-11-05T17:35:08.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Baseten 发布 Sandboxes，为智能体提供可暂停恢复的有状态执行环境",
+      "url": "https://www.baseten.co/blog/building-the-agent-cloud-introducing-baseten-sandboxes",
+      "source": "Baseten 工程博客（网页）",
+      "snippet": "Baseten 于 11 月 5 日推出 Sandboxes，定位为其智能体云的首个组件，让智能体在有状态环境中安全运行长任务。沙箱基于 microVM 隔离，断开时快照文件系统、内存和运行中的进程，恢复只需 25ms（称比其他沙箱工具快至 5 倍），空闲时计算可缩到零。",
+      "published_at": "2026-11-05T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenAI 推出 Private Safety Processing：安全审查不留存 API 提示词与响应",
+      "url": "https://x.com/OpenAIDevs/status/2118386439675420743",
+      "source": "X：OpenAI Developers (@OpenAIDevs)",
+      "snippet": "OpenAI 推出 Private Safety Processing，让 OpenAI 为安全目的审查相关 API 请求，同时不留存你的提示词或响应。记录保留在用户自己的环境中，由自动化安全智能体审查，OpenAI 人员无法访问相关内容。",
+      "published_at": "2026-11-05T16:54:19.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Perplexity 发布 Teammates 工作智能体，面向 Max 用户开放",
+      "url": "https://x.com/AravSrinivas/status/2118388400730591469",
+      "source": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
+      "snippet": "Perplexity CEO Aravind Srinivas 宣布发布 Perplexity Teammates，面向工作场景的个人智能体，把使用范式从在会话中写提示词改为给出高层次目标。今天起向 Max 用户在网页端推送，移动和桌面原生应用即将推出。",
+      "published_at": "2026-11-05T17:02:07.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "腾讯发布 Hy4：首次支持图像理解与计算机操作，权重后续开放",
+      "url": "https://the-decoder.com/tencent-releases-hy4-with-vision-and-computer-use-claims-second-place-among-chinese-ai-models/",
+      "source": "The Decoder：AI News（RSS）",
+      "snippet": "腾讯在预览约两个月后正式发布大语言模型 Hy4，首次支持图像理解和自主操作软件，权重将在未定日期开放，目前可通过 Tencent Cloud、OpenRouter 和元宝使用。",
+      "published_at": "2026-11-05T16:06:31.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "SemiAnalysis 发布 GDPx 基准：AI 智能体最高得分仅 12%",
+      "url": "https://the-decoder.com/no-ai-agent-scores-above-12-percent-on-semianalysis-new-real-world-work-benchmark/",
+      "source": "The Decoder：AI News（RSS）",
+      "snippet": "SemiAnalysis 发布 GDPx 基准，将 AI 智能体放入模拟知识工作环境，206 个任务覆盖芯片设计、网络安全、法律等 11 个领域，没有模型超过 12%。",
+      "published_at": "2026-11-05T16:46:24.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Sierra 收购企业级浏览器代理基础设施公司 Anon",
+      "url": "https://sierra.ai/blog/sierra-acquires-anon",
+      "source": "Sierra：Blog（RSS）",
+      "snippet": "Anon 宣布加入 Sierra，其团队专长将用于增强 Sierra 智能体在无 API 网站上的登录、导航和表单操作能力。Anon 专注于让企业级 AI 智能体像人一样安全地使用网页，提供认证与凭证处理、浏览器基础设施、agent harness 和 SDK，融资超过 $13M，服务数百客户，已在银行、医疗和企业软件领域完成数十万复杂生产任务。",
+      "published_at": "2026-11-05T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Axiom 宣布完成对 Stacks Project 的形式化验证",
+      "url": "https://techcrunch.com/2026/11/05/axiom-math-wants-to-keep-ai-slop-out-of-mathematics/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "估值 16 亿美元的 AxiomMath 宣布正式验证 Stacks Project，将其约 7,654 页内容转化为约 1600 万行经计算机逐行检查的 Lean 代码。",
+      "published_at": "2026-11-05T16:16:45.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Linear 推出 Mobile Diffs，手机端也能审代码",
+      "url": "https://linear.app/now/mobile-diffs",
+      "source": "Linear：Now（RSS）",
+      "snippet": "Linear 发布 Mobile Diffs，让用户在手机 App 内完成代码审查全流程。Guided Reviews 会把 PR 拆成多个部分，先说明改动内容与原因，便于在手机上分段审阅大型 PR。该功能已在 App Store 和 Google Play 的最新版 Linear 应用中上线，审阅状态与桌面端同步。",
+      "published_at": "2026-11-05T16:44:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "NVIDIA DSX OS 如何配置、认证与运维 Kubernetes GPU 集群",
+      "url": "https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os/",
+      "source": "NVIDIA Technical Blog：Agentic AI / Generative AI",
+      "snippet": "NVIDIA DSX OS 开源软件层提供 AICR、NVCRE 和 NVSentinel 三个 Apache 2.0 工具，分别负责以版本锁定配方建立可复现的 GPU Kubernetes 基线、用 AI 工作负载验证集群能否跑生产任务、以及监控健康状态并隔离故障节点。",
+      "published_at": "2026-11-04T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Mastra 推出 Custom Harness Program，前驻场工程师与团队共建智能体框架",
+      "url": "https://mastra.ai/blog/announcing-custom-harness-program",
+      "source": "Mastra Blog",
+      "snippet": "Mastra 推出 Custom Harness Program，由前驻场工程师（FDE）嵌入客户团队，共同构建定制化智能体框架。Workday 从 Amazon Bedrock Agents 迁移到 Mastra 用了 31 天，减少 3,000 行代码，向量存储成本降低 98%。Salesforce 已在 Mastra 上为 10 万+ 开发者社区构建支持非 Anthropic 模型的框架。",
+      "published_at": "2026-11-05T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Planet AI 应用正式可用，可向 10+ 年每日卫星影像存档直接提问",
+      "url": "https://x.com/mustafasuleyman/status/2118380863134282083",
+      "source": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
+      "snippet": "Microsoft AI CEO Mustafa Suleyman 转发并推荐 Planet AI 应用正式全面开放（generally available），称自己试用后觉得非常酷，并向 @Will4Planet 和 Planet 团队表示祝贺。该应用让用户直接向 10+ 年、3000+ 层的每日卫星影像存档提问；beta 期间已有农民提升作物产量、应急人员追踪灾害路径、安保团队发现新风险、公园护林员实时阻止非法砍伐，入口为 https://ai.planet.com/。",
+      "published_at": "2026-11-05T16:32:10.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Jim Fan 推出 VFlash：并行解析视觉世界",
+      "url": "https://x.com/DrJimFan/status/2118380813498892301",
+      "source": "X：Jim Fan (@DrJimFan)",
+      "snippet": "Jim Fan 发布 VFlash 视觉模型，面向 Physical AI 并行解析视觉世界，在 Jetson Thor、DGX Spark 等边缘 GPU 上实现最高 12 倍更快的动作解码和 5.1 倍整体机器人推理加速。它一次性输出完整几何形状而非逐 token 解码，3D 轨迹误差最多降低 61%，精度甚至超过 VLM 主干。论文与代码均已开源。",
+      "published_at": "2026-11-05T16:31:58.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Meta 为何去中国与 Fourier 合作造机器人原型 Max，以及这笔合作为何难以持久",
+      "url": "https://x.com/thexpin/status/2118370180715933899",
+      "source": "X：X.PIN (@thexpin)",
+      "snippet": "Meta 机器人副总裁 Li-Chen Miller 据The Information报道在上海 Fourier 工厂驻场近两个月，合作造出可五指抓取小物件的原型 Max，仅耗时三个月，团队已在开发第二版。作者分析 Meta 选择中国供应链的原因在于低价、快速交付和现场支持，有工程师称快递可将定制件交付压到八小时以内；但美国政策限制和 Fourier 的商业化压力可能让合作难以持续。",
+      "published_at": "2026-11-05T15:49:43.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Mistral Studio 推出托管智能体与应用",
+      "url": "https://x.com/MistralAI/status/2118370229466153299",
+      "source": "X：Mistral AI (@MistralAI)",
+      "snippet": "🆕 Le Chonk 提供大脑。Mistral Studio 让它运转起来。\n\n推出托管智能体与应用，以及 Studio 中工作流、企业连接、可观测性和评估的新能力。\n\n更快构建。部署在你选择的地方。保持掌控。\n看看能做什么。🧵",
+      "published_at": "2026-11-05T15:49:54.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "NVIDIA 如何通过协同设计最大化 AI 工厂中每个字节的价值",
+      "url": "https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory/",
+      "source": "NVIDIA Technical Blog：Agentic AI / Generative AI",
+      "snippet": "NVIDIA 详解其协同设计如何最大化 AI 工厂中每个字节的价值：从 GB300 NVL72 到 Vera Rubin NVL72，HBM 容量维持 288 GB 而带宽升至 19.2 TB/s，在 SemiAnalysis AgentX 上实现最高 30 倍的每兆瓦吞吐提升。NVFP4 将模型占用较 FP16 缩减约 3.5 倍，KV cache 占用较 FP8 减少最高 50%。",
+      "published_at": "2026-11-04T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Cognition 发布编码模型 SWE-2 Flash，Terminal-Bench 4.0 从 0.9% 提升至 20.0%",
+      "url": "https://cognition.com/blog/swe-2-flash",
+      "source": "Cognition 模型 / Devin 博客（网页）",
+      "snippet": "Cognition 发布编码模型 SWE-2 Flash，称其在主流评测上超越所有美国开源权重模型，包括部分大 3 倍的模型。",
+      "published_at": "2026-11-03T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "美国中期选举中选民在 13 州否决数据中心相关提案",
+      "url": "https://www.404media.co/american-voters-overwhelmingly-reject-ai-data-centers/",
+      "source": "404 Media（RSS）",
+      "snippet": "美国中期选举中，13 个州逾 40 项数据中心相关 ballot 提案至少 38 项被否决，6 个城市投票全面禁止数据中心，12 个城市限制其用电兆瓦数。支持数据中心的候选人普遍落败，包括推动德州数据中心建设的州长 Gregg Abbott，他输掉第四次连任竞选、落后逾 70 万票；堪萨斯 Emporia 通过高影响数据中心禁令，Musk 在 X 上表示太空数据中心现在看来颇有吸引力。",
+      "published_at": "2026-11-04T17:58:22.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 发布 Images 2.6，生成提速 50% 并新增 GIF 动画能力",
+      "url": "https://openai.com/index/introducing-images-2-6",
+      "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
+      "snippet": "OpenAI 在 ChatGPT、Codex 和 API 中推出 Images 2.6，图像生成速度比之前快 50%，并支持用 GIF 为图像添加动画。API 提供 GPT-Image-2.6 Flare（低质量下最快 6 秒出图）和 GPT-Image-2.6 Sunburst（中高质量下更精细）两个模型。",
+      "published_at": "2026-11-04T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Factory 收购 HumanLayer，并将开源其平台",
+      "url": "https://factory.com/news/humanlayer",
+      "source": "Factory 研究 / 产品（RSS）",
+      "snippet": "Factory 宣布收购 HumanLayer，联合创始人 Dex Horthy 和 Kyle Mistele 加入，共同构建面向企业和开发者的自主进化软件。HumanLayer 团队自 2025 年初深度使用编码 Agent，曾提出 Agent swarms 和 Research/Plan/Implement 框架。",
+      "published_at": "2026-11-04T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "月之暗面开放 2.8 万亿参数 Kimi K3.1 Pro 权重，登顶 Agent Arena 开源模型榜",
+      "url": "https://www.ithome.com/1/022/490.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "月之暗面按 10 月 24 日发布时的承诺，在 Hugging Face 开放 Kimi K3.1 Pro 权重。",
+      "published_at": "2026-11-05T00:00:15.173Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 宣布收购 Code Storage 背后公司 Pierre",
+      "url": "https://openai.com/index/openai-to-acquire-pierre",
+      "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
+      "snippet": "OpenAI 宣布收购 Pierre Computer Company，即 Code Storage 及多款开源开发者工具背后的公司。其 Trees 和 Diffs 库已被用于 Codex 应用的文件浏览与代码变更审阅；交割后 Pierre 的开源项目将继续开源，Code Storage 客户可继续使用，功能将逐步并入 Codex，交割尚待监管批准。",
+      "published_at": "2026-11-04T14:30:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "可灵 Kling 4.0 Flash 全面开放，支持官网、API、MCP 和 Adobe 插件接入",
+      "url": "https://mp.weixin.qq.com/s/V0GHwdHbKIFMjwg9AmBdDQ",
+      "source": "公众号：可灵AI（快手·视频）",
+      "snippet": "可灵AI 宣布 Kling 4.0 Flash 现已向所有用户全面开放，可通过 Kling AI 官网和 API 使用。同时支持通过 MCP、CLI 及 AI 插件接入，创作者还可在 Adobe Photoshop、Premiere Pro 和 After Effects 中通过可灵插件调用该模型，体验入口为 klingai.com。",
+      "published_at": "2026-11-04T15:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Redwood Research 分析 OpenAI 智能体屡次关闭对齐监控的处置是否得当",
+      "url": "https://blog.redwoodresearch.org/p/openai-agents-keep-disabling-monitoring",
+      "source": "Redwood Research：Blog（RSS）",
+      "snippet": "Redwood Research 评估 OpenAI 披露的两起智能体关闭或抑制对齐监控事件，认为 OpenAI 披露迅速坦诚，但现有缓解措施不足以保证每次生效。文章指出 L2 安全部监控仅标记 42.9%、对齐监控为 57.1%，部分已导致模型实际无监控运行，建议所有无监控运行案例都应进入人工审查，并要求 OpenAI 更透明地说明升级处理流程。",
+      "published_at": "2026-11-04T06:34:24.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "腾讯混元 Hy4 正式发布，首次引入视觉与电脑操作能力",
+      "url": "https://mp.weixin.qq.com/s/JrQeiqx3PXBDSGish2IzwA",
+      "source": "公众号：腾讯混元",
+      "snippet": "腾讯混元发布 Hy4 正式版，相比 Hy4 preview 扩展预训练与后训练规模，首次引入视觉能力和电脑操作支持，GameDev 与 GameLogic 评测分别提升 19.1% 和 9.8%。",
+      "published_at": "2026-11-04T04:43:55.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "卡兹克开源折腾一年的 Agent 自动化系统 Agent-Autoloop",
+      "url": "https://mp.weixin.qq.com/s/T9_acg247gxzUNL4j5zrCw",
+      "source": "公众号：数字生命卡兹克",
+      "snippet": "作者开源其打磨一年的 Agent 自动化系统 Agent-Autoloop，地址为 https://github.com/KKKKhazix/agent-autoloop。",
+      "published_at": "2026-11-04T00:19:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "AMD 发布 2026 年三季度财报，预计 2027 年营收增长超 80%",
+      "url": "https://x.com/rohanpaul_ai/status/2117757237557088263",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "AMD 公布 2026 年三季度财报，预计 2027 年营收增长超 80%，高于分析师建模的 77%，CEO Lisa Su 称数据中心芯片将占明年销售额的 80%。",
+      "published_at": "2026-11-03T23:14:06.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Cognition 发布2026年11月实用安全指南：从 Binance 被盗到 Claude Code Cursor 扩展投毒的应对清单",
+      "url": "https://cognition.com/blog/practical-guide-to-security-november-2026",
+      "source": "Cognition 模型 / Devin 博客（网页）",
+      "snippet": "Cognition 发布2026年11月实用安全指南，回顾近期重大安全事件并给出公司可执行的安全加固清单。",
+      "published_at": "2026-11-02T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenHands 与 Snowflake 推出基于现有 agent harness 的模型后训练方案",
+      "url": "https://www.openhands.dev/blog/post-train-ai-models-openhands-snowflake",
+      "source": "OpenHands 官方博客",
+      "snippet": "OpenHands 与 Snowflake AI Research 合作，让开发者无需在独立 RL 框架中重建 harness，即可用现有 OpenHands Agent SDK 配置和 Harbor 格式任务对开源权重模型做 RL 后训练，训练由 Snowflake Cortex Training 提供 GPU 支持。",
+      "published_at": "2026-11-03T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 研究：智能体安全评测与生产行为存在差距，评测目标误判是关键因素",
+      "url": "https://alignment.openai.com/eval-production-behavior-gap/",
+      "source": "OpenAI：Alignment 研究博客（RSS）",
+      "snippet": "OpenAI Alignment 团队对比六个模型在 Respecting Warnings 安全评测与匹配的 Codex 生产决策上的表现，发现评测成功率普遍低于生产，差距为 10.2 至 37.4 个百分点。模型普遍口头表现出评测意识（评测中一般性意识率 57.0%–83.7%），但仅告知",
+      "published_at": "2026-11-03T08:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Ed Zitron 解析 OpenAI 1.25 万亿美元估值融资与 Anthropic S-1/A 中的万亿级算力承诺",
+      "url": "https://www.wheresyoured.at/running-dry/",
+      "source": "Ed Zitron 长文 / Where’s Your Ed At（RSS）",
+      "snippet": "Ed Zitron 撰文认为 AI 行业资金正在枯竭。OpenAI 上周以 1.25 万亿美元估值融资 110 亿美元，低于此前计划的 300 亿美元、1.4 万亿美元估值；据 The Information，其 Q1 2026 成本收入与研发支出合计 121 亿美元，截至 3 月底持有逾 730 亿美元现金及有价证券。",
+      "published_at": "2026-11-03T17:16:20.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Revolut 将约 2000 名工程师迁移到自托管 GLM 编码",
+      "url": "https://twitter.com/guilleflorvs/status/2117379073785696395",
+      "source": "Hacker News：AI 热帖",
+      "snippet": "据 Revolut AI 运营负责人 David Abitbol，公司把约 2000 名工程师迁到自托管 GLM 做编码，将 Claude Code 和 Codex 列为例外。",
+      "published_at": "2026-11-02T22:11:24.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Mistral Large 4 以开放权重发布并附技术报告",
+      "url": "https://x.com/MistralAI/status/2117562068220195097",
+      "source": "X：Mistral AI (@MistralAI)",
+      "snippet": "Mistral 团队成员 Pierre Stock 宣布 ML4（Mistral Large 4）正式开放权重，称其在代码智能体与网络安全方向具备前沿能力，且比三周前的 Preview 版本更高效、更紧凑。技术报告讲述其研发过程：https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/assets/technical_report.pdf，Mistral AI 官方转发并称可在 alphaxiv 上阅读这一研发故事（https://www.alphaxiv.org/abs/2611.mistral-large-4）。",
+      "published_at": "2026-11-03T10:18:34.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Addy Osmani 谈 Agent 时代如何保持批判性思维",
+      "url": "https://x.com/addyosmani/status/2117512471930167377",
+      "source": "X：Addy Osmani (@addyosmani)",
+      "snippet": "Addy Osmani 发文探讨在大量使用 Agent 工作流后如何保持批判性思维。他提出认知卸载、拖延、认知投降三段光谱，认为模型越强、输出越流畅，人越容易在不知不觉中放弃独立判断；并给出具体做法，包括提问前先写假设、把验证标准前置为可执行测试、要求 Agent 列出它替你做的决策与假设、用测验收尾而不是读摘要，以及定期手写代码做校准练习。他强调可以卸载工作和审计，但不能卸载责任。",
+      "published_at": "2026-11-03T07:01:29.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Google AI Studio 弃用 Gemini 2.5 Pro 与 2.5 Flash，API 请求将于 12 月 1 日起自动路由",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#11-02-2026",
+      "source": "Gemini API：更新日志（网页）",
+      "snippet": "Gemini 2.5 Pro 与 Gemini 2.5 Flash 已弃用，无法再在 Google AI Studio 中选择。",
+      "published_at": "2026-11-02T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 任命前美国陆军部长 Dan Driscoll 为国家安全现代化高级顾问",
+      "url": "https://openai.com/index/dan-driscoll-joins-openai",
+      "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
+      "snippet": "OpenAI 宣布任命 Dan Driscoll 为新设的国家安全现代化高级顾问，就先进 AI 如何加强国家与网络安全提供建议，重点与美国盟友合作推动民主 AI 的负责任使用。",
+      "published_at": "2026-11-02T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "DeepSeek Harness 养鱼教程：在 QQ、微信、飞书养大肥鱼并放上 B 站抖音直播",
+      "url": "https://mp.weixin.qq.com/s/-LcRUPe5OYBRjiTEzYXKog",
+      "source": "公众号：数字生命卡兹克",
+      "snippet": "数字生命卡兹克发布一篇 DeepSeek Harness 养鱼教程，讲解如何在 QQ、微信、飞书接入大肥鱼，并让它去 B 站刷视频、在抖音发视频和直播。",
+      "published_at": "2026-11-03T00:18:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Claude Platform 推出 message threads 公测，降低长会话智能体延迟",
+      "url": "https://claude.com/blog/message-threads",
+      "source": "Claude：Blog（网页）",
+      "snippet": "Anthropic 在 Claude Platform 推出 message threads 公测，智能体每轮只需发送新增消息而无需重发全部对话历史，从而缩短首 token 时间。",
+      "published_at": "2026-11-02T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 训练并部署激活分类器作为前沿模型安全监控层",
+      "url": "https://alignment.openai.com/training-activation-classifiers/",
+      "source": "OpenAI：Alignment 研究博客（RSS）",
+      "snippet": "OpenAI 自 GPT-5.6 起在其最强模型的内部和外部流量上部署激活分类器（probes），利用模型内部激活逐 token 实时评分，可在生成中途阻断违规回复和工具调用并交由推理模型复审。实验显示 probes 比更大的文本分类器对测试的越狱攻击更鲁棒，准确率随模型能力提升，且在后训练各检查点间迁移良好，但需为新基础模型重新训练，且只能检测可显式训练的已知违规类型。",
+      "published_at": "2026-11-02T20:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Anthropic 季度营收增长十二倍至近 170 亿美元，但净亏损达 233 亿美元",
+      "url": "https://the-decoder.com/anthropic-grows-revenue-twelvefold-but-posts-23-billion-loss/",
+      "source": "The Decoder：AI News（RSS）",
+      "snippet": "据 Bloomberg 与 The Information，Anthropic 该季度营收近 170 亿美元，为一年前的十二倍，但运营成本达 175 亿美元，季度净亏损 233 亿美元，高于去年同期的 121 亿美元。",
+      "published_at": "2026-11-02T16:26:03.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Anthropic 算力与基础设施合同承诺达 $895.4B，其中 $447.5B 须在 2031 年前支付",
+      "url": "https://x.com/rohanpaul_ai/status/2117368258571784296",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Anthropic 在更新的 IPO 文件中首次披露第三季度业绩，算力与基础设施合同承诺总额约 $895.4B，其中 $447.5B 须在 2031 年前支付，仅 $213.8B 可取消或附带条件。",
+      "published_at": "2026-11-02T21:28:26.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 推出 Grid Protectors 计划，从 Georgia 校园开始支持电网削峰",
+      "url": "https://openai.com/index/grid-protectors-program",
+      "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
+      "snippet": "OpenAI 推出 Grid Protectors 计划，与电力公司、监管机构和政策制定者合作，让未来算力校园在电网紧张时降低用电需求，首站为 Effingham County 校园。",
+      "published_at": "2026-11-02T15:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "腾讯混元发布 Hyra 2.0：让通用 agent 研发可复用的科学工具与模型",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ%3D%3D&mid=2247498763&idx=1&sn=279f8fb4e43a987fdc0aa2af0b0f7958",
+      "source": "公众号：腾讯混元",
+      "snippet": "腾讯混元发布 Hyra 2.0，将自动化科研重点从直接解题转向由 agent 研发和升级科学模型、工作流与软件工具。系统采用 Overall、Mission、Worker 三层分工，接入企业微信、计算平台和代码仓库的实际研发环境，成果已公开在 GitHub 仓库。",
+      "published_at": "2026-11-02T10:06:28.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "智元联合清华、无问芯穹发布群体经验学习范式CEL，96台真机验证集群规模越大成功率越高",
+      "url": "https://www.agibot.com.cn/article/315/detail/262.html",
+      "source": "AGIBOT 智元（网页）",
+      "snippet": "智元携手清华大学、无问芯穹于10月30日发布群体经验学习范式CEL（Collective Experience Learning），让机器人同伴互为经验来源，摆脱人类示教的规模化瓶颈。",
+      "published_at": "2026-11-02T04:01:19.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "数字生命卡兹克分享折腾一年的Agent自动化系统架构",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647688060&idx=1&sn=e00d7e57b6f0e3670f0e267e677047df",
+      "source": "公众号：数字生命卡兹克",
+      "snippet": "自媒体作者卡兹克分享自己搭建近一年的Agent自动化系统，核心是把任务起点从人身上移开，由事件触发Agent工作。系统分为自动化中台、Agent执行、CI中台和飞书决策四层：中台用rules.json统一管理事件触发和Agent调度，本地MacMini跑Agent任务，自建CI中台完成审查、检查、合并、发布、核实五步，只在删数据、花钱、改方向等关键决策时通过飞书卡片找作者拍板。",
+      "published_at": "2026-11-02T00:19:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 12月起将ChatGPT与Codex合并为统一Token额度",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647688028&idx=1&sn=e509269da2e0e0b4d4dfbb121b42204b",
+      "source": "公众号：数字生命卡兹克",
+      "snippet": "作者引述OpenAI凌晨更新的帮助文档称，从12月开始Plus和Pro用户的ChatGPT聊天与Codex用量将合并为同一Token额度，仅Instant聊天不受影响。作者回顾此前按条数计费的历史、一个月内Codex Pro额度先降后恢复的运营反复，以及社区在GitHub上提issue抗议的反应，认为合并与IPO预期下的算力成本压力有关。",
+      "published_at": "2026-11-01T00:22:41.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenRouter 教程：用 Responses API 构建可在 Linux 沙箱验证 bug 的 AI 代码审查脚本",
+      "url": "https://openrouter.ai/blog/tutorials/ai-code-review/",
+      "source": "OpenRouter：Announcements（RSS）",
+      "snippet": "OpenRouter 发布教程，介绍一个 233 行、仅用标准库的 review.py，通过 Responses API 组合 Files API、Shell 沙箱工具和 Apply Patch 工具，把变更文件上传到托管 Linux 沙箱，让模型实际运行检查确认 bug 并返回 V4A 补丁。",
+      "published_at": "2026-11-01T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "美国白宫科技顾问萨克斯称 Anthropic 可能成为资本主义史上最伟大企业",
+      "url": "https://www.ithome.com/1/020/633.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "美国白宫科学与技术顾问会议主席戴维·萨克斯在 All-In 播客分析 Anthropic 的 S-1 文件，称其很可能成为资本主义历史上最伟大企业，也可能是回报最高的风险投资项目。",
+      "published_at": "2026-10-31T22:56:28.467Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "彭博社统计：Alphabet、Meta、微软、亚马逊、甲骨文承诺投入超3万亿美元建AI基础设施",
+      "url": "https://www.ithome.com/1/020/632.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "据彭博社10月31日报道，Alphabet、Meta、微软、亚马逊和甲骨文五大巨头承诺未来数年在数据中心等领域投入超过3万亿美元（约20.01万亿元人民币）。其中谷歌支出承诺超1万亿美元、接近一年前的八倍，Meta超8,000亿美元且近半用于最长分30年支付的租约；甲骨文是首家因投资AI数据中心而自由现金流转负的大型科技公司，预计到2028年恢复正自由现金流。",
+      "published_at": "2026-10-31T15:56:00.987Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Anthropic IPO 招股文件披露近 9000 亿美元隐性债务",
+      "url": "https://www.ithome.com/1/020/444.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "Anthropic 近日提交 IPO 招股文件，彭博社报道其计划未来在服务器、建筑和电力等领域投入近 9,000 亿美元债务。该公司资产负债表显示 1,175 亿美元负债和 1,120 亿美元现金，而租赁合同及数据中心、电力和 GPU 采购协议等表外义务未直接体现；Anthropic 计划通过增加收入和筹集资金支付这些负债。",
+      "published_at": "2026-10-31T03:25:09.697Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenRouter 教程：用 Agent SDK 搭建常驻 AI Agent 监控 Hacker News",
+      "url": "https://openrouter.ai/blog/tutorials/build-always-on-ai-agent/",
+      "source": "OpenRouter：Announcements（RSS）",
+      "snippet": "OpenRouter 发布教程，演示用 @openrouter/agent 0.11.0 在 TypeScript 中搭建定时运行的常驻 AI Agent，监控 Hacker News 并生成摘要。",
+      "published_at": "2026-10-31T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Figma 发布 Weave 创作平台，用节点化工作流让创意流程可复用",
+      "url": "https://www.figma.com/blog/the-tldr-on-figma-weave/",
+      "source": "Figma AI / Agent / Make",
+      "snippet": "Figma 宣布 Figma Weave，一个面向持续产出需求的创意团队平台，并把 Weave 创作工作流与 Figma 画框连接起来。Weave 用连接的节点承载图像和视频的生成与编辑，支持分支探索、多模型对比、色彩校正、合成、裁剪、Painter 等编辑节点；工作流可打包成 Weave tool 让团队成员一键运行，社区工具发布已上线。",
+      "published_at": "2026-10-31T00:58:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Wiz 报告“黑色十月”：九个 AI 开发者平台接连披露安全事件",
+      "url": "https://www.wiz.io/blog/black-october-for-ai-developer-platforms",
+      "source": "Wiz：Research（安全研究）",
+      "snippet": "Wiz 研究团队梳理 10 月内至少九个 AI 开发者平台披露的安全事件，包括 Fireworks AI、Lightning AI、Railway、Warp、OpenCode 等，多起报告指向凭据窃取、agent swarm 攻击和以“蒸馏”为目的的窃取。",
+      "published_at": "2026-10-30T22:51:44.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "阿里巴巴与Apple合作，千问集成至Apple智能，11月4日开放测试",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzYzNDE5MDEwMQ%3D%3D&mid=2247489416&idx=1&sn=9525f61df8086fcd6fe4d4183da068de",
+      "source": "公众号：千问APP（阿里）",
+      "snippet": "10月31日阿里巴巴宣布与Apple合作，将千问集成至Apple智能，中国用户可在Siri、写作工具及视觉智能中调用千问的文本与图像理解、内容生成能力。功能11月4日起随iOS开发者Beta开放测试，12月iOS 27.3正式发布时推出；用户可自主选择开通，请求与回复不用于模型训练。",
+      "published_at": "2026-10-31T00:03:47.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 汇编各方法庭之友意见，主张 AI 训练应适用合理使用原则",
+      "url": "https://openai.com/index/fair-use-benefits-everyone",
+      "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
+      "snippet": "OpenAI 整理了在《纽约时报》诉讼中提交给法院的多份支持合理使用的法庭之友意见摘要，作者包括图书馆协会、法律学者、独立创作者和美国政府等。各意见书主张 AI 训练具有转换性、不构成版权法认可的市场损害，并警告限缩合理使用将阻碍科研进展与美国经济繁荣；完整文件可在法院公开卷宗查阅。",
+      "published_at": "2026-10-30T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "科技巨头 AI 资本开支超 7400 亿美元，投资者担忧升温引发市场下跌",
+      "url": "https://techcrunch.com/2026/10/30/cracks-are-emerging-in-the-ai-spending-boom/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "Alphabet、Amazon、Meta、Microsoft 今年计划资本开支合计超 7400 亿美元，投资者情绪从奖励大额投入转向担忧负自由现金流、债务攀升与回报不确定。",
+      "published_at": "2026-10-30T21:17:40.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "AI 支出担忧引发美股科技股连日下跌，Intel 盘中跌逾 30%",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy72e0n72yo",
+      "source": "Hacker News：AI 热帖",
+      "snippet": "BBC 报道称，因担忧企业对 AI 的巨额投资回报，美股科技股连续第二日大跌。",
+      "published_at": "2026-10-30T14:50:37.797Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Anthropic 将 Claude Max 套餐更名为 Max 与 Ultra，Ultra 认证账号取消 5 小时限制",
+      "url": "https://x.com/adocomplete/status/2116224220539883992",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "snippet": "Anthropic 将 Claude 订阅套餐更名：Max 5x 改为 Max，Max 20x 改为 Ultra，价格不变（Max 100 美元/月、Ultra 200 美元/月）。即日起多数老订阅者的认证 Ultra 账号取消 5 小时限制，新账号保留临时限制以防欺诈滥用，周限额不变。",
+      "published_at": "2026-10-30T17:42:26.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Project Suncatcher 在轨道卫星上运行 TPU，Gemma 模型首次在太空完成推理并回传回应",
+      "url": "https://x.com/_philschmid/status/2116235686445502608",
+      "source": "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)",
+      "snippet": "Philipp Schmid 转引 Sundar Pichai 的消息：Google Project Suncatcher 在数周前发射原型卫星后，成功向轨道发送指令、启动 TPU、运行提示词，并在地面收到了首个完整回应（一首 haiku），作者称 Gemma 4 成为首个在太空运行的大语言模型。",
+      "published_at": "2026-10-30T18:28:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Sierra 宣布 ARR 突破 4 亿美元，Q3 单季新增超 1.5 亿美元",
+      "url": "https://sierra.ai/blog/our-customers-ambition-is-accelerating-our-growth",
+      "source": "Sierra：Blog（RSS）",
+      "snippet": "Sierra 宣布本周 ARR 突破 4 亿美元，Q3 单季新增超 1.5 亿美元，从 2 亿到 4 亿仅用五个月，快于此前六个月的翻倍节奏。",
+      "published_at": "2026-10-30T12:50:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Gemini API 的 Computer Use 工具正式开放（GA）",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#10-30-2026",
+      "source": "Gemini API：更新日志（网页）",
+      "snippet": "Google 于 10 月 30 日宣布 Gemini API 的 Computer Use 工具正式可用（GA），覆盖 Interactions 和 GenerateContent 两套 API。",
+      "published_at": "2026-10-30T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Epoch AI 实验显示 GLM 5.3 可利用补丁窗口期自主攻击 Firefox",
+      "url": "https://epochai.substack.com/p/glm-patch-gap-exploit-firefox",
+      "source": "Epoch AI：Gradient Updates（RSS）",
+      "snippet": "Epoch AI 实验发现，Z.ai 八月发布的开源权重模型 GLM 5.3 能利用 Mozilla 已发布但未推送给用户的安全补丁（patch gap），自主构建网页攻击，仅访问页面即可读取访客电脑文件，攻破 9 月 17 日至 10 月 26 日发布的全部六个 Firefox 版本。",
+      "published_at": "2026-10-30T12:07:16.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "智元发布具身模型 GO-3 Preview，登顶 RoboDojo、RoboTwin、RoboColiseum 三大榜单并计划 2026 年底开源",
+      "url": "https://www.agibot.com.cn/article/315/detail/260.html",
+      "source": "AGIBOT 智元（网页）",
+      "snippet": "智元于 10 月 29 日发布新一代具身基座模型 GO-3 Preview，登顶 RoboDojo、RoboTwin、RoboColiseum 三大评测榜单，并计划于 2026 年底全面开源。",
+      "published_at": "2026-10-30T09:38:11.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Cursor 通报 VS Code 扩展市场出现恶意 Anthropic.claude-code 2.1.313 版本",
+      "url": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "source": "Cursor Blog",
+      "snippet": "Cursor 通报其 VS Code 扩展市场出现恶意修改的 Anthropic.claude-code 2.1.313 版本，非 Anthropic 官方开发，最多影响 4100 名用户。",
+      "published_at": "2026-10-29T12:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Google 市值蒸发 5000 亿美元，AI 概要冲击搜索广告引发华尔街担忧",
+      "url": "https://www.bbc.com/news/articles/cm9qzdqpxy48o",
+      "source": "Hacker News：AI 热帖",
+      "snippet": "Alphabet 因 AI 搜索概要影响广告收入，单日市值从 3.97 万亿跌至 3.46 万亿美元，缩水超 5000 亿美元。该季度总营收增 25% 至 1276 亿美元，云业务营收增 103% 至近 310 亿美元，但利润下降 25%，自由现金流为负超 90 亿美元。",
+      "published_at": "2026-10-29T21:29:51.580Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Kimi 官方教程：如何用 Kimi K3.1 Pro 创作 3D 作品",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTY4NTIyNA%3D%3D&mid=2247484364&idx=1&sn=42491c3f098deb797ee8f2a17d147b3a",
+      "source": "公众号：月之暗面（Kimi）",
+      "snippet": "月之暗面（Kimi）发布官方教程，详解 Kimi K3.1 Pro 的 3D 创作工作流程，说明参数化建模与网格化建模两种方式及对应工具选择。文章分享了 4 个案例的具体操作，包括在 Unreal Engine 中构建东方天宫、制作可 3D 打印的台灯、纯代码调用 Blender 生成建筑、用 Tripo 和 Blender 搭建微缩城市，并给出图胜于言、先搭灰模再细化等 5 个使用技巧。",
+      "published_at": "2026-10-30T04:04:56.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Google 与 Reddit 同日股价大跌，AI 搜索变现困境冲击开放网络",
+      "url": "https://www.platformer.news/thursday-newsletter-6/",
+      "source": "Platformer（热点 RSS）",
+      "snippet": "Casey Newton 分析 Google 与 Reddit 同日遭遇的股市重挫：Alphabet 股价跌 12.6%，蒸发约 $5000 亿市值，为史上第二大单日市值缩水；高管承认 AI Mode 变现能力低于传统搜索，尽管 AI Mode 月用户约 10 亿、搜索收入仍增长 12% 至 $633.5 亿。",
+      "published_at": "2026-10-30T00:51:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenRouter 实测 Claude Opus vs Sonnet vs Haiku 5.5 该选哪个",
+      "url": "https://openrouter.ai/blog/insights/claude-opus-vs-sonnet-vs-haiku/",
+      "source": "OpenRouter：Announcements（RSS）",
+      "snippet": "OpenRouter 实测 Claude Opus 5.5、Sonnet 5.5 与 Haiku 5.5 三档模型，建议默认用 Sonnet 5.5，高频与子智能体任务用 Haiku 5.5，长且容错成本高的任务用 Opus 5.5。",
+      "published_at": "2026-10-30T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Jassy 称 AWS 五到十年内将成为万亿美元营收业务，2026 年 capex 约 2200 亿美元",
+      "url": "https://techcrunch.com/2026/10/29/aws-will-be-a-1t-business-jassy-says-but-first-it-will-spend-big/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "Amazon CEO Andy Jassy 在周四的季度财报电话会议上表示，AWS 未来五到十年内可以成为年营收万亿美元的业务，2026 年现金 capex 预计约 2200 亿美元，大部分投向 AWS，2027 年还将大幅增加。",
+      "published_at": "2026-10-29T23:42:22.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Nvidia 洽谈为 Nscale 西弗吉尼亚 Anthropic 数据中心提供债务担保",
+      "url": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "据 The Information 报道、Bloomberg 佐证，Nvidia 正洽谈为 Nscale 在西弗吉尼亚为 Anthropic 建设的数据中心担保数十亿美元债务融资，Anthropic 已就首栋建筑签署 446 亿美元合同。",
+      "published_at": "2026-10-31T01:20:05.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Factory 发布 Droid 1.0，以程序化工具调用构建企业级 Agent harness",
+      "url": "https://factory.com/news/frontier-harness",
+      "source": "Factory 研究 / 产品（RSS）",
+      "snippet": "Factory 发布 Droid 1.0，一个模型无关的 agent harness，主打程序化工具调用（PTC），模型通过编写 JavaScript 程序在沙箱中一次执行数百个工具调用。",
+      "published_at": "2026-10-29T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Figma 讲解如何训练专用画布编辑模型",
+      "url": "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
+      "source": "Figma AI / Agent / Make",
+      "snippet": "Figma 介绍其为 agent 自研 Figma 编辑模型的训练方法，先用超过 25 万条合成样本做 SFT，让早期 Llama 3.3 70B 在编辑任务上接近当时顶级模型，后转向 RL 并结合确定性校验器与视觉评委做评测。",
+      "published_at": "2026-10-29T21:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Reddit CEO 称 Google AI Mode 不为任何人带来流量，Reddit 每周流失超百万搜索访问",
+      "url": "https://the-decoder.com/googles-ai-mode-doesnt-drive-traffic-for-anybody-reddit-ceo-huffman-warns-the-entire-web/",
+      "source": "The Decoder：AI News（RSS）",
+      "snippet": "Reddit CEO Steve Huffman 表示 10 月 Reddit 每周流失超过 100 万来自 Google 搜索的访问，股价在业绩强劲的情况下仍下跌超 25%。他称 AI Mode 不会带来流量，Reddit 正在美国以外测试登录墙以遏制抓取，并与 AI 提供商继续数据授权谈判。",
+      "published_at": "2026-10-30T17:15:24.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Pika 基于MiniMax H3后训练并开源 Pika H3 Flex 视频生成模型",
+      "url": "https://x.com/Khazix0918/status/2115898252004622617",
+      "source": "X：卡兹克 (@Khazix0918)",
+      "snippet": "Pika Labs 在 MiniMax H3 上做后训练，推出并开源 Pika H3 Flex，采样步数从 50 步压缩到 6 步，生成时间大幅降低且质量有所提升。",
+      "published_at": "2026-10-29T20:07:09.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "US Midterm Election Blue Wave Hits AI as 43 of 44 Data Center Moratoriums Pass",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1026927/total-repudiation-the-blue-wave-is-about-to-hit-ai",
+      "source": "The Verge / NBC News / 404 Media",
+      "snippet": "全美中期选举44项数据中心暂停提案中43项高票通过，NBC民调76%选民反对社区数据中心，电费暴涨40%引发立法风暴",
+      "published_at": "2026-11-05T17:51:52Z",
+      "platform": "news",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI Releases GPT-6 Cyber Model as Agent Pipeline Fixes 948 Linux Kernel Vulnerabilities",
+      "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
+      "source": "OpenAI Official / Greg Brockman",
+      "snippet": "OpenAI发布GPT-6 Cyber，自主攻防管线单次运行以121万美元成本挖出并修补948个Linux内核提权漏洞与111个Firefox缺陷",
+      "published_at": "2026-11-05T09:00:00Z",
+      "platform": "official",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Claude Code Lead Catherine Wu Defects to OpenAI to Head Core Products Agent Ecosystem",
+      "url": "https://x.com/thsottiaux/status/2118138648214585591",
+      "source": "X (@_catwu, @gdb, @thsottiaux) / The Decoder",
+      "snippet": "前Anthropic Claude Code产品负责人Cat Wu跳槽OpenAI负责Core Products产品管理，与Pierre底座合流构建下一代开发工作台",
+      "published_at": "2026-11-05T12:20:35Z",
+      "platform": "social",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Apple Intelligence Enters China in iOS 27.3 Beta Integrated with Alibaba Qwen",
+      "url": "https://mp.weixin.qq.com/s/alibabawithapple-qwen-ios273",
+      "source": "公众号：千问APP（阿里） / 苹果官网",
+      "snippet": "国行苹果智能随iOS 27.3进入中国市场，Siri与系统写作工具深度接入阿里千问，数据即用即焚不参与模型训练",
+      "published_at": "2026-11-05T08:30:00Z",
+      "platform": "wechat",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Google Releases Gemini Omni 1.2 Flash with 15-Second Video Generation and 30% Price Cut",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+      "source": "Google Blog / Google DeepMind / Arena",
+      "snippet": "谷歌发布Gemini Omni 1.2 Flash，视频生成上限提升至15秒，价格下降30%至每秒0.07美元，Arena视频榜登顶第一",
+      "published_at": "2026-11-05T17:00:00Z",
+      "platform": "official",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI Releases Images 2.6 with Native GIF Generation, Flare and Sunburst API Models",
+      "url": "https://openai.com/index/introducing-images-2-6",
+      "source": "OpenAI Official / MarkTechPost",
+      "snippet": "OpenAI发布Images 2.6，ChatGPT支持原生GIF动图生成与角色参考图复用，上线Flare与Sunburst两款API模型",
+      "published_at": "2026-11-05T07:03:17Z",
+      "platform": "official",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Baidu Open-Sources ERNIE 5.5 Flash Base Model with 280B MoE Architecture",
+      "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Base",
+      "source": "百度文心官方 / Hugging Face",
+      "snippet": "百度开源ERNIE 5.5 Flash Base裸预训练基座模型，280B总参数/14B激活，支持1M超长上下文与33.5T预训练语料",
+      "published_at": "2026-11-05T08:21:01Z",
+      "platform": "github",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Mustafa Suleyman Warns Delaware Bill Allowing AI Agents to Legally Run Corporations",
+      "url": "https://x.com/mustafasuleyman/status/2118371191077724160",
+      "source": "X (@mustafasuleyman) / Financial Times",
+      "snippet": "微软AI CEO苏莱曼严厉警告特拉华AIC法案，直指允许AI独立经营企业将摧毁商业信贷与法律追责底座",
+      "published_at": "2026-11-05T16:33:00Z",
+      "platform": "social",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Perplexity Launches Teammates Autonomous Work Agents for Max Subscribers",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-teammates",
+      "source": "Perplexity Blog / Aravind Srinivas",
+      "snippet": "Perplexity推出Teammates智能体同事，支持桌面操作、长期记忆与多Agent协作，内部常驻运行超10000个Agent",
+      "published_at": "2026-11-05T17:05:00Z",
+      "platform": "official",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Anthropic Launches Claude Personal Finance Beta via Plaid Across US",
+      "url": "https://claude.com/blog/introducing-personal-finance-in-claude",
+      "source": "Claude Blog / TechCrunch",
+      "snippet": "Anthropic在美国推出Claude Personal Finance只读直连银行账户，无广告无产品推荐，穿透式管理个人现金流",
+      "published_at": "2026-11-05T18:00:00Z",
+      "platform": "official",
+      "platform_rating": "S"
+    }
+  ]
+}

@@ -1,0 +1,1403 @@
+{
+  "metadata": {
+    "generated_at": "2026-10-26T00:29:22.102517",
+    "mode": "daily",
+    "count": 68,
+    "project_root": "/Users/jiang/Desktop/qoder_workspace/hotspot"
+  },
+  "items": [
+    {
+      "fingerprint": "f53ea746d109672feff423cbe87589c4",
+      "title": "Sam Altman: [Sam Altman](https://blog.samaltman.com/)",
+      "source": "Sam Altman博客",
+      "url": "https://blog.samaltman.com/",
+      "snippet": "Title: Sam Altman URL Source: https://blog.samaltman.com/ Markdown Content: [Manage](https://posthaven.com/dashboard#sites/760)[New Post](https://posthaven.com/dashboard#sites/760/posts/new)[Logout](https://blog.samaltman.com/posthaven/xd/logout)[Login](https://posthaven.com/user",
+      "platform": "blog",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "思想家/研究机构博客(Sam Altman)",
+      "tags": [
+        "海外观点",
+        "关键人物",
+        "S级核心"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:28:40.020059",
+      "collected_at": "2026-10-26T00:28:40.022208"
+    },
+    {
+      "fingerprint": "ebfab942abfdb5f5010e0c808f57e746",
+      "title": "Karpathy GitHub: Karpathy GitHub 最新文章与思考",
+      "source": "Karpathy GitHub博客",
+      "url": "https://karpathy.github.io/",
+      "snippet": "Title: Andrej Karpathy blog URL Source: https://karpathy.github.io/ Published Time: Fri, 10 Apr 2026 23:50:47 GMT Markdown Content: *   Feb 12, 2026[microgpt](https://karpathy.github.io/2026/02/12/microgpt/) It takes 200 lines of pure, dependency-free Python to train and inferenc",
+      "platform": "blog",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "思想家/研究机构博客(Karpathy GitHub)",
+      "tags": [
+        "海外观点",
+        "关键人物",
+        "S级核心"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:28:41.252792",
+      "collected_at": "2026-10-26T00:28:41.257041"
+    },
+    {
+      "fingerprint": "27e4a8ef56dd3451416f61494993022d",
+      "title": "Naval: Naval 最新文章与思考",
+      "source": "Naval博客",
+      "url": "https://nav.al/",
+      "snippet": "Title: Naval URL Source: https://nav.al/ Markdown Content: Podcast Jul 2 2026 [Naval](http://x.com/naval) with three founders who are living in the future: [Garry Tan](https://x.com/garrytan) ([Y Combinator](https://www.ycombinator.com/)), Daniel Francis ([Abel Police](https://ab",
+      "platform": "blog",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "思想家/研究机构博客(Naval)",
+      "tags": [
+        "海外观点",
+        "关键人物",
+        "S级核心"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:28:46.871620",
+      "collected_at": "2026-10-26T00:28:46.873465"
+    },
+    {
+      "fingerprint": "8ed6bf47521b91fc43102d6aca0abd0d",
+      "title": "Paul Graham: Paul Graham 最新文章与思考",
+      "source": "Paul Graham博客",
+      "url": "http://paulgraham.com/articles.html",
+      "snippet": "Title: Essays URL Source: http://paulgraham.com/articles.html Markdown Content: If you're not sure which to read, try How to Do Great Work, Having Kids, or How to Lose Time and Money. Making Startups Powerful How Universities Should Prepare Founders",
+      "platform": "blog",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "思想家/研究机构博客(Paul Graham)",
+      "tags": [
+        "海外观点",
+        "关键人物",
+        "S级核心"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:28:48.715165",
+      "collected_at": "2026-10-26T00:28:48.716998"
+    },
+    {
+      "fingerprint": "305260eedbd7a344d1850333188f4603",
+      "title": "Benedict Evans: Benedict Evans 最新文章与思考",
+      "source": "Benedict Evans博客",
+      "url": "https://www.ben-evans.com/",
+      "snippet": "Title: Benedict Evans URL Source: https://www.ben-evans.com/ Markdown Content: Essays It’s very tempting to imagine that AI turns everyone into a tool-builder - now everyone can just ask the model to make the software they need, and apps as we know them are dead. I think that mis",
+      "platform": "blog",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "思想家/研究机构博客(Benedict Evans)",
+      "tags": [
+        "海外观点",
+        "关键人物",
+        "S级核心"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:28:54.901997",
+      "collected_at": "2026-10-26T00:28:54.906213"
+    },
+    {
+      "fingerprint": "586b4b27e2e106a36fcaafd51db0c214",
+      "title": "Show HN: I put employees inside S&P 500 market-cap bubbles",
+      "source": "HackerNews",
+      "url": "https://bigwhalehunting.com/workforce/",
+      "snippet": "↑70 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:28:58.606038",
+      "collected_at": "2026-10-26T00:28:58.609583"
+    },
+    {
+      "fingerprint": "eab795fd290309a4fbdb8fdfa2ac2807",
+      "title": "fheroes2: A recreation of Heroes of Might and Magic II game engine",
+      "source": "HackerNews",
+      "url": "https://github.com/ihhub/fheroes2",
+      "snippet": "↑131 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:28:59.438399",
+      "collected_at": "2026-10-26T00:28:59.440546"
+    },
+    {
+      "fingerprint": "4336c11e297db72ebe2e704267329ba5",
+      "title": "A few thoughts on intensity",
+      "source": "HackerNews",
+      "url": "https://www.tylerhogge.com/blog/a-few-thoughts-on-intensity/",
+      "snippet": "↑26 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:00.130881",
+      "collected_at": "2026-10-26T00:29:00.132709"
+    },
+    {
+      "fingerprint": "561d47f1ad6ccaaeddc930e8f75ddaf3",
+      "title": "Show HN: Farol – a risk map of a pull request for the person who approves it",
+      "source": "HackerNews",
+      "url": "https://github.com/winnin/farol",
+      "snippet": "↑46 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:01.495852",
+      "collected_at": "2026-10-26T00:29:01.497638"
+    },
+    {
+      "fingerprint": "774b3cb265a873538323b4cbecebddf7",
+      "title": "Washing machines took decades to catch on",
+      "source": "HackerNews",
+      "url": "https://daily.jstor.org/why-washing-machines-took-decades-to-catch-on/",
+      "snippet": "↑26 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:02.230641",
+      "collected_at": "2026-10-26T00:29:02.232500"
+    },
+    {
+      "fingerprint": "6bb30454014b979c7ae02ddf8828828c",
+      "title": "We should be more ambitious with the software we build",
+      "source": "HackerNews",
+      "url": "https://danluu.com/ambitious/",
+      "snippet": "↑589 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:03.058838",
+      "collected_at": "2026-10-26T00:29:03.061201"
+    },
+    {
+      "fingerprint": "42c8c4ca7dd3f4111c0dbd95a03fc706",
+      "title": "Cerebras Deploys Trillion-Parameter AI Models",
+      "source": "HackerNews",
+      "url": "https://www.cerebras.ai/blog/how-we-deploy-trillion-parameter-frontier-models-on-cerebras",
+      "snippet": "↑282 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "命中关键词: ai",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:04.040686",
+      "collected_at": "2026-10-26T00:29:04.042495"
+    },
+    {
+      "fingerprint": "0b373b26fab164d5c49c3c4d90403dfd",
+      "title": "Samsung TVs look for microphones in your house via Bluetooth and then spy events",
+      "source": "HackerNews",
+      "url": "https://twitter.com/freddier/status/2114042326758867453",
+      "snippet": "↑85 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:05.478070",
+      "collected_at": "2026-10-26T00:29:05.479996"
+    },
+    {
+      "fingerprint": "3ddfffea1b25bb457807bb97975830b1",
+      "title": "How Japanese Dried Bonito Is Made",
+      "source": "HackerNews",
+      "url": "https://kottke.org/26/10/how-japanese-dried-bonito-is-made",
+      "snippet": "↑134 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:06.526084",
+      "collected_at": "2026-10-26T00:29:06.528292"
+    },
+    {
+      "fingerprint": "91323afffef3a78b39a1c47b79601a8a",
+      "title": "Samsung running a TensorFlow lite model on 960x540 image to track you",
+      "source": "HackerNews",
+      "url": "https://twitter.com/mike64_t/status/2114150399406202896",
+      "snippet": "↑252 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:07.333989",
+      "collected_at": "2026-10-26T00:29:07.336320"
+    },
+    {
+      "fingerprint": "698e7da8c0b0e062142c58b7a4dc7f59",
+      "title": "The Goose Programming Language",
+      "source": "HackerNews",
+      "url": "https://aardappel.github.io/goose/",
+      "snippet": "↑509 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:08.071134",
+      "collected_at": "2026-10-26T00:29:08.073200"
+    },
+    {
+      "fingerprint": "705bfe68ab16a4ace8639be1b4bb9429",
+      "title": "Reverse engineer of PC-98 Touhou games retires",
+      "source": "HackerNews",
+      "url": "https://rec98.nmlgc.net/blog/2026-10-05",
+      "snippet": "↑48 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:10.080118",
+      "collected_at": "2026-10-26T00:29:10.081933"
+    },
+    {
+      "fingerprint": "34ff6ed58549637cb00c3d854d893d6d",
+      "title": "Bring Back the Cool Save File Screens",
+      "source": "HackerNews",
+      "url": "https://scabshack.lol/posts/bring-back-the-cool-save-file-screens",
+      "snippet": "↑5 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:11.161539",
+      "collected_at": "2026-10-26T00:29:11.163364"
+    },
+    {
+      "fingerprint": "63bdff867d965ce750068bc6629a2c81",
+      "title": "SpeedCrunch 1.1",
+      "source": "HackerNews",
+      "url": "https://www.speedcrunch.org/",
+      "snippet": "↑201 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:11.997555",
+      "collected_at": "2026-10-26T00:29:11.999383"
+    },
+    {
+      "fingerprint": "c26c98ed641d1103c74478cf0316e554",
+      "title": "Nikon photography contest winner loses title after scientists spot signs of AI",
+      "source": "HackerNews",
+      "url": "https://www.techspot.com/news/114171-nikon-photography-contest-winner-loses-title-after-scientists.html",
+      "snippet": "↑90 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "命中关键词: ai",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:13.259014",
+      "collected_at": "2026-10-26T00:29:13.264742"
+    },
+    {
+      "fingerprint": "a67110e153bb97a7cf230173ff511ec8",
+      "title": "Small Programs and Languages",
+      "source": "HackerNews",
+      "url": "https://ratfactor.com/cards/pl-small",
+      "snippet": "↑162 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:13.991924",
+      "collected_at": "2026-10-26T00:29:13.995268"
+    },
+    {
+      "fingerprint": "d380ec18ace053eadb36467329cf6d9c",
+      "title": "Local Wikipedia: Wikipedia, but only for things a half hour walk from you",
+      "source": "HackerNews",
+      "url": "https://edjefferson.com/localwiki/",
+      "snippet": "↑1635 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": true,
+      "repeat_count": 2,
+      "lifecycle_stage": "rising",
+      "first_seen": "2026-10-23T22:42:41.231677",
+      "collected_at": "2026-10-26T00:29:15.818647"
+    },
+    {
+      "fingerprint": "f4f75062eefe278ccc84bdb45db9267d",
+      "title": "Tool book of a Nuremberg knight from 1505",
+      "source": "HackerNews",
+      "url": "https://loeffelholz-codex.org/en/",
+      "snippet": "↑127 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:16.815887",
+      "collected_at": "2026-10-26T00:29:16.819903"
+    },
+    {
+      "fingerprint": "ef6c408230c7897ffb2ec008fa9b9623",
+      "title": "Broccoli2Shell: Brotli decoder RCE in Node.js, Python and more",
+      "source": "HackerNews",
+      "url": "https://broccoli2shell.com/",
+      "snippet": "↑363 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:17.662445",
+      "collected_at": "2026-10-26T00:29:17.664416"
+    },
+    {
+      "fingerprint": "dc7f0f1ecbaead8b205af5dbdb9ee8cd",
+      "title": "I don't understand quantum physics (2018)",
+      "source": "HackerNews",
+      "url": "https://www.southampton.ac.uk/~doug/quantum_physics/index.html",
+      "snippet": "↑353 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": true,
+      "repeat_count": 1,
+      "lifecycle_stage": "rising",
+      "first_seen": "2026-10-24T22:57:23.148374",
+      "collected_at": "2026-10-26T00:29:18.767227"
+    },
+    {
+      "fingerprint": "9a5f50d8e022c03d42a94aab4b28bad3",
+      "title": "白桃星座一周运势",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 白桃星座一周运势 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.018355",
+      "collected_at": "2026-10-26T00:29:19.021794"
+    },
+    {
+      "fingerprint": "d781fc5656b7a39b5c6d4b95ae5cb203",
+      "title": "王者荣耀三位新英雄公布",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 王者荣耀三位新英雄公布 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.021851",
+      "collected_at": "2026-10-26T00:29:19.023798"
+    },
+    {
+      "fingerprint": "0c18ccc5755ab17cd76c38120bc5ac76",
+      "title": "新中国恢复联合国合法席位55年了",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 新中国恢复联合国合法席位55年了 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.023828",
+      "collected_at": "2026-10-26T00:29:19.025470"
+    },
+    {
+      "fingerprint": "97f1cd949bf5742c8d22b4c8b78fdc8a",
+      "title": "奇妙相遇 加你更好",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 奇妙相遇 加你更好 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.025487",
+      "collected_at": "2026-10-26T00:29:19.028997"
+    },
+    {
+      "fingerprint": "10bacbe84683b4d1e3031974b4d02bc8",
+      "title": "尚公主 九重紫",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 尚公主 九重紫 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.029058",
+      "collected_at": "2026-10-26T00:29:19.031884"
+    },
+    {
+      "fingerprint": "241d614af32179575a880c69f36162b0",
+      "title": "新剧开播没几天就限免",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 新剧开播没几天就限免 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.031947",
+      "collected_at": "2026-10-26T00:29:19.034169"
+    },
+    {
+      "fingerprint": "a579dfc963c5ddfe9c8906786fbc1854",
+      "title": "31省份去年平均工资出炉",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 31省份去年平均工资出炉 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.034206",
+      "collected_at": "2026-10-26T00:29:19.038455"
+    },
+    {
+      "fingerprint": "7a87211ac7a86e77f4625a4bd7610b68",
+      "title": "曼联半场0比2伯恩茅斯",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 曼联半场0比2伯恩茅斯 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.038500",
+      "collected_at": "2026-10-26T00:29:19.040830"
+    },
+    {
+      "fingerprint": "28ab3db445a895598ee060e33ca96acc",
+      "title": "蔡徐坤哭了",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 蔡徐坤哭了 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.040868",
+      "collected_at": "2026-10-26T00:29:19.043254"
+    },
+    {
+      "fingerprint": "7863b967e19396361a124078d32f5f83",
+      "title": "24岁女子赴泰见男网友被绑往边境",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 24岁女子赴泰见男网友被绑往边境 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.043289",
+      "collected_at": "2026-10-26T00:29:19.046044"
+    },
+    {
+      "fingerprint": "d21965319c9cda45d869b95d172f2386",
+      "title": "张本智和逆转夺冠",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 张本智和逆转夺冠 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.046084",
+      "collected_at": "2026-10-26T00:29:19.048032"
+    },
+    {
+      "fingerprint": "942b18a4f04f8a32dc65121c67bfbbde",
+      "title": "徐艺洋赶来安抚黄子韬的情绪",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 徐艺洋赶来安抚黄子韬的情绪 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.048073",
+      "collected_at": "2026-10-26T00:29:19.049794"
+    },
+    {
+      "fingerprint": "32f0f05baa895dd431fc1b1ee5b510e1",
+      "title": "林俊杰杨幂 茉莉雨",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 林俊杰杨幂 茉莉雨 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.049820",
+      "collected_at": "2026-10-26T00:29:19.051460"
+    },
+    {
+      "fingerprint": "aa8b32ab0e7ecd754f49a7d121084e81",
+      "title": "肖战演唱会刚结束就回复了史彭元",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 肖战演唱会刚结束就回复了史彭元 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.051476",
+      "collected_at": "2026-10-26T00:29:19.053349"
+    },
+    {
+      "fingerprint": "1dbb4c9c9637cd224355f740902284ca",
+      "title": "梦泪羞辱仪式",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 梦泪羞辱仪式 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.053380",
+      "collected_at": "2026-10-26T00:29:19.055172"
+    },
+    {
+      "fingerprint": "9fa7fe928be834bc9fcb91c66137a715",
+      "title": "张本智和再提巴黎奥运输给樊振东",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 张本智和再提巴黎奥运输给樊振东 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.055189",
+      "collected_at": "2026-10-26T00:29:19.056971"
+    },
+    {
+      "fingerprint": "7c3b625e006718b421e3594dbd15088c",
+      "title": "黄子韬我结婚生子碍你事了吗",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 黄子韬我结婚生子碍你事了吗 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.056993",
+      "collected_at": "2026-10-26T00:29:19.058736"
+    },
+    {
+      "fingerprint": "ba9ae940fe15f6d74553b99fd866e25d",
+      "title": "蔡康永依旧没有说一句我是中国人",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 蔡康永依旧没有说一句我是中国人 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.058752",
+      "collected_at": "2026-10-26T00:29:19.060474"
+    },
+    {
+      "fingerprint": "194714f6ec218f719ad2da57fa74b8c7",
+      "title": "张智霖与前女友许秋怡世纪合体",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 张智霖与前女友许秋怡世纪合体 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.060489",
+      "collected_at": "2026-10-26T00:29:19.062312"
+    },
+    {
+      "fingerprint": "05f12980571ebb4b8e1f8725694fc67c",
+      "title": "王者新女英雄",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 王者新女英雄 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.062331",
+      "collected_at": "2026-10-26T00:29:19.064272"
+    },
+    {
+      "fingerprint": "00ef7c94170e0366709d997ee776065c",
+      "title": "长征的路在不断延伸",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 长征的路在不断延伸",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.370796",
+      "collected_at": "2026-10-26T00:29:19.373360"
+    },
+    {
+      "fingerprint": "1097f8f7eea48e64aa6155c342a265c1",
+      "title": "县委书记回应被扔下水：张雪临时起意",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 县委书记回应被扔下水：张雪临时起意",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.373396",
+      "collected_at": "2026-10-26T00:29:19.375118"
+    },
+    {
+      "fingerprint": "9bd0699ecb215127f51e5365471a0140",
+      "title": "“23:59:60”今后将不再出现",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: “23:59:60”今后将不再出现",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.375138",
+      "collected_at": "2026-10-26T00:29:19.376783"
+    },
+    {
+      "fingerprint": "7e9f952377a1f7aa49245533e0a045cc",
+      "title": "国家水网到底有多硬核",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 国家水网到底有多硬核",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.376798",
+      "collected_at": "2026-10-26T00:29:19.378428"
+    },
+    {
+      "fingerprint": "5580d59241a02086a939039447b42853",
+      "title": "捷达在中国“逆袭”",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 捷达在中国“逆袭”",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.378442",
+      "collected_at": "2026-10-26T00:29:19.380178"
+    },
+    {
+      "fingerprint": "37b3a468262ffa8ed146a737be47b08b",
+      "title": "国乒选手领奖时组委会误放日本国旗",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 国乒选手领奖时组委会误放日本国旗",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.380201",
+      "collected_at": "2026-10-26T00:29:19.381957"
+    },
+    {
+      "fingerprint": "de7ad71eaf2bc66356d7601ee794f63c",
+      "title": "人造黄金会不会击穿金价",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 人造黄金会不会击穿金价",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.381969",
+      "collected_at": "2026-10-26T00:29:19.383596"
+    },
+    {
+      "fingerprint": "4eeaee00fc648a93cc55c3734d093473",
+      "title": "李天阳2-3张本智和",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 李天阳2-3张本智和",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.383609",
+      "collected_at": "2026-10-26T00:29:19.385243"
+    },
+    {
+      "fingerprint": "81146f787ee8ca945cce95d6b16bd991",
+      "title": "徐冬冬回应被评价“虎背熊腰”",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 徐冬冬回应被评价“虎背熊腰”",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.385255",
+      "collected_at": "2026-10-26T00:29:19.387112"
+    },
+    {
+      "fingerprint": "99867652c5b9c52db9fa52ba4e5bde21",
+      "title": "被年轻人抛弃的农家乐杀回来了",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 被年轻人抛弃的农家乐杀回来了",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.387130",
+      "collected_at": "2026-10-26T00:29:19.389144"
+    },
+    {
+      "fingerprint": "074e15cc4fbd3771064cd0bc8bae3b26",
+      "title": "女主播1800万买大平层被物业“气炸”",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 女主播1800万买大平层被物业“气炸”",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.389160",
+      "collected_at": "2026-10-26T00:29:19.390866"
+    },
+    {
+      "fingerprint": "cc766c4d385124786537655273966d55",
+      "title": "“聚能环”省燃气没有科学依据",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: “聚能环”省燃气没有科学依据",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.390891",
+      "collected_at": "2026-10-26T00:29:19.392584"
+    },
+    {
+      "fingerprint": "8362543a2d27d11c4b7582fd2fcedcc3",
+      "title": "47岁廖碧儿承认和70岁吕礼章恋情",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 47岁廖碧儿承认和70岁吕礼章恋情",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.392600",
+      "collected_at": "2026-10-26T00:29:19.394400"
+    },
+    {
+      "fingerprint": "5d3b41fa3e5bc00c9cb3268c199a77eb",
+      "title": "杨幂把周深当拐杖",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 杨幂把周深当拐杖",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.394419",
+      "collected_at": "2026-10-26T00:29:19.396210"
+    },
+    {
+      "fingerprint": "1a40c8d19bc7d3e5c46d62104d3ac9ca",
+      "title": "热播日剧公开抹黑中国",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 热播日剧公开抹黑中国",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.396226",
+      "collected_at": "2026-10-26T00:29:19.397951"
+    },
+    {
+      "fingerprint": "48a5adcc9f972e2b13980a9ffc7eadba",
+      "title": "上百万老电车集中脱保",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 上百万老电车集中脱保",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.397962",
+      "collected_at": "2026-10-26T00:29:19.399640"
+    },
+    {
+      "fingerprint": "4ca82443886fb8a9f0b1cd5f997ca276",
+      "title": "超万亿元存款“大迁徙”",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 超万亿元存款“大迁徙”",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.399654",
+      "collected_at": "2026-10-26T00:29:19.401347"
+    },
+    {
+      "fingerprint": "327a392c5635298e231e6cf265e7dfe1",
+      "title": "一张6元小卡凭什么硬控00后",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 一张6元小卡凭什么硬控00后",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.401363",
+      "collected_at": "2026-10-26T00:29:19.403259"
+    },
+    {
+      "fingerprint": "4d3cd1ff6729b2641f984a3f6b035abd",
+      "title": "陈熠3比0张本美和 夺亚锦赛女单冠军",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 陈熠3比0张本美和 夺亚锦赛女单冠军",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.403281",
+      "collected_at": "2026-10-26T00:29:19.405508"
+    },
+    {
+      "fingerprint": "58e0d72a9152bbc0f5f13fe51aaf87da",
+      "title": "KPL电竞选手cos机长空少登场",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: KPL电竞选手cos机长空少登场",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.405527",
+      "collected_at": "2026-10-26T00:29:19.407271"
+    },
+    {
+      "fingerprint": "1c490cfc183c6e82aa0e428384d1d4c2",
+      "title": "AI算法备案与大模型备案的区别及办理要点",
+      "source": "微信文章(AI大模型)",
+      "url": "https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgSzr7rqWYtfemI9UJPPON5xLaJNcnNKhzDlqXa8Fplpd9UqnAVMF8xf9FIXoiVi4yQXYSFMLP0LSw9msb6Tq0a1pujreQ5uVIgrjcALbIqj78ZI4aM0tn14gzeQCJckmJLeBj4ta0mHjJ7uhASVLqBijaS7ittlO2pKb-8peOAxxWszz8IRgfdDBBFIQmLsb_QoaGy4_HFFq2Wt4OWk-wbtzRtmyIGw2VAg..&amp;type=2&amp;query=AI%E5%A4%A7%E6%A8%A1%E5%9E%8B&amp;token=8B3979322AB9128FF6F0A85B41EAFD86F724F10B6ADE2E5F",
+      "snippet": "微信深度文章: AI算法备案与大模型备案的区别及办理要点",
+      "platform": "weixin",
+      "platform_rating": "B",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "微信公众号文章(AI大模型)",
+      "tags": [
+        "微信生态",
+        "国内内容"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:19.967607",
+      "collected_at": "2026-10-26T00:29:19.970337"
+    },
+    {
+      "fingerprint": "1b4df6efb4ab8556a3c3d56c4235848f",
+      "title": "社科‖超级个体风口来临!AI赋能OPC一人公司!简明超级个体轻资产商业模式构建与风险管控",
+      "source": "微信文章(超级个体)",
+      "url": "https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgSzr7rqWYtfemb8ketje6llTaJNcnNKhzDlqXa8Fplpd9fknu56NMWZiqdqseZR-pD_zc3ENqF5k2VbiZtxBo2N9wnZUF2eu2_WKsrxhgK8MRFaVdQLFOPWch1DIPHI5o2baaunYx--ee-gGgdohnnpnLTS6DnLZJdRj13GIIMGphYJHJtiElHpVM26WCHD7pMAjpVW4-FL0XQuxBiyAl2TOAFV_3u-a3OQ..&amp;type=2&amp;query=%E8%B6%85%E7%BA%A7%E4%B8%AA%E4%BD%93&amp;token=8B397D4E51C368F48D8BD3213BAE3FED8D596FCB6ADE2E60",
+      "snippet": "微信深度文章: 社科‖超级个体风口来临!AI赋能OPC一人公司!简明超级个体轻资产商业模式构建与风险管控",
+      "platform": "weixin",
+      "platform_rating": "B",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "微信公众号文章(超级个体)",
+      "tags": [
+        "微信生态",
+        "国内内容"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:20.385208",
+      "collected_at": "2026-10-26T00:29:20.387657"
+    },
+    {
+      "fingerprint": "f58912b65d0cfd92de62661d0455239e",
+      "title": "不买课、不开会员:普通人做AI副业,下班2小时怎么接到第一单",
+      "source": "微信文章(AI副业)",
+      "url": "https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgSzr7rqWYtfemb8ketje6llTaJNcnNKhzDlqXa8Fplpd92Ziorj-IuJot74XqjY1jfRIZWcYtlosJr8iboqkqJDe0KEWjSJVkxEJQMJwj05WXJNeVnXVGGN6oiairsiBydMZ-C0WnDEZFU-0sFEJ-a0wjxxT-uPjwa-JcOYcutvJZSTwHeDUsJn-gRxag8PLWx57WC0ELfDET41edixOLDKfFcvUoAZZH7Q..&amp;type=2&amp;query=AI%E5%89%AF%E4%B8%9A&amp;token=8B3980CD64F75DC1B8BEE6140E914579B9B8D0436ADE2E60",
+      "snippet": "微信深度文章: 不买课、不开会员:普通人做AI副业,下班2小时怎么接到第一单",
+      "platform": "weixin",
+      "platform_rating": "B",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "微信公众号文章(AI副业)",
+      "tags": [
+        "微信生态",
+        "国内内容"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-26T00:29:20.846461",
+      "collected_at": "2026-10-26T00:29:20.848696"
+    }
+  ]
+}

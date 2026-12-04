@@ -1,0 +1,40 @@
+{
+  "status": "pass",
+  "stage": "quality",
+  "code": 0,
+  "workspace": "/Users/jiang/Desktop/qoder_workspace/hotspot/reports/hotspot-topic-excavator_qoder/2026-11-13/sovereign-ai-organizational-alpha",
+  "layout": "short",
+  "layoutSource": "filesystem",
+  "minScore": 7.5,
+  "checkedFiles": [
+    "manuscript.md"
+  ],
+  "result": {
+    "score": {
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "avgScore": 9.2,
+      "files": [
+        {
+          "file": "manuscript.md",
+          "overall": 9.2,
+          "layers": {
+            "S": 8.3,
+            "P": 10,
+            "C": 10,
+            "B": 8.3
+          },
+          "passed": true
+        }
+      ]
+    },
+    "machine": {
+      "issueCount": 0,
+      "warningCount": 0,
+      "reportPath": "/Users/jiang/Desktop/qoder_workspace/hotspot/reports/hotspot-topic-excavator_qoder/2026-11-13/sovereign-ai-organizational-alpha/.doubao-book-writer/reports/quality-machine.json"
+    }
+  },
+  "failures": [],
+  "warnings": []
+}

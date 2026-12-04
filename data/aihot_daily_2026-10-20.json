@@ -1,0 +1,1168 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "mode": "all",
+    "category": null,
+    "window": "24h",
+    "q": null,
+    "by": "timeline",
+    "ordering": "timelineDesc"
+  },
+  "items": [
+    {
+      "id": "qkvd1dip3f1qzawvq1yo7yalk",
+      "title": "Meta Muse 分享链接设计缺陷致用户隐私对话可被枚举发现",
+      "originalTitle": "Meta Muse exposes users' personal and business secrets when they share conversations",
+      "summary": "安全公司 Claroc 的研究人员发现，Meta 的 AI 智能体 Muse 的对话分享链接存在隐私风险，仅用一次查询就枚举出 6800 个分享链接，打开其中数百个后发现贷款申请、收入报表、员工假期日历等敏感内容。",
+      "source": {
+        "name": "Ars Technica：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/qkvd1dip3f1qzawvq1yo7yalk",
+        "original": "https://arstechnica.com/security/2026/10/meta-muse-exposes-users-personal-and-business-secrets-when-they-share-conversations/"
+      },
+      "publishedAt": "2026-10-20T12:33:13.000Z",
+      "discoveredAt": "2026-10-20T13:17:19.894Z",
+      "category": "industry",
+      "score": 78,
+      "selected": true,
+      "reason": "报道 Claroc 研究人员发现 Muse 分享链接可被动 DNS 枚举，并给出泄露信息类型与设计成因，提醒读者审视分享功能隐私设计。",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/qkvd1dip3f1qzawvq1yo7yalk"
+      }
+    },
+    {
+      "id": "yo356032mvt1tm7ovz014c70f",
+      "title": "面壁 MiniCPM-V 4.7 在 iPhone 18 Pro Max 上实现 20.51 tokens/sec 本地多模态推理",
+      "originalTitle": "35B multimodal AI. Running locally on an iPhone. Now at over 20 tokens/sec. 🚀",
+      "summary": "OpenBMB 宣布 MiniCPM-V 4.7 在 iPhone 18 Pro Max（12GB）上实现平均 20.51 tokens/sec 的本地解码速度，较未优化的 SSD 专家加载基线提速 6.07×。提速来自 Lookahead Expert Scheduling（LES）、优化专家加载、细粒度量化与 DSpark 投机解码，GitHub 和 Hugging Face 已提供下载。",
+      "source": {
+        "name": "X：面壁智能 OpenBMB (@OpenBMB)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/yo356032mvt1tm7ovz014c70f",
+        "original": "https://x.com/OpenBMB/status/2112529266537639962"
+      },
+      "publishedAt": "2026-10-20T13:00:00.000Z",
+      "discoveredAt": "2026-10-20T13:17:18.625Z",
+      "category": "ai-models",
+      "score": 59,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/yo356032mvt1tm7ovz014c70f"
+      }
+    },
+    {
+      "id": "ylvq9ym6eii1ryjsljqk2xhgn",
+      "title": "MiniMax H3 夏日测试视频",
+      "originalTitle": "Summer nights should never end. 🍃✨",
+      "summary": "夏夜不该结束。🍃✨",
+      "source": {
+        "name": "X：MiniMax Design (H3) (@Hailuo_AI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ylvq9ym6eii1ryjsljqk2xhgn",
+        "original": "https://x.com/Hailuo_AI/status/2112527109625410024"
+      },
+      "publishedAt": "2026-10-20T12:51:26.000Z",
+      "discoveredAt": "2026-10-20T13:15:20.185Z",
+      "category": null,
+      "score": 15,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ylvq9ym6eii1ryjsljqk2xhgn"
+      }
+    },
+    {
+      "id": "dyi4nfyp1w00dfnfma5nrcjlr",
+      "title": "MiniMax H3 创作者2D转3D作品展示",
+      "originalTitle": "Our creator community never stops surprising us... 💜",
+      "summary": "我们的创作者社区总能带来惊喜……💜",
+      "source": {
+        "name": "X：MiniMax Design (H3) (@Hailuo_AI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/dyi4nfyp1w00dfnfma5nrcjlr",
+        "original": "https://x.com/Hailuo_AI/status/2112527893842788601"
+      },
+      "publishedAt": "2026-10-20T12:54:33.000Z",
+      "discoveredAt": "2026-10-20T13:15:20.178Z",
+      "category": "tip",
+      "score": 40,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/dyi4nfyp1w00dfnfma5nrcjlr"
+      }
+    },
+    {
+      "id": "kz8pw3ll782ivo5cbiplh1g84",
+      "title": "MiniMax H3 音画联动实验影像",
+      "originalTitle": "🥁💥💃",
+      "summary": "🥁💥💃",
+      "source": {
+        "name": "X：MiniMax Design (H3) (@Hailuo_AI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/kz8pw3ll782ivo5cbiplh1g84",
+        "original": "https://x.com/Hailuo_AI/status/2112528158901797068"
+      },
+      "publishedAt": "2026-10-20T12:55:36.000Z",
+      "discoveredAt": "2026-10-20T13:15:20.172Z",
+      "category": "tip",
+      "score": 41,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/kz8pw3ll782ivo5cbiplh1g84"
+      }
+    },
+    {
+      "id": "ry9okc5dak1sxv21hwbouoncw",
+      "title": "Yelp 上线 Check for Me：AI 语音智能体代你致电餐厅查询等位时间",
+      "originalTitle": "Yelp can now call on your behalf to check wait times at a restaurant",
+      "summary": "Yelp 为 app 新增 Check for Me 功能，用户输入用餐人数和手机号后，AI 智能体可代其致电餐厅查询等位时间并以短信回传结果。Yelp AI 助手同时接入 OpenTable 支持应用内订位，可记住历史对话偏好并查看过去 30 天聊天记录。面向商家，Yelp 推出每月 30 美元的 Smart Lead Reply，用于自动回复并筛选客户线索。",
+      "source": {
+        "name": "TechCrunch：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ry9okc5dak1sxv21hwbouoncw",
+        "original": "https://techcrunch.com/2026/10/20/yelp-can-now-call-on-your-behalf-to-check-wait-times-at-a-restaurant/"
+      },
+      "publishedAt": "2026-10-20T11:00:00.000Z",
+      "discoveredAt": "2026-10-20T13:07:19.136Z",
+      "category": "ai-products",
+      "score": 49,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ry9okc5dak1sxv21hwbouoncw"
+      }
+    },
+    {
+      "id": "lqe7s8raf1pp25tp2efg48jy8",
+      "title": "Eka Robotics 融资 1.5 亿美元，估值 14.5 亿美元，力觉驱动机器人模型获业内关注",
+      "originalTitle": "Eka is worth $1.45B thanks to a physical AI model that has experts raving",
+      "summary": "Eka Robotics 完成 1.5 亿美元 A 轮融资，投后估值 14.5 亿美元，由 a16z 和 F-Prime 领投。",
+      "source": {
+        "name": "TechCrunch：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/lqe7s8raf1pp25tp2efg48jy8",
+        "original": "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/"
+      },
+      "publishedAt": "2026-10-20T13:00:00.000Z",
+      "discoveredAt": "2026-10-20T13:07:19.129Z",
+      "category": "industry",
+      "score": 63,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/lqe7s8raf1pp25tp2efg48jy8"
+      }
+    },
+    {
+      "id": "hc61tw5ib3gyb80ummb1kff82",
+      "title": "Google 完成 Coral NPU 32 位架构，发布 Coral Compiler v1.0 及 Synaptics 新芯片与开发板",
+      "originalTitle": "Unifying Edge AI: How Coral NPU’s open standard brings portable, energy-viable intelligence from model to silicon",
+      "summary": "Google 宣布 Coral NPU 32 位架构全部四个里程碑完成，新增 Matrix Execution Unit 可配置至 1 TOPS、目标推理平均功耗 10mW，完整 RTL 已在 GitHub 开源。",
+      "source": {
+        "name": "Google Developers Blog（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/hc61tw5ib3gyb80ummb1kff82",
+        "original": "https://developers.googleblog.com/unifying-edge-ai-how-coral-npus-open-standard-brings-portable-energy-viable-intelligence-from-model-to-silicon/"
+      },
+      "publishedAt": "2026-10-19T16:00:00.000Z",
+      "discoveredAt": "2026-10-20T13:02:24.056Z",
+      "category": "ai-products",
+      "score": 58,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/hc61tw5ib3gyb80ummb1kff82"
+      }
+    },
+    {
+      "id": "mejtzz8topl8ma85gsyad46wa",
+      "title": "MiniMax M3.1 Flash 单提示词生成不存在的河流",
+      "originalTitle": "One prompt to MiniMax M3.1 Flash: a river that doesn't exist yet.",
+      "summary": "给 MiniMax M3.1 Flash 一个提示词：一条尚不存在的河流。\n\n没有参考图，没有脚手架。它返回了一个 curl 噪声流场、六个实时参数，以及一个能把水流吹散的 GUST 按钮。\n\n提示词在回复里。🌀",
+      "source": {
+        "name": "X：Tencent WorkBuddy (@WorkBuddy_AI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/mejtzz8topl8ma85gsyad46wa",
+        "original": "https://x.com/WorkBuddy_AI/status/2112518943734894961"
+      },
+      "publishedAt": "2026-10-20T12:18:59.000Z",
+      "discoveredAt": "2026-10-20T12:48:23.094Z",
+      "category": "tip",
+      "score": 34,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/mejtzz8topl8ma85gsyad46wa"
+      }
+    },
+    {
+      "id": "asajyews9m5yl63do7amyyl81",
+      "title": "Meta Muse 网页版将推机密虚拟机模式",
+      "originalTitle": "META 🔥: Confidential VMs feature is in the works on Muse web.",
+      "summary": "Meta 正在为 Muse 网页版开发 Confidential VMs 功能，让用户在加密环境中运行 Muse 任务，此前预告将在 2026 年底前上线。新发现的隐藏设置显示，该功能初期仅对 Meta AI 订阅用户开放，且切换后语音模式、图像与视频生成及可穿戴设备支持暂不可用。Meta 称对话数据不会用于改进其 AI。",
+      "source": {
+        "name": "X：Testing Catalog (@testingcatalog)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/asajyews9m5yl63do7amyyl81",
+        "original": "https://x.com/testingcatalog/status/2112522256911884590"
+      },
+      "publishedAt": "2026-10-20T12:32:09.000Z",
+      "discoveredAt": "2026-10-20T12:48:20.694Z",
+      "category": "ai-products",
+      "score": 29,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/asajyews9m5yl63do7amyyl81"
+      }
+    },
+    {
+      "id": "ccm1k9qlq5nef2ibc913km8hk",
+      "title": "火山引擎 Seedance Managed Agent 上线，覆盖视觉创作全链路",
+      "originalTitle": "火山引擎Seedance Managed Agent上线：一个Agent完成视觉创作全链路",
+      "summary": "火山引擎 Seedance Managed Agent 上线，是基于 Seedance、Seedream 构建的视觉创作 Agent，通过自研 Harness 与视觉模型联合调优，把模型、Skills 与工具组织成完整创作链路。",
+      "source": {
+        "name": "公众号：火山引擎"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ccm1k9qlq5nef2ibc913km8hk",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI0NzU1NzI5NQ%3D%3D&mid=2247545040&idx=1&sn=6463aa53cf6f1da09c08776866eba08b"
+      },
+      "publishedAt": "2026-10-20T12:12:01.000Z",
+      "discoveredAt": "2026-10-20T12:38:22.219Z",
+      "category": "ai-products",
+      "score": 58,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ccm1k9qlq5nef2ibc913km8hk"
+      }
+    },
+    {
+      "id": "b80pu36m8fd5a7tic8preuqcj",
+      "title": "百度袁佛玉谈AI重置全球品牌竞争：中国品牌出海迎来新机会",
+      "originalTitle": "直击出博会 | AI重置全球品牌竞争起跑线，中国品牌迎来新机会",
+      "summary": "百度集团副总裁袁佛玉在2026中国品牌出海博览会中国品牌国际化论坛开幕式演讲，提出AI正同时改变价值创造、消费者决策和企业经营三件事，重置全球品牌竞争格局。她认为品牌内容需面向智能体改造、做到AI Ready，商品、价格、库存、会员、售后等经营信息要能被智能体实时理解和调用。",
+      "source": {
+        "name": "公众号：百度智能云（文心）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/b80pu36m8fd5a7tic8preuqcj",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzA5NTQ5MzE5OQ%3D%3D&mid=2653160977&idx=1&sn=614d25453c2cef8e37e5028bd308415b"
+      },
+      "publishedAt": "2026-10-20T12:20:29.000Z",
+      "discoveredAt": "2026-10-20T12:36:09.678Z",
+      "category": "opinion",
+      "score": 23,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/b80pu36m8fd5a7tic8preuqcj"
+      }
+    },
+    {
+      "id": "q25epswbwucfhv5dqpj7bq65m",
+      "title": "美国国土安全部禁止联邦民用机构使用 DeepSeek 技术",
+      "originalTitle": "US bans Deepseek technology across federal civilian agencies",
+      "summary": "美国国土安全部禁止联邦民用机构使用 DeepSeek 的 AI 技术，机构须移除现有 DeepSeek 产品且不得采购新品，禁令还覆盖关联公司及基于 DeepSeek 构建的第三方服务。此令依据 2018 年联邦采购供应链安全法，未设移除期限也未说明具体安全担忧，报道称此前政府曾考虑限制中国开源权重模型，在 Nvidia、Microsoft、Google 和 Meta 反对后暂缓。",
+      "source": {
+        "name": "The Decoder：AI News（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/q25epswbwucfhv5dqpj7bq65m",
+        "original": "https://the-decoder.com/us-bans-deepseek-technology-across-federal-civilian-agencies/"
+      },
+      "publishedAt": "2026-10-20T11:34:54.000Z",
+      "discoveredAt": "2026-10-20T12:30:19.765Z",
+      "category": "industry",
+      "score": 72,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/q25epswbwucfhv5dqpj7bq65m"
+      }
+    },
+    {
+      "id": "cmogljyljyvsca3w4yomzmepu",
+      "title": "Cloudflare 发布 Clairic 模型，从文档抽取数据比 LLM 更快更省",
+      "originalTitle": "Cloudflare's Clairic pulls data from documents faster and cheaper than LLMs",
+      "summary": "Cloudflare 发布文档数据抽取模型 Clairic，已在 Workers AI 开放预览，开放权重即将推出。用户指定所需字段后，模型单次调用即返回格式化值和置信度，缺失值返回 null，不做逐 token 生成，还可处理简单计算、估算和预测。",
+      "source": {
+        "name": "The Decoder：AI News（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/cmogljyljyvsca3w4yomzmepu",
+        "original": "https://the-decoder.com/cloudflares-clairic-pulls-data-from-documents-faster-and-cheaper-than-llms/"
+      },
+      "publishedAt": "2026-10-20T12:04:56.000Z",
+      "discoveredAt": "2026-10-20T12:30:19.756Z",
+      "category": "ai-products",
+      "score": 54,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/cmogljyljyvsca3w4yomzmepu"
+      }
+    },
+    {
+      "id": "fgx04ckvedvy8chqs9nxygcsx",
+      "title": "小米 MiMo-V2.6-Pro 上线 WorkBuddy，支持 1M 上下文多智能体协作",
+      "originalTitle": "小米 MiMo-V2.6-Pro 正式上线 WorkBuddy，支持 1M 超长上下文多智能体分工协作等",
+      "summary": "小米 MiMo-V2.6-Pro 正式上线 WorkBuddy，支持 1M 超长上下文与多智能体分工协作，并可联合理解图像、视频、音频和文本。该模型在 Artificial Analysis 智能指数为 46 分，官方称其全球开源第一。MiMo-V2.6 系列沿用 V2.5 定价，Pro 每百万词元输入 3 元、输出 6 元，并提供 99% 缓存折扣。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/fgx04ckvedvy8chqs9nxygcsx",
+        "original": "https://www.ithome.com/1/015/533.htm"
+      },
+      "publishedAt": "2026-10-20T11:50:45.517Z",
+      "discoveredAt": "2026-10-20T12:26:16.564Z",
+      "category": "ai-products",
+      "score": 44,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/fgx04ckvedvy8chqs9nxygcsx"
+      }
+    },
+    {
+      "id": "a6dl1g5ofw391r1c2v7s4dmiy",
+      "title": "斯坦福新课 CME 295 第四讲：大语言模型强化学习，讲义与视频公开",
+      "originalTitle": "斯坦福新课 CME 295：Transformers & Large Language Models",
+      "summary": "作者介绍斯坦福新课 CME 295（Transformers & Large Language Models），由 Afshine 与 Shervine Amidi 主讲，目前进行到第四讲 Reinforcement learning with LLMs，视频与讲义已公开。本讲从 RL、Reward Design 讲到 PPO、GRPO、RLVR 和 DAPO，逐个符号讲解；课程共 9 讲，覆盖 Transformer 架构、LoRA 微调、Flash Attention、MCP 与扩散语言模型等，资料全部公开（cme295.stanford.edu）。",
+      "source": {
+        "name": "X：邵猛 (@shao__meng)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/a6dl1g5ofw391r1c2v7s4dmiy",
+        "original": "https://x.com/shao__meng/status/2112512042771116533"
+      },
+      "publishedAt": "2026-10-20T11:51:34.000Z",
+      "discoveredAt": "2026-10-20T12:17:19.897Z",
+      "category": "tip",
+      "score": 69,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/a6dl1g5ofw391r1c2v7s4dmiy"
+      }
+    },
+    {
+      "id": "lq9k9r58w5mlowt18yc3riwn2",
+      "title": "AIPOCH 开源 Open-Science：把编码智能体变成可溯源的科研助手",
+      "originalTitle": "AI research with a paper trail, and it’s open source.",
+      "summary": "AIPOCH 发布开源的 Open-Science，一款 Apache-2.0 桌面工作台，把 Claude Code、Codex、OpenCode 或 CodeBuddy 等编码智能体变成科研助手。",
+      "source": {
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/lq9k9r58w5mlowt18yc3riwn2",
+        "original": "https://x.com/rohanpaul_ai/status/2112515675566776794"
+      },
+      "publishedAt": "2026-10-20T12:06:00.000Z",
+      "discoveredAt": "2026-10-20T12:17:19.890Z",
+      "category": "ai-products",
+      "score": 58,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/lq9k9r58w5mlowt18yc3riwn2"
+      }
+    },
+    {
+      "id": "ckn0qt2gr1byl2lbfm2mmy9ot",
+      "title": "DeepSeek 以 Apache 2.0 开源生产推理引擎 DeepInfer",
+      "originalTitle": "DeepSeek just open-sourced DeepInfer, the inference engine behind its production services, under the Apache 2.0 license.",
+      "summary": "DeepSeek 以 Apache 2.0 许可开源了支撑其生产服务的推理引擎 DeepInfer，8 小时获得 6.3K+ stars。",
+      "source": {
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ckn0qt2gr1byl2lbfm2mmy9ot",
+        "original": "https://x.com/rohanpaul_ai/status/2112517682646155349"
+      },
+      "publishedAt": "2026-10-20T12:13:58.000Z",
+      "discoveredAt": "2026-10-20T12:17:19.882Z",
+      "category": "ai-products",
+      "score": 63,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ckn0qt2gr1byl2lbfm2mmy9ot"
+      }
+    },
+    {
+      "id": "ytacvdy0qrt3sxu22pt289qet",
+      "title": "DeepSeek 开源推理框架 DeepInfer，Thomas Wolf 盘点其连续开源的基础设施项目",
+      "originalTitle": "DeepSeek's open-source streak is getting absurd:",
+      "summary": "Thomas Wolf 转评 DeepSeek 宣布将其生产推理框架 DeepInfer 开源，该框架支撑 DeepSeek-V4.1-Flash 的高吞吐低延迟推理，代码以 Apache 2.0 协议发布在 http://github.com/deepseek-ai/DeepInfer。他同时列举 DeepSeek 此前开源的 FlashMLA（H800 上 580 TFLOPS attention）、DeepEP（MoE 通信）、DeepGEMM（1350+ FP8 TFLOPS 矩阵乘）和 3FS 文件系统，称其开源势头令人敬佩。",
+      "source": {
+        "name": "X：Thomas Wolf（Hugging Face 联创/CSO） (@Thom_Wolf)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ytacvdy0qrt3sxu22pt289qet",
+        "original": "https://x.com/Thom_Wolf/status/2112513796866813956"
+      },
+      "publishedAt": "2026-10-20T11:58:32.000Z",
+      "discoveredAt": "2026-10-20T12:17:19.655Z",
+      "category": "ai-products",
+      "score": 69,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ytacvdy0qrt3sxu22pt289qet"
+      }
+    },
+    {
+      "id": "b1pcaa7ceghor24vjgsjagqqd",
+      "title": "llm-d 1.0 发布：Kubernetes 原生分布式推理服务走向生产就绪",
+      "originalTitle": "llm-d 1.0 hardens open-source AI inference for production",
+      "summary": "IBM、Red Hat 和 Google 等主导的开源推理项目 llm-d 在 PyTorch Conference North America 上发布 llm-d 1.0，这是一个 Kubernetes 原生的分布式推理服务框架，支持任意模型、任意加速器和任意云。",
+      "source": {
+        "name": "IBM Research：AI"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/b1pcaa7ceghor24vjgsjagqqd",
+        "original": "https://research.ibm.com/blog/llmd-1-0-is-ready-for-production-inference-serving?utm_medium=rss&utm_source=rss"
+      },
+      "publishedAt": "2026-10-20T12:00:00.000Z",
+      "discoveredAt": "2026-10-20T12:16:20.156Z",
+      "category": "ai-products",
+      "score": 60,
+      "selected": true,
+      "reason": "原文给出 llm-d 1.0 的具体能力变化和实测成本数据，读者可据此评估自建推理基础设施是否划算。",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/b1pcaa7ceghor24vjgsjagqqd"
+      }
+    },
+    {
+      "id": "lresva96er6sja333djcj4jf8",
+      "title": "Lovable 发布十月企业功能汇总：自有云部署、EU 推理与组织治理",
+      "originalTitle": "Enterprise features October roundup",
+      "summary": "Lovable 发布面向企业的十月功能汇总，让大型公司能把 Lovable 应用投入生产并集中治理。",
+      "source": {
+        "name": "Lovable Blog"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/lresva96er6sja333djcj4jf8",
+        "original": "https://lovable.dev/blog/enterprise-features-october-roundup"
+      },
+      "publishedAt": "2026-10-20T11:30:00.000Z",
+      "discoveredAt": "2026-10-20T12:15:23.239Z",
+      "category": "ai-products",
+      "score": 51,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/lresva96er6sja333djcj4jf8"
+      }
+    },
+    {
+      "id": "kervv6nwn9rsbiq59bukjb3n3",
+      "title": "howie.serious 推文：day & night",
+      "originalTitle": "day & night",
+      "summary": "日与夜",
+      "source": {
+        "name": "X：howie.serious (@howie_serious)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/kervv6nwn9rsbiq59bukjb3n3",
+        "original": "https://x.com/howie_serious/status/2112512561967218723"
+      },
+      "publishedAt": "2026-10-20T11:53:38.000Z",
+      "discoveredAt": "2026-10-20T12:13:19.011Z",
+      "category": null,
+      "score": 11,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/kervv6nwn9rsbiq59bukjb3n3"
+      }
+    },
+    {
+      "id": "czx5i64hnf5epsb4gp5p3y232",
+      "title": "Higgsfield 上线 Wan 3.0 Prime",
+      "originalTitle": "Higgsfield x Wan 3.0 Prime",
+      "summary": "Higgsfield x Wan 3.0 Prime\n\n以最优性价比在动画风格间切换，生成速度更快。\n\n现已在 Higgsfield 上线。",
+      "source": {
+        "name": "X：Higgsfield AI (@higgsfield)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/czx5i64hnf5epsb4gp5p3y232",
+        "original": "https://x.com/higgsfield/status/2112515275048530300"
+      },
+      "publishedAt": "2026-10-20T12:04:24.000Z",
+      "discoveredAt": "2026-10-20T12:13:19.004Z",
+      "category": "ai-products",
+      "score": 35,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/czx5i64hnf5epsb4gp5p3y232"
+      }
+    },
+    {
+      "id": "yz2w7sndoqw9nu4ocatnqr4ej",
+      "title": "n8n 为何焕新品牌：新 logo、新字体与调整后的粉色",
+      "originalTitle": "Why we refreshed the n8n brand",
+      "summary": "n8n 在 10 月 14 日的 In The Loop 大会上发布新 logo、新字体和调整后的色彩系统，粉色仍是核心。新 logo 从强调\"连接节点\"转向表现节点之间发生的活动，呼应 n8n 从工作流自动化走向可响应、可行动的智能体系统。Community Edition、模型选择与社区生态保持不变。",
+      "source": {
+        "name": "n8n Blog"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/yz2w7sndoqw9nu4ocatnqr4ej",
+        "original": "https://blog.n8n.io/n8n-brand-refresh-2026/"
+      },
+      "publishedAt": "2026-10-20T11:09:09.000Z",
+      "discoveredAt": "2026-10-20T11:59:18.779Z",
+      "category": "industry",
+      "score": 21,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/yz2w7sndoqw9nu4ocatnqr4ej"
+      }
+    },
+    {
+      "id": "swpds2ov56f8ly09ivd15fq7m",
+      "title": "ChatGPT Sites 键盘游戏获 800+ 访问并开源",
+      "originalTitle": "ChatGPT Sites 分享后，居然有 800+ 位朋友访问了网站，有点意外。",
+      "summary": "邵猛把给孩子做的键盘打字游戏 Keyboard Island 发布到 ChatGPT Sites 后，分享链接引来 800+ 位朋友访问。他已将网站和资源整体开源到 GitHub（shaom/keyboard-island），并保留了可直接体验的 Sites 地址。",
+      "source": {
+        "name": "X：邵猛 (@shao__meng)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/swpds2ov56f8ly09ivd15fq7m",
+        "original": "https://x.com/shao__meng/status/2112510391423230214"
+      },
+      "publishedAt": "2026-10-20T11:45:00.000Z",
+      "discoveredAt": "2026-10-20T11:46:19.859Z",
+      "category": "tip",
+      "score": 33,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/swpds2ov56f8ly09ivd15fq7m"
+      }
+    },
+    {
+      "id": "u1iqgcr1mkiv4tefbu16g6v4n",
+      "title": "CoreWeave 15% 借贷与算力 crunch spread 构想",
+      "originalTitle": "CoreWeave 借到 15%，DRW 的 Don Wilson 说这笔利息买的是没人接的风险。四年后一块 B200 值多少钱，现在没人报得出来，没有远期价格就没有对冲工具，风险全塞进利息里。他想做的事也不玄，把炼油厂的 crack spread 搬到算力上，名字都起好了...",
+      "summary": "DRW 的 Don Wilson 指出 CoreWeave 以 15% 利率借贷，这笔利息买的是没人愿意承接的风险。由于四年后一块 B200 值多少钱无人能报价，缺乏远期价格就没有对冲工具，风险只能全部塞进利息里。他提出把炼油厂的 crack spread 搬到算力上，命名为 crunch spread。",
+      "source": {
+        "name": "X：Saito 硬地骇客 (@SaitoWu)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/u1iqgcr1mkiv4tefbu16g6v4n",
+        "original": "https://x.com/SaitoWu/status/2112504778010063095"
+      },
+      "publishedAt": "2026-10-20T11:22:42.000Z",
+      "discoveredAt": "2026-10-20T11:46:19.853Z",
+      "category": "opinion",
+      "score": 46,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/u1iqgcr1mkiv4tefbu16g6v4n"
+      }
+    },
+    {
+      "id": "o3wtvo97210224uwhhvtt7dps",
+      "title": "Anthropic 未发布模型可从稀疏指令推断用户目标",
+      "originalTitle": "Anthropic has an unreleased model that infers users’ goals from sparse instructions.",
+      "summary": "Anthropic 有一款未发布的模型，能从稀疏的指令中推断用户的目标。\n\n——据 The Information\n\n它的推理和直觉能力优于 Anthropic 当前的模型，即使用户从未说明自己真正想要什么也是如此。",
+      "source": {
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/o3wtvo97210224uwhhvtt7dps",
+        "original": "https://x.com/rohanpaul_ai/status/2112503306757251213"
+      },
+      "publishedAt": "2026-10-20T11:16:51.000Z",
+      "discoveredAt": "2026-10-20T11:46:19.846Z",
+      "category": "industry",
+      "score": 35,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/o3wtvo97210224uwhhvtt7dps"
+      }
+    },
+    {
+      "id": "kh5sihezwnpsufugtzrsflnn1",
+      "title": "Bloomberg：开源渗透测试智能体 ARTEX 数周内先后卷入韩国与日本攻击事件",
+      "originalTitle": "Bloomberg: An open-source agent built for authorised penetration testing became the shared engine of breach campaigns in both South Korea...",
+      "summary": "Bloomberg 报道，一个为授权渗透测试打造的开源智能体在数周内成为韩国和日本多起入侵行动的共同工具。日本 Ierae 考察的攻击服务器针对约 20 家公司，且几乎全部位于日本，其中 9 家属同一行业；在韩国，CrowdStrike 将该工具与一个可能讲中文、以牟利为目的的行为者联系起来，其从 9 月下旬起主要用 DeepSeek v4.1-flash 运行该工具攻击金融机构。",
+      "source": {
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/kh5sihezwnpsufugtzrsflnn1",
+        "original": "https://x.com/rohanpaul_ai/status/2112504002806206876"
+      },
+      "publishedAt": "2026-10-20T11:19:37.000Z",
+      "discoveredAt": "2026-10-20T11:46:19.840Z",
+      "category": "industry",
+      "score": 73,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/kh5sihezwnpsufugtzrsflnn1"
+      }
+    },
+    {
+      "id": "toi8ujaqfz55ohtvqhx8yqpc9",
+      "title": "美国制裁与前 Google 工程师 Linwei Ding 相关的 5 家中国实体",
+      "originalTitle": "The US sanctioned 5 Chinese entities tied to ex-Google engineer Linwei Ding, including the investor behind his startup.",
+      "summary": "美国国务院依据 PAIPA 制裁 5 家与前 Google 工程师 Linwei Ding 相关的中国实体，包括其创业公司背后的投资方。Ding 于 2023 年创立上海智算科技，主打加速超算芯片上的机器学习训练；所涉窃取材料集中在 Google 将数千块 TPU 和 GPU 组成超算的方法。",
+      "source": {
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/toi8ujaqfz55ohtvqhx8yqpc9",
+        "original": "https://x.com/rohanpaul_ai/status/2112505487581417721"
+      },
+      "publishedAt": "2026-10-20T11:25:31.000Z",
+      "discoveredAt": "2026-10-20T11:46:19.833Z",
+      "category": "industry",
+      "score": 63,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/toi8ujaqfz55ohtvqhx8yqpc9"
+      }
+    },
+    {
+      "id": "iykrf6nfhefnznf9ebwhuybd4",
+      "title": "DeepSeek 开源自研推理框架 DeepInfer",
+      "originalTitle": "This is really a wild way to get adoption on your models.",
+      "summary": "DeepSeek 宣布开源自研推理框架 DeepInfer，该框架以高吞吐、低延迟支撑 DeepSeek-V4.1-Flash 的规模化运行，代码见 github.com/deepseek-ai/DeepInfer。Nathan Lambert 转评称这是获取模型采用的独特方式，并指出发布时机恰逢美国政府刚在联邦机构禁用 DeepSeek，颇为讽刺。",
+      "source": {
+        "name": "X：Nathan Lambert (@natolambert)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/iykrf6nfhefnznf9ebwhuybd4",
+        "original": "https://x.com/natolambert/status/2112509913847210471"
+      },
+      "publishedAt": "2026-10-20T11:43:06.000Z",
+      "discoveredAt": "2026-10-20T11:43:19.519Z",
+      "category": "ai-products",
+      "score": 67,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/iykrf6nfhefnznf9ebwhuybd4"
+      }
+    },
+    {
+      "id": "r03ue0x7muonzzclranyrz1uh",
+      "title": "Sakana AI 提出 QD-Rec：用开放式探索提升推荐质量与多样性",
+      "originalTitle": "オープンエンドな探索を意思決定支援へ：推薦の質と多様性を高める「QD-Rec」を提案",
+      "summary": "Sakana AI 开发出推荐方法 QD-Rec，把「候选＋选择理由假设」作为推荐单元，由生成 AI 基于历史优质假设反复生成新假设，并用 Quality-Diversity 思路保留不同切口的推荐。在 M&A、客户定向、论文推荐三类任务中，QD-Rec 多数设置下平均评分高于每次从零写假设的基线，并构建出规模更大的推荐集合。",
+      "source": {
+        "name": "Sakana AI：Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/r03ue0x7muonzzclranyrz1uh",
+        "original": "https://sakana.ai/qd-rec/"
+      },
+      "publishedAt": "2026-10-19T15:00:00.000Z",
+      "discoveredAt": "2026-10-20T11:39:18.533Z",
+      "category": "paper",
+      "score": 49,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/r03ue0x7muonzzclranyrz1uh"
+      }
+    },
+    {
+      "id": "ezqc7rz8sl4znbkqkz9krg3i4",
+      "title": "用\"第二使用者测试\"检验学生项目：生成式 AI 时代如何证明理解",
+      "originalTitle": "The Second-User Test",
+      "summary": "重庆 Force Academy 在 G7–G12 学生中推行\"第二使用者测试\"，把看似完成的项目交给另一名学生独立使用、核查或修改，以检验原作者之外的人能否看懂。",
+      "source": {
+        "name": "O'Reilly Radar（热点 RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ezqc7rz8sl4znbkqkz9krg3i4",
+        "original": "https://www.oreilly.com/radar/the-second-user-test/"
+      },
+      "publishedAt": "2026-10-20T10:54:23.000Z",
+      "discoveredAt": "2026-10-20T11:38:22.135Z",
+      "category": "opinion",
+      "score": 48,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ezqc7rz8sl4znbkqkz9krg3i4"
+      }
+    },
+    {
+      "id": "scs4xkt27qdr09ckyg10gfi4d",
+      "title": "PyTorch 2.15 的 MPS 后端大更新：FP8 上 Mac，MoE 解码提速 5-6.5 倍",
+      "originalTitle": "MPS in PyTorch 2.15",
+      "summary": "Hugging Face 的 PyTorch 团队介绍 PyTorch 2.15 的 MPS 后端更新，将 FP8（torch.float8_e4m3fn）带到 Mac，并通过 Metal 内核加速语言模型解码。",
+      "source": {
+        "name": "Hugging Face 官方团队博客"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/scs4xkt27qdr09ckyg10gfi4d",
+        "original": "https://huggingface.co/blog/mps-pytorch-2-15"
+      },
+      "publishedAt": "2026-10-20T00:00:00.000Z",
+      "discoveredAt": "2026-10-20T11:35:17.775Z",
+      "category": "ai-products",
+      "score": 70,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/scs4xkt27qdr09ckyg10gfi4d"
+      }
+    },
+    {
+      "id": "ogslrfjrgh582qlw1sgpakz3u",
+      "title": "ChinaTalk 访谈解析 MATCH 法案与 DUV 浸没式光刻出口管控",
+      "originalTitle": "The Lithography Lever",
+      "summary": "ChinaTalk 播客邀请 CTS 联合创始人 Nick Brown 解析其报告《DUV Immersion Lithography: The Foundation of US AI Compute Advantage》，讨论美国为何应限制 DUV 浸没式光刻对华出口。",
+      "source": {
+        "name": "ChinaTalk（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ogslrfjrgh582qlw1sgpakz3u",
+        "original": "https://www.chinatalk.media/p/the-match-act"
+      },
+      "publishedAt": "2026-10-20T10:46:15.000Z",
+      "discoveredAt": "2026-10-20T11:28:20.113Z",
+      "category": "industry",
+      "score": 58,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ogslrfjrgh582qlw1sgpakz3u"
+      }
+    },
+    {
+      "id": "v4mf3hgn0fxp1uyn0ulo050xj",
+      "title": "圣戈班用 Microsoft Discovery 加速材料研发",
+      "originalTitle": "Great to meet with the @saintgobain team in Paris today and learn how they’re using Microsoft Discovery to help accelerate the developmen...",
+      "summary": "今天在巴黎很高兴与 @saintgobain 团队会面，了解他们如何利用 Microsoft Discovery 帮助加速开发更高效的新型建筑材料。",
+      "source": {
+        "name": "X：Satya Nadella (@satyanadella)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/v4mf3hgn0fxp1uyn0ulo050xj",
+        "original": "https://x.com/satyanadella/status/2112498869531754900"
+      },
+      "publishedAt": "2026-10-20T10:59:13.000Z",
+      "discoveredAt": "2026-10-20T11:15:19.013Z",
+      "category": "industry",
+      "score": 24,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/v4mf3hgn0fxp1uyn0ulo050xj"
+      }
+    },
+    {
+      "id": "t1o49bj9zd66838yyure8dc9m",
+      "title": "Otter.ai 从 General Catalyst 获 3.2 亿美元融资用于会议工具扩张",
+      "originalTitle": "Otter.ai raises $320 million from General Catalyst’s growth fund for its meeting tool",
+      "summary": "Otter.ai 宣布从 General Catalyst 旗下 Customer Value Fund 获得 3.2 亿美元融资，该基金提供不稀释股权的资金并通过营销支出回报获利，资金将用于企业增长、国际化和产品创新。",
+      "source": {
+        "name": "TechCrunch：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/t1o49bj9zd66838yyure8dc9m",
+        "original": "https://techcrunch.com/2026/10/20/otter-ai-raises-320-million-from-general-catalysts-growth-fund-for-its-meeting-tool/"
+      },
+      "publishedAt": "2026-10-20T11:00:00.000Z",
+      "discoveredAt": "2026-10-20T11:11:18.362Z",
+      "category": "industry",
+      "score": 58,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/t1o49bj9zd66838yyure8dc9m"
+      }
+    },
+    {
+      "id": "lkmlw06wvsk11ekh0gc2ypal4",
+      "title": "OpenAI 或准备发布 GPT-6.1 Terra",
+      "originalTitle": "OpenAI seems to be preparing to release GPT-6.1 Terra model as well.",
+      "summary": "OpenAI 似乎也在准备发布 GPT-6.1 Terra 模型。\n\n> 该模型引用最近出现在微软的 PR 评测配置中。\n\n> 此前，《The Information》报道称该模型也在开发中。",
+      "source": {
+        "name": "X：Testing Catalog (@testingcatalog)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/lkmlw06wvsk11ekh0gc2ypal4",
+        "original": "https://x.com/testingcatalog/status/2112491179249996095"
+      },
+      "publishedAt": "2026-10-20T10:28:39.000Z",
+      "discoveredAt": "2026-10-20T10:44:21.306Z",
+      "category": "ai-models",
+      "score": 36,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/lkmlw06wvsk11ekh0gc2ypal4"
+      }
+    },
+    {
+      "id": "mx0o8qmfi1493mpwq72f6rv9e",
+      "title": "普林斯顿、斯坦福等团队发布 72 页综述，提出智能体评测的 33 个趋势与新学科框架",
+      "originalTitle": "当 AI 学会行动，我们却还没学会评判：普林斯顿、斯坦福等团队 72 页综述深度解读「智能体评测新学科」诞生",
+      "summary": "Princeton、Stanford、UK AISI 等机构于 2026 年 10 月 19 日发布 72 页综述「Emerging Trends in AI Agent Evaluation」，用 How、What、Who 三个维度梳理智能体评测的 33 个趋势。",
+      "source": {
+        "name": "X：邵猛 (@shao__meng)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/mx0o8qmfi1493mpwq72f6rv9e",
+        "original": "https://x.com/shao__meng/status/2112491996313174111"
+      },
+      "publishedAt": "2026-10-20T10:31:54.000Z",
+      "discoveredAt": "2026-10-20T10:44:19.798Z",
+      "category": "paper",
+      "score": 66,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/mx0o8qmfi1493mpwq72f6rv9e"
+      }
+    },
+    {
+      "id": "eef4xo7gpjvmos2bb9pbik4cc",
+      "title": "Waymo 宣布 2027 年在马德里推出全自动驾驶网约车",
+      "originalTitle": "¡Hola, Region of Madrid! 🇪🇸 We’re thrilled to announce that we’re coming to Spain, beginning with Madrid. This will be our first region...",
+      "summary": "Waymo 宣布将进入西班牙，首站落地马德里，计划 2027 年在当地推出全自动驾驶网约车服务。这将是 Waymo 在西班牙的首个区域，也是其在欧盟的第二个区域。",
+      "source": {
+        "name": "X：Waymo (@Waymo)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/eef4xo7gpjvmos2bb9pbik4cc",
+        "original": "https://x.com/Waymo/status/2112487274361307522"
+      },
+      "publishedAt": "2026-10-20T10:13:08.000Z",
+      "discoveredAt": "2026-10-20T10:13:33.681Z",
+      "category": "industry",
+      "score": 37,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/eef4xo7gpjvmos2bb9pbik4cc"
+      }
+    },
+    {
+      "id": "in0zmqupombvlz82k0pczvlbn",
+      "title": "DeepSeek 以 Apache-2.0 开源高性能推理框架 DeepInfer",
+      "originalTitle": "DeepSeek 开源 DeepInfer",
+      "summary": "DeepSeek 以 Apache-2.0 许可开源了高性能大规模推理框架 DeepInfer，代码在 https://github.com/deepseek-ai/DeepInfer。支持特性包括优化的 kernel 与模型采样运行时、Attention DP / 均衡 CP、MoE EP + EPLB、DSpark 与置信度调度验证、SWA bounded replay、异步调度（零开销 batch 调度器）、batch-invariant 推理、确定性采样和结构化输出。",
+      "source": {
+        "name": "X：马东锡 NLP (@dongxi_nlp)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/in0zmqupombvlz82k0pczvlbn",
+        "original": "https://x.com/dongxi_nlp/status/2112480169046999044"
+      },
+      "publishedAt": "2026-10-20T09:44:54.000Z",
+      "discoveredAt": "2026-10-20T10:13:30.399Z",
+      "category": "ai-products",
+      "score": 61,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/in0zmqupombvlz82k0pczvlbn"
+      }
+    },
+    {
+      "id": "qh1rsccwh1vkyo7v0mj49wmkd",
+      "title": "DeepSeek 完全开源自研推理框架 DeepInfer",
+      "originalTitle": "DeepSeek 把自己低价的秘密武器推理框架给全部开源了",
+      "summary": "DeepSeek 宣布将自研推理框架 DeepInfer 完全开源，代码地址 github.com/deepseek-ai/DeepInfer。官方称 DeepInfer 在生产环境中支撑 DeepSeek-V4.1-Flash，实现高吞吐和低延迟，开源旨在帮助社区降低算力成本与能耗。作者认为这将推动所有模型降价。",
+      "source": {
+        "name": "X：Oran Ge (@oran_ge)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/qh1rsccwh1vkyo7v0mj49wmkd",
+        "original": "https://x.com/oran_ge/status/2112486001184850341"
+      },
+      "publishedAt": "2026-10-20T10:08:05.000Z",
+      "discoveredAt": "2026-10-20T10:11:30.005Z",
+      "category": "ai-products",
+      "score": 67,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/qh1rsccwh1vkyo7v0mj49wmkd"
+      }
+    },
+    {
+      "id": "eycou2frneqq8zvxyscm4xsv1",
+      "title": "小红书 AllSpark 提出 ROSS：让模型重学训练中自生成的 rollout",
+      "originalTitle": "训练中自己生成的 Rollout，模型还能学到什么？小红书 AllSpark 提出 ROSS",
+      "summary": "小红书 AllSpark Team 提出 ROSS，让模型重新学习训练中自己生成的 rollout，通过筛选有价值轨迹片段并保留完整上下文做选择性监督。基于 Qwen3.6-35B-A3B，该方法在单轮 RL 中把数学均分从 75.19% 提至 76.98%、代码从 42.09% 提至 44.21%，MOPD 均分从 58.40% 提至 62.20%。",
+      "source": {
+        "name": "公众号：小红书技术（dots.llm）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/eycou2frneqq8zvxyscm4xsv1",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg%3D%3D&mid=2247496737&idx=1&sn=cdda54428440d6c7fbf604d8336bb171"
+      },
+      "publishedAt": "2026-10-20T09:59:00.000Z",
+      "discoveredAt": "2026-10-20T10:05:44.398Z",
+      "category": "paper",
+      "score": 47,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/eycou2frneqq8zvxyscm4xsv1"
+      }
+    },
+    {
+      "id": "mnqboa5pusqz9brarpfutz57b",
+      "title": "Waymo 宣布进军西班牙，2027 年在马德里大区迎接首批乘客",
+      "originalTitle": "¡Llegamos a Madrid! Waymo is coming to Spain",
+      "summary": "Waymo 宣布为在西班牙马德里大区推出全自动驾驶出行服务奠定基础，目标 2027 年迎来首批乘客。未来数日其电动 Jaguar I-PACE 车辆将现身当地街头，先以人工驾驶开始，再由当地受训的自动驾驶专家进行技术验证。Waymo 称已累计完成逾 2000 万次行程、400 万公里全自动驾驶里程，在其运营城市中涉及重伤或更严重事故的比例比人类司机低 95%。",
+      "source": {
+        "name": "Waymo：Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/mnqboa5pusqz9brarpfutz57b",
+        "original": "https://waymo.com/blog/2026/10/waymo-in-madrid-region"
+      },
+      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "discoveredAt": "2026-10-20T10:03:31.141Z",
+      "category": "industry",
+      "score": 60,
+      "selected": true,
+      "reason": "Waymo 官方宣布进入西班牙市场，给出了落地时间表、分阶段部署方式和安全数据，读者可了解其全球扩张节奏。",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/mnqboa5pusqz9brarpfutz57b"
+      }
+    },
+    {
+      "id": "acrg31bdkw2dqqduudi3zhzfd",
+      "title": "外交部回应美政府要求机构停用 DeepSeek：反对将科技经贸问题政治化",
+      "originalTitle": "外交部回应美政府要求机构停用 DeepSeek：中方反对将科技经贸问题政治化",
+      "summary": "针对美国政府要求其机构停止使用 DeepSeek 等中国 AI 工具的报道，外交部发言人毛宁 10 月 20 日在例行记者会上回应称，中方一贯反对泛化国家安全概念、将科技经贸问题政治化，将坚决维护中国企业的合法权益。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/acrg31bdkw2dqqduudi3zhzfd",
+        "original": "https://www.ithome.com/1/015/434.htm"
+      },
+      "publishedAt": "2026-10-20T09:20:36.667Z",
+      "discoveredAt": "2026-10-20T09:52:27.506Z",
+      "category": "industry",
+      "score": 63,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/acrg31bdkw2dqqduudi3zhzfd"
+      }
+    },
+    {
+      "id": "ctt0cgc9e1ae0i3apvcje27uz",
+      "title": "DRW 创始人 Don Wilson 谈 CoreWeave 15% 债券、GPU 期货与 token 价差",
+      "originalTitle": "CoreWeave 借 15%，因为没人报得出四年后一块 B200 的价",
+      "summary": "DRW 创始人 Don Wilson 在 Odd Lots 播客中解读 CoreWeave 15% 收益率债券，认为它衡量的是对冲工具的缺口，GPU 期货可让 neocloud 通过 basis trade 降低融资成本。",
+      "source": {
+        "name": "X：Saito 硬地骇客 (@SaitoWu)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ctt0cgc9e1ae0i3apvcje27uz",
+        "original": "https://x.com/SaitoWu/status/2112478527052447964"
+      },
+      "publishedAt": "2026-10-20T09:38:23.000Z",
+      "discoveredAt": "2026-10-20T09:43:15.928Z",
+      "category": "opinion",
+      "score": 54,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ctt0cgc9e1ae0i3apvcje27uz"
+      }
+    },
+    {
+      "id": "h19b1bl3zmaku5eydci69hg7v",
+      "title": "DeepSeek 开源自研推理框架 DeepInfer",
+      "originalTitle": "🚀 Introducing DeepInfer, our in-house inference framework, now fully open source!",
+      "summary": "DeepSeek 宣布其自研推理框架 DeepInfer 完全开源，代码托管在 http://github.com/deepseek-ai/DeepInfer。该框架以高吞吐、低延迟支撑 DeepSeek-V4.1-Flash 的大规模推理，官方称开放生产技术栈旨在帮助社区降低算力成本与能耗。",
+      "source": {
+        "name": "X：DeepSeek (@deepseek_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/h19b1bl3zmaku5eydci69hg7v",
+        "original": "https://x.com/deepseek_ai/status/2112476496283775135"
+      },
+      "publishedAt": "2026-10-20T09:30:19.000Z",
+      "discoveredAt": "2026-10-20T09:43:14.526Z",
+      "category": "ai-products",
+      "score": 64,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/h19b1bl3zmaku5eydci69hg7v"
+      }
+    },
+    {
+      "id": "mvja9pbjw8jhgzqf91k0yztwb",
+      "title": "社区实测面壁 MiniCPM-V 4.7 35B-A3B：iPhone 17 Pro Max 上 13+ tokens/s 端侧多模态推理",
+      "originalTitle": "Great to see community experiments with MiniCPM-V 4.7! Thanks @techNmak for sharing your neo-brutalist portfolio UI. Curious to see what ...",
+      "summary": "@techNmak 用面壁 MiniCPM-V 4.7 35B-A3B 实验构建了一个 Neo-Brutalist 风格的作品集 UI，OpenBMB 转发致谢并期待其后续作品。该模型总参数 35B、每次仅激活 3B，在 iPad Pro M4（16GB）上达 17+ tokens/s、iPhone 17 Pro Max 上达 13+ tokens/s，优化移动端设置下内存占用约 3GB；另有面向 OCR、图表、数学和通用理解的 1B 紧凑版本，两个版本均支持 256K 上下文窗口，权重、推理代码和微调代码开源，GitHub 与 Hugging Face 可获取。",
+      "source": {
+        "name": "X：面壁智能 OpenBMB (@OpenBMB)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/mvja9pbjw8jhgzqf91k0yztwb",
+        "original": "https://x.com/OpenBMB/status/2112474103999520787"
+      },
+      "publishedAt": "2026-10-20T09:20:48.000Z",
+      "discoveredAt": "2026-10-20T09:41:15.263Z",
+      "category": "industry",
+      "score": 62,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/mvja9pbjw8jhgzqf91k0yztwb"
+      }
+    },
+    {
+      "id": "zfgvybo6zn5zefitfkn2hnipb",
+      "title": "MiniCPM-V 4.7 本地演示：数据与图表自动生成完整分析报告",
+      "originalTitle": "From data and charts to full reports, running locally. Great to see @aiwithsally putting MiniCPM-V 4.7 to work in an automated reporting ...",
+      "summary": "面壁智能 OpenBMB 转发 @aiwithsilly 的演示，用 MiniCPM-V 4.7 35B-A3B 在本机跑自动化报告生成，输入结构化数据与图表，输出含记分卡、分部拆解、利润率驱动与多空观点的长篇 markdown 报告，无需 API 和云端。演示称模型一次读取图表和密集表格并关联数据推导结论，得益于 35B 总参数仅约 3B 激活的 MoE 架构，GitHub 和 Hugging Face 已提供下载。",
+      "source": {
+        "name": "X：面壁智能 OpenBMB (@OpenBMB)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/zfgvybo6zn5zefitfkn2hnipb",
+        "original": "https://x.com/OpenBMB/status/2112475485125181877"
+      },
+      "publishedAt": "2026-10-20T09:26:18.000Z",
+      "discoveredAt": "2026-10-20T09:41:15.256Z",
+      "category": "tip",
+      "score": 58,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/zfgvybo6zn5zefitfkn2hnipb"
+      }
+    },
+    {
+      "id": "mdffr2efwe71hvatn9rjuzxe1",
+      "title": "杨丽萍与 Seedance 2.5 共舞、胡彦斌用 AI Coding 弹光束：火山引擎 AI 参演 2026 美好奇妙夜",
+      "originalTitle": "与杨丽萍“共舞”、用光束弹琴：AI如何“参演”这届美好奇妙夜？",
+      "summary": "2026 美好奇妙夜上，杨丽萍在《雀之灵》中与 Seedance 2.5 生成的数字孔雀同步起舞，靠的是 Seedance 2.5 的动作迁移能力。火山引擎智能视频云以“巨幕超分”方案把 720p/1080p 的 AI 素材提升到 8K/16K，撑起 20 米级舞台巨幕。胡彦斌则与 TRAE 社区创作者用 AI Coding 做出五道激光琴弦，触碰光束即触发声音。",
+      "source": {
+        "name": "公众号：火山引擎"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/mdffr2efwe71hvatn9rjuzxe1",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI0NzU1NzI5NQ%3D%3D&mid=2247545002&idx=1&sn=f01679f735ab108e3a05a957bd0060a8"
+      },
+      "publishedAt": "2026-10-20T08:01:13.000Z",
+      "discoveredAt": "2026-10-20T09:36:20.585Z",
+      "category": "industry",
+      "score": 36,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/mdffr2efwe71hvatn9rjuzxe1"
+      }
+    },
+    {
+      "id": "wk23pmfbf9umk5xxu3d9y2312",
+      "title": "OpenAI 与 Meta 在美国司法会议警告深度伪造将威胁诉讼证据可靠性",
+      "originalTitle": "OpenAI 与 Meta 齐发声：深度伪造将严重威胁法律诉讼中的证据可靠性",
+      "summary": "OpenAI 与 Meta 代表在 10 月 15 日的美国司法会议证据规则咨询委员会会议上表示，AI 驱动的深度伪造将严重威胁法律诉讼中的证据可靠性。OpenAI 政策顾问 Shira Anderson 称未来将无法通过科学手段识别 AI 生成图像，Meta 的 Devin Norder 称人类已无法分辨真实媒体与最近几代前沿 AI 模型生成的媒体。",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/wk23pmfbf9umk5xxu3d9y2312",
+        "original": "https://www.ithome.com/1/015/421.htm"
+      },
+      "publishedAt": "2026-10-20T08:50:47.533Z",
+      "discoveredAt": "2026-10-20T09:31:13.072Z",
+      "category": "industry",
+      "score": 54,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/wk23pmfbf9umk5xxu3d9y2312"
+      }
+    }
+  ],
+  "page": {
+    "count": 50,
+    "hasMore": true,
+    "nextCursor": "it3.eyJhIjoxNzkyNDg4NjczMDcyLCJpIjoid2syM3BtZmJmOXVtazV4eHUzZDl5MjMxMiIsImMiOiI2OTY2YzIwZTk4NTAifQ"
+  }
+}

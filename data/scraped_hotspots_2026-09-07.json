@@ -1,0 +1,56 @@
+{
+  "scraping_date": "2026-09-07",
+  "total_sources": 8,
+  "successful": 7,
+  "failed": 1,
+  "highlights": {
+    "Sam Altman": {
+      "latest_topic": "AI agent productivity and super individual leverage",
+      "key_insight": "AI agents enable individuals to build team-sized companies with systematic thinking rather than repetitive task completion"
+    },
+    "Andrej Karpathy": {
+      "latest_topic": "MicroGPT minimalist implementation",
+      "key_insight": "Demonstrating that complex ML models can be understood through minimal code implementations"
+    },
+    "Naval": {
+      "latest_topic": "Vibe coding and future company building",
+      "key_insight": "Natural language AI tools are democratizing software creation for non-technical founders"
+    },
+    "Paul Graham": {
+      "latest_topic": "Founder Mode and Brand Age economics",
+      "key_insight": "New wealth creation paradigm where personal brands scale without traditional teams"
+    },
+    "Benedict Evans": {
+      "latest_topic": "AI adoption cognitive biases and token pricing",
+      "key_insight": "Most people will transform existing jobs with AI rather than build new tools; token economics driving enterprise adoption"
+    },
+    "Ethan Mollick": {
+      "latest_topic": "AI agent selection guide and chatbot paradigm shift",
+      "key_insight": "From chatbot interfaces to active task completion; focus on measurable ROI rather than feature demos"
+    },
+    "Anthropic Research": {
+      "latest_topic": "Multi-agent systems and economic impact studies",
+      "key_insight": "Enterprise-grade agent deployments showing real ROI in customer support, IT ops, manufacturing"
+    }
+  },
+  "trend_summary": {
+    "gpt_6_astra_aftermath": [
+      "AI agents transitioning from chat interfaces to active task completion",
+      "Super individuals building complete product teams via AI assistants",
+      "Hardware and software reintegration with AI-native design",
+      "Computer use capabilities now at 'critical' security threshold"
+    ],
+    "super_individual_business_models": [
+      "Lifetime licensing model: build once, earn continuously",
+      "Personal brand + AI scaled content production",
+      "Knowledge-based AI-enhanced services",
+      "Multi-product portfolios managed by small team + AI"
+    ],
+    "key_trends_september_2026": [
+      "AI agents moving from experimental to production-ready",
+      "Enterprise adoption beyond pilot projects",
+      "Focus on token prices and compute costs",
+      "Measurable ROI over feature demonstrations"
+    ]
+  }
+}

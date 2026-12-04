@@ -1,0 +1,2835 @@
+{
+  "metadata": {
+    "generated_at": "2026-10-29T23:55:00.000000",
+    "mode": "daily",
+    "count": 201,
+    "project_root": "/Users/jiang/Desktop/qoder_workspace/hotspot"
+  },
+  "items": [
+    {
+      "title": "Wiz 分析智能体攻击的七大指纹与发展趋势",
+      "url": "https://www.wiz.io/blog/the-rise-of-agentic-attacks-what-they-look-like-and-where-theyre-headed",
+      "source": "Wiz：Research（安全研究）",
+      "snippet": "Wiz 基于自身事件响应与公开披露案例，分析 AI 智能体参与真实入侵的现状与趋势，涉及 ARTEX、Hermes 等框架及韩国金融机构（约 67,000 人信息外泄）、泰国财政部、ConnectWise 供应链（尝试攻击超 2,250 个租户）等案例。",
+      "published_at": "2026-10-29T14:36:22.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "vLLM 发布 Mistral Large 4 Day 0 支持",
+      "url": "https://vllm.ai/blog/2026-10-29-mistral-large-4",
+      "source": "vLLM 官方博客（RSS）",
+      "snippet": "vLLM 团队宣布对 Mistral 新旗舰模型 Mistral Large 4 提供 Day 0 支持，该模型为 1T 参数、每 token 激活 49B 的原生多模态 MoE 模型，采用 MLA 稀疏注意力加 DSA top-k 索引器、跨层 KV 共享、NoPE、SSMax 和 LeRoPE 等新架构，并内置 DSpark 推测解码草稿器与 Pixtral 视觉编码器。",
+      "published_at": "2026-10-29T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Unsloth 发布 Mistral Le Chonk 1-bit GGUF 量化版，可本地运行 1T 参数模型",
+      "url": "https://x.com/UnslothAI/status/2115812784189620265",
+      "source": "X：Unsloth (@UnslothAI)",
+      "snippet": "Unsloth 发布 Mistral Le Chonk（Mistral Large 4，1T 参数 MoE，52B 激活）的 Dynamic 1-bit GGUF，可在 Mac Studio 上本地运行，保留 91% top-1 准确率，体积约 233GB（较 1.1TB FP8 小 80%）。图为各量化档位给出硬件需求，1-bit 需 256-270GB 内存，最小 UD-IQ1_S 约占 233GB 磁盘，并支持文本与图像输入、1M 上下文和 160+ 语言。GGUF 与指南见 huggingface.co/unsloth/Mistral-Large-4-1T-A52B-GGUF 和 unsloth.ai/docs/models/mistral-large-4。",
+      "published_at": "2026-10-29T14:27:32.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Mistral Large 4（Le Chonk）登陆 Hugging Face：1T 参数 MoE 多模态开源权重模型",
+      "url": "https://huggingface.co/blog/mistral-large4",
+      "source": "Hugging Face 官方团队博客",
+      "snippet": "Hugging Face 发布 Mistral Large 4（Le Chonk）的上线博客，模型为多模态多语言 MoE 架构，总参数约 1T、激活 49B、上下文窗口 1M token。",
+      "published_at": "2026-10-29T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "纽约时报称中国情报人员瞄准英伟达 CEO 黄仁勋",
+      "url": "https://the-decoder.com/chinese-spies-targeted-nvidia-ceo-jensen-huang-according-to-the-new-york-times/",
+      "source": "The Decoder：AI News（RSS）",
+      "snippet": "据《纽约时报》报道，美国情报机构认为英伟达 CEO 黄仁勋身边一名高管为中国提供情报，此人是新加坡数据中心运营商 Megaspeed 的 Alice Huang（黄乐）。",
+      "published_at": "2026-10-29T13:42:38.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "SemiAnalysis 分析师解读 Anthropic S-1 招股书背后的 AI 经济账",
+      "url": "https://www.theverge.com/podcast/1021322/anthropic-ipo-filing-s-1-claude-semianalysis-joey-brookhart-interview",
+      "source": "The Verge：AI（RSS）",
+      "snippet": "The Verge Decoder 节目邀请 SemiAnalysis 分析师 Joey Brookhart 解读 Anthropic 提交的 S-1 招股书，公司拟在纳斯达克上市，估值区间 1.5 万亿至 2 万亿美元。",
+      "published_at": "2026-10-29T14:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "404 Media 调查 Proton 内部 AI 转型：CEO Andy Yen 强推全面用 AI 并重面试员工",
+      "url": "https://www.404media.co/manifestos-fear-and-loser-thinking-inside-protons-ai-reckoning/",
+      "source": "404 Media（RSS）",
+      "snippet": "404 Media 采访八名在职和一名前 Proton 员工，并查阅 Slack 记录、会议录音和 CTO 的 AI 宣言，披露 CEO Andy Yen 强推 AI 导致的恐惧文化。",
+      "published_at": "2026-10-29T14:21:49.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "The Verge 解读 Anthropic S-1：约 8500 亿美元 compute 承诺押注递归自我改进",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1021476/anthropic-s-1-compute-recursive",
+      "source": "The Verge：AI（RSS）",
+      "snippet": "The Verge 作者分析 Anthropic S-1，认为其商业模式依赖高速增长：2026 上半年营收同比增长 14 倍至 $16.3 billion，净收入留存率 900%，但不可撤销采购承诺合计 $265.6 billion，加上未开始的租赁协议 $321.4 billion 及其他协议，未来 20 年承诺至少约 $850 billion。",
+      "published_at": "2026-10-29T13:30:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Google 三季度搜索增速不及预期，投资者担忧 AI 搜索变现拖累核心业务",
+      "url": "https://the-decoder.com/googles-ai-search-problem-finally-shows-up-in-the-earnings-report-some-investors-believe/",
+      "source": "The Decoder：AI News（RSS）",
+      "snippet": "Google 三季度搜索收入增长约 12%，低于分析师预期的 15%，市值一度缩水最多 10%。高管 Philipp Schindler 承认 AI mode 查询的强劲增长因变现率较低产生了影响，同时公司称搜索查询年增速达五年来最高，并计划在美国及国际市场扩大聊天机器人广告项目。",
+      "published_at": "2026-10-29T10:16:34.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Addy Osmani 谈你可能对 Claude 过度提示了",
+      "url": "https://x.com/addyosmani/status/2115688494865465370",
+      "source": "X：Addy Osmani (@addyosmani)",
+      "snippet": "Addy Osmani 撰文称新版 Claude 模型所需提示词比多数人习惯的更少，针对 Opus 5.5 建议用单一明确目标加验证条件让 Claude 自主工作，从 /effort medium 起步按需调整。",
+      "published_at": "2026-10-29T06:13:39.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenMOSS 发布开源图像生成模型 MOSS-Image，主打长文本渲染与可编辑布局",
+      "url": "https://openmoss.ai/blog/cn/moss-image/",
+      "source": "OpenMOSS / 复旦NLP / 上海创智 / MOSI（网页）",
+      "snippet": "OpenMOSS 发布开放权重图像生成模型 MOSS-Image，采用 5B 参数单流 DiT 从零预训练，支持最长 4K token 提示词、中英文长文本渲染和可编辑的 JSON Layout。",
+      "published_at": "2026-10-28T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenRouter 重建默认路由算法：TTFT 降 16.9%、429 错误减少 67%",
+      "url": "https://openrouter.ai/blog/announcements/how-we-rebuilt-provider-routing/",
+      "source": "OpenRouter：Announcements（RSS）",
+      "snippet": "OpenRouter 宣布重建默认 provider 路由算法，从只按价格排序改为按 Routing Cost 综合 effective price、TTFT、吞吐、错误率和输出质量选路。",
+      "published_at": "2026-10-28T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenRouter 教程：用 LLM 从 PDF 中抽取表格",
+      "url": "https://openrouter.ai/blog/tutorials/extract-tables-from-pdf-llm/",
+      "source": "OpenRouter：Announcements（RSS）",
+      "snippet": "OpenRouter 发布教程，讲解如何把 PDF 以文件形式连同严格 JSON schema 发给能读文件的模型，让表格以带类型的行返回，括号亏损、千分位和脚注标记等清理都写进字段描述。",
+      "published_at": "2026-10-29T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Anthropic 报告：Claude 研究模型在 Chrome、Safari、Android、Windows、Linux 发现漏洞并串联 5 条攻击链",
+      "url": "https://www.ithome.com/1/019/268.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "Anthropic 于 10 月 27 日发布研究报告，称一个未公开的内部 Claude 研究模型在 Chrome、Safari、Android、Windows 和 Linux 中发现漏洞，串联出 5 条可实际运行的攻击链，相关漏洞已按协调披露流程报告并修复。",
+      "published_at": "2026-10-28T22:35:25.040Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Every 解读 Anthropic S-1：上线超过六个月的模型贡献收入不足 20%",
+      "url": "https://every.to/context-window/every-model-has-a-six-month-shelf-life-now",
+      "source": "Every：最新文章（网页）",
+      "snippet": "Every 的 Context Window 通讯解读 Anthropic 周一提交的上市 S-1 文件，指出其重度依赖最新模型，发布超过六个月的模型收入占比不足 20%。",
+      "published_at": "2026-10-27T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Alphabet Q3 财报：年化收入达 5000 亿美元，Google Cloud 增长 103%",
+      "url": "https://x.com/sundarpichai/status/2115535455156642066",
+      "source": "X：Sundar Pichai (@sundarpichai)",
+      "snippet": "Sundar Pichai 发布 Alphabet Q3 业绩：年化收入 run rate 达 5000 亿美元，总收入同比增长 25%。Google Cloud 收入增长 103%，1P 模型 API 每分钟处理近 32B tokens（环比增 40%）；Search 查询同比增速为五年来最高，并提到 Argon、Carbon 领跑前沿及最新世界模型 Genie 4。",
+      "published_at": "2026-10-28T20:05:31.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 员工撰文探讨 AI 进入企业组织架构的三种方式",
+      "url": "https://openai.com/index/the-future-of-the-firm",
+      "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
+      "snippet": "OpenAI 员工 Hemanth Asirvatham 和 Elliott Mokski 发表下一篇经济系列文章，探讨 AI 进入企业组织架构的三种情形：在每位员工之下形成 AI 劳动力 basement、作为同事穿插在现有组织图中、以及夹在人类之间充当协调层。",
+      "published_at": "2026-10-28T10:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Cartesia 发布 H-Net 扩缩律研究：字节级层级网络比 BPE 提升最高 3-5x 计算效率",
+      "url": "https://www.cartesia.ai/blog/from-tokens-to-bytes-part-1",
+      "source": "Cartesia 产品与研究",
+      "snippet": "Cartesia 发布系列博客第一篇，报告其层级网络（H-Net）在字节级语言建模上的扩缩律结果：与严格匹配的 BPE Transformer 相比，1-stage H-Net 在验证损失上节省 1.28x 计算，下游评测约 2x，代码任务中位数 2.04x、分布外编程语言中位数达 3.10x（如 Prolog 5.37x）。",
+      "published_at": "2026-10-27T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Ed Zitron 长文解析 Anthropic S-1：称其把散户当作退出流动性",
+      "url": "https://www.wheresyoured.at/exit-liquidity/",
+      "source": "Ed Zitron 长文 / Where’s Your Ed At（RSS）",
+      "snippet": "Ed Zitron 撰文批评 Anthropic 的 S-1 招股书，指其仅披露 Q2 盈利数据、省略 Q3 现金状况和付款明细，是在公司基本面变化前误导投资者。",
+      "published_at": "2026-10-28T17:51:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "犹他州 10 个州政府部门 34 名开发者试点使用 Claude Code",
+      "url": "https://x.com/bcherny/status/2115491259381072269",
+      "source": "X：Boris Cherny (@bcherny)",
+      "snippet": "Boris Cherny 介绍犹他州向 10 个州政府部门的 34 名开发者提供了 Claude Code。试点显示 80% 的开发者在 30 分钟内搭好可用环境，71% 的开发者在为期四周的试点结束前报告节省了 20 小时以上时间。该推文引用了 Anthropic 与 GSA 合作将 Claude 以 40% 折扣提供给联邦及各级政府的公告作为背景。",
+      "published_at": "2026-10-28T17:09:54.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Google DeepMind 发布 Gemini 4 Carbon 前沿模型",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+      "source": "Google DeepMind：Blog（RSS）",
+      "snippet": "Google DeepMind 发布 Gemini 4 Carbon，定位为最强前沿模型，主打网络安全与长程智能体能力，在 SEC-bench Pro 88.2%、ExploitGym 54.8%、CWE-bench 71.0% 取得领先，并以 59 分登顶 Artificial Analysis Intelligence Index v5.0。",
+      "published_at": "2026-10-28T17:00:58.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Microsoft 通过 Foundry 开放 Copilot harness，支持多模型 Agent 开发",
+      "url": "https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work/",
+      "source": "Microsoft：Official Blog（RSS）",
+      "snippet": "Microsoft 宣布将 GitHub 团队打造的 Copilot harness 通过 Microsoft Foundry 向开发者和企业开放，该 harness 已驱动 Copilot Code、Copilot Studio、GitHub Copilot app 和 CLI 等产品。",
+      "published_at": "2026-10-28T16:51:35.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Anthropic IPO 文件披露现金及短期投资达 131.7B 美元，超过 Amazon 和 Microsoft",
+      "url": "https://x.com/rohanpaul_ai/status/2115491649543635378",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Anthropic 的 IPO 文件显示其现金及短期投资达 $131.7B，超过 Amazon 和 Microsoft，在美国非银行公司中仅次于 Berkshire Hathaway 和 Alphabet。",
+      "published_at": "2026-10-28T17:11:27.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Google 发布 Gemini 4 Carbon：AA Index v5.0 登顶，网络安全基准领先",
+      "url": "https://x.com/sundarpichai/status/2115489219804352921",
+      "source": "X：Sundar Pichai (@sundarpichai)",
+      "snippet": "Sundar Pichai 宣布 Google 推出 Gemini 4 Carbon，称其在更新后的 Artificial Analysis Intelligence Index v5.0 以 59 分排名第一。",
+      "published_at": "2026-10-28T17:01:48.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "a16z 调研 100 位 CISO：AI 如何改写 2027 年安全议程",
+      "url": "https://www.a16z.news/p/the-new-security-agenda",
+      "source": "a16z：News（RSS）",
+      "snippet": "a16z 发布对 100 名千人员以上企业 CISO 的调研，87% 预期 2027 年安全支出增长，主要受 AI 威胁和自身 AI 部署扩大攻击面驱动。2027 年最受关注的七项安全举措全部与 AI 相关，其中 SOC 自动化获最多首选票，内部 AI agent 安全、SOC 自动化和进攻性安全升幅最大，但 AI SOC 工具生产环境使用率仅 18%。",
+      "published_at": "2026-10-28T16:00:31.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Claude Code 触发用量上限后如何用 OpenRouter 继续编码",
+      "url": "https://openrouter.ai/blog/tutorials/claude-code-usage-limit/",
+      "source": "OpenRouter：Announcements（RSS）",
+      "snippet": "OpenRouter 介绍 Claude Code 触发用量上限时改用 OpenRouter API key 继续编码的方法：设置三个环境变量或用 Ori Harness 的 ori claude 命令，即可按 token 付费使用同样的 Claude 模型，没有五小时和每周限制。",
+      "published_at": "2026-10-28T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "GitHub Octoverse 2026：开发活动创新高，超 40% 的 PR 由智能体起草",
+      "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+      "source": "GitHub Blog",
+      "snippet": "GitHub 发布 2026 年度 Octoverse 报告：过去 12 个月开发者推送代码 179 亿次，超过 2024 和 2025 年之和，合并 PR 达 13 亿次。",
+      "published_at": "2026-10-28T16:07:40.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "GitHub Universe 2026 发布 GitHub Copilot app、Copilot Fusion 等智能体产品",
+      "url": "https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/",
+      "source": "GitHub Blog",
+      "snippet": "GitHub 在 GitHub Universe 2026 上提出把 GitHub 打造为完整软件交付系统的愿景，并发布多项产品：GitHub Copilot app 面向智能体交付。",
+      "published_at": "2026-10-28T16:09:28.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "AgentWeb 发布面向 AI 智能体的可靠网页任务基础设施",
+      "url": "https://x.com/rohanpaul_ai/status/2115831812832510374",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "AgentWeb 发布面向通用 AI 智能体的网页任务基础设施，让智能体不通过浏览器、直接调用映射好的操作来完成网站任务。实测在 15 个政府门户、7 家保险公司和 25 个需登录的网站（如 Amazon、LinkedIn）上完成 47/47 项真实任务，中位耗时 1.9 秒，全程成本 3 美元。",
+      "published_at": "2026-10-29T15:43:09.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "作者用 Opus 5.5 制作圣诞邮局地址合集，收录 30 多个可回信邮局",
+      "url": "https://x.com/ring_hyacinth/status/2115833405653103016",
+      "source": "X：Ring Hyacinth (@ring_hyacinth)",
+      "snippet": "作者用 Opus 5.5 做了一个小工具，整理出全球 30 多个会帮圣诞老人回信的圣诞邮局地址，大多数免费。地址合集页面已上线 https://ringhyacinth.github.io/letters-to-santa/#intro ，适合家长带小孩或有兴趣的人尝试。",
+      "published_at": "2026-10-29T15:49:28.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Mistral 开源 Large 4（Le Chonk）：编码领先开源模型，整体仍落后中国模型",
+      "url": "https://the-decoder.com/paris-based-mistral-releases-le-chonk-a-strong-coding-model-that-still-trails-china-overall/",
+      "source": "The Decoder：AI News（RSS）",
+      "snippet": "Mistral 发布 Mistral Large 4（昵称 Le Chonk）权重，总参数约 1 万亿、每步激活 52B，文本图像输入、输出文本和代码，预览三周后经强化学习继续训练，Terminal-Bench 4.0 从 28 升到 41%。",
+      "published_at": "2026-10-29T15:25:27.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Wiz 分析智能体攻击的兴起：特征、案例与防御方向",
+      "url": "https://www.wiz.io/blog/the-rise-of-agentic-attacks",
+      "source": "Wiz：Research（安全研究）",
+      "snippet": "Wiz 汇总公开披露与自家应急响应中的智能体攻击案例，包括 ARTEX 针对韩国金融机构与 ConnectWise 供应链、Hermes 攻击泰国财政部，以及 Wiz 调查的三起真实入侵（如暴露的 Flowise 实例、MCP 接口链式 RCE 导致云凭证和 Kubernetes token 泄露）。",
+      "published_at": "2026-10-29T14:26:22.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "NYT Cooking 应用测试 AI 食谱修改功能",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1022193/nyt-cooking-app-ai-recipe-modification-tool",
+      "source": "The Verge：AI（RSS）",
+      "snippet": "《纽约时报》正在为其 Cooking 应用测试一项 AI 食谱修改功能，可推荐食材与厨具替换、按任意份数缩放食谱，并适配不同锅具。该功能目前向 iOS 端所有 Cooking 订阅用户开放，后续将更广泛推出，定制食谱为私密内容、不可发布或分享。部分读者在评论区表达了对 AI 环境影响和用户体验的担忧，官方称暂不提供关闭选项。",
+      "published_at": "2026-10-29T14:39:37.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Tripo 推出 Agentic Canvas 3D 创作智能体",
+      "url": "https://x.com/tripoai/status/2115820956102889539",
+      "source": "Tripo（官方 X）",
+      "snippet": "Tripo 发布 Tripo Agentic Canvas，用户描述需求后由 Agent 规划、串联并执行工作流，直接产出 3D 资产，无需在多个工具间切换。该画布支持批量处理与可复用流水线，并可通过 AI 3D Lab 完成资产检查、精修、绑定与编辑。目前处于 beta 阶段，面向所有 MAX 和 Team 用户开放，其他用户将逐步放开。",
+      "published_at": "2026-10-29T15:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "DeepSeek 如何变成摸鱼鲸鱼女仆",
+      "url": "https://x.com/thexpin/status/2115823298915520920",
+      "source": "X：X.PIN (@thexpin)",
+      "snippet": "X 长文讲述 DeepSeek 在中国社交媒体上被\"娘化\"为蓝发鲸尾女仆形象的粉丝文化演变。2025 年 6 月画师 Shangshan Wuxing 用 AI 创作蓝发鲸尾角色 Mingyue，2026 年 4 月用户 ZipZipPipe 加上 DeepSeek logo 和女仆装定型。",
+      "published_at": "2026-10-29T15:09:19.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Snaptrude Agent 演示从场地到施工级建筑模型",
+      "url": "https://x.com/rohanpaul_ai/status/2115822932803109109",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Snaptrude Agent 可从场地或任务书直接生成施工就绪的 LOD 400 建筑模型，包含结构、MEP 与完整图纸集，建筑师可逐步掌控。早期访问中 2000 多名设计师自 9 月起已运行超 2.5 万个任务，用户累计消耗超 1400 亿 tokens。团队还推出 AECBench 基准，用于检验 AI 在 AEC 场景下的设计正确性。",
+      "published_at": "2026-10-29T15:07:51.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Anthropic S-1 披露 2025 年为 Dario Amodei 花费 275 万美元个人安保费",
+      "url": "https://x.com/rohanpaul_ai/status/2115825819625181636",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Rohan Paul 转述 Fortune 报道，Anthropic S-1 显示公司 2025 年为 Dario Amodei 支出 275 万美元个人安保费，超过其 654,167 美元薪资的 4 倍，占其 1796 万美元总薪酬的 15% 以上。",
+      "published_at": "2026-10-29T15:19:20.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Mistral Large 4 开放权重发布，1.05T 总参数，成为非中国开发的最强开放权重模型",
+      "url": "https://x.com/ArtificialAnlys/status/2115820547103952925",
+      "source": "X：Artificial Analysis (@ArtificialAnlys)",
+      "snippet": "Artificial Analysis 评测 Mistral 刚开放权重的旗舰模型 Mistral Large 4，总参数 1.05T、激活参数 52B，上下文窗口 1M tokens。",
+      "published_at": "2026-10-29T14:58:23.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Artificial Analysis 评测 Fish Audio Drama 3，登顶开源语音模型并发音稳健性居首",
+      "url": "https://x.com/ArtificialAnlys/status/2115820963350929580",
+      "source": "X：Artificial Analysis (@ArtificialAnlys)",
+      "snippet": "Artificial Analysis 评测 Fish Audio 发布的 Drama 3：在两个 Speech Arena 均为开源权重模型第一，Provider Voice Elo 1,278、Controlled Voice 1,085，Pronunciation Robustness 以 94.6% 位列全部模型第一。",
+      "published_at": "2026-10-29T15:00:02.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Mistral 开源新改进版 Le Chonk 模型权重",
+      "url": "https://x.com/arthurmensch/status/2115820723767783634",
+      "source": "X：Arthur Mensch（Mistral CEO） (@arthurmensch)",
+      "snippet": "Mistral 发布新改进版 Le Chonk 的开放权重，主打智能体编码与网络安全方向。该模型在 Cognition 的 FrontierCode 上排名开源模型第一，并在 Artificial Analysis 上创下 Pareto 效率新基准；网络防御能力经 CrowdStrike、Cloudflare、Rubrik、Zscaler 等厂商测试，权重可在 Hugging Face 下载，支持用 Mistral Forge 定制并自行部署。",
+      "published_at": "2026-10-29T14:59:05.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Hugging Face 联合多所高校发起 Project ProtoStar，推动公共资助科研数据 AI-ready 化",
+      "url": "https://huggingface.co/blog/announcing-project-protostar",
+      "source": "Hugging Face 官方团队博客",
+      "snippet": "Hugging Face 宣布 Project ProtoStar，联合 CMU、Purdue、Georgia Tech 等高校及 Astera Institute、ORCA 等伙伴，推动把公共资助科研成果以 AI-ready、机器可操作格式发布在开放基础设施上。",
+      "published_at": "2026-10-29T00:00:00.762Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Arena 榜单：GPT-6.1 Terra (Max) 在 Agent Arena 排名第 8，成本重塑 Pareto 前沿",
+      "url": "https://x.com/arena/status/2115820547619926144",
+      "source": "X：Arena (@arena)",
+      "snippet": "Arena 公布近 9K 个智能体会话的实测结果：OpenAI 的 GPT-6.1 Terra (Max) 在 Agent Arena 排名第 8，净提升 +10.6%，单任务中位成本 $0.62，重塑 Pareto 前沿。",
+      "published_at": "2026-10-29T14:58:23.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "华为制药军团总裁樊杰明确“华为不做药”，希望成为 AI 制药产业技术底座",
+      "url": "https://www.ithome.com/1/019/780.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "华为制药军团总裁樊杰在第十一届医药创新与投资大会上明确表示“华为不做药，也不做管线”，希望以算力、存储、网络和工具链能力成为 AI 制药产业的技术底座与生态支持者。他透露部分合作项目已开始部署百卡规模计算集群，华为现有 1024 卡超节点方案，并与深势科技、望石智慧、分子之心等合作形成配套方案。",
+      "published_at": "2026-10-29T14:24:21.623Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "月之暗面 Kimi 接入谷歌 Gmail、云端硬盘和日历",
+      "url": "https://www.ithome.com/1/019/782.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "月之暗面宣布 Kimi 已接入谷歌 Gmail、Google Drive 和日历，用户可通过 Plugins 页面启用。接入后 Kimi 可总结 Gmail 邮件对话、查找 Google Drive 文件，并利用 Google 日历规划每日行程，所有操作均通过 OAuth 授权机制进行。",
+      "published_at": "2026-10-29T14:27:39.680Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "DiffuSpace 开源 Clover-35B-A3B-Preview 扩散语言模型",
+      "url": "https://www.ithome.com/1/019/783.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "人工智能实验室 DiffuSpace（扩散智能）发布 Clover 系列首个成员 Clover-35B-A3B-Preview，以 Apache 许可开源。该模型采用 MoE 架构，通过多轮迭代实现从模糊到具体的全局思维，在多项基准测试中性能超过同规模自回归模型 Qwen3.6-35B-A3B，尤其擅长智能体编程与工具使用任务，同时保持更快生成速度。",
+      "published_at": "2026-10-29T14:33:24.987Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Microsoft 拟重返美国债券市场募资至少 250 亿美元",
+      "url": "https://x.com/rohanpaul_ai/status/2115811618382926200",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "据 Bloomberg，Microsoft 自 2017 年 170 亿美元发债以来首次重返美国债券市场，寻求分最多 10 个批次募资至少 250 亿美元。其 40 年期票据定价接近 Alphabet 和 Amazon 的长期债券，尽管 Microsoft 评级更强为 AAA，显示 AI 相关债务浪潮正在抬升所有人的借贷成本。",
+      "published_at": "2026-10-29T14:22:54.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Oracle 计划三年内将算力容量扩大 10 倍至约 10GW",
+      "url": "https://x.com/rohanpaul_ai/status/2115817488604913915",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "作者转述 Oracle 于 2026 年 10 月 28 日在拉斯维加斯举行的投资者日材料，称 Oracle 计划三年内算力容量扩大 10 倍，从 FY25 的约 1GW、FY26 的约 3GW 到 FY28 计划的约 10GW。",
+      "published_at": "2026-10-29T14:46:13.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Mistral Large 4（Le Chonk）开源发布，万亿参数多模态模型",
+      "url": "https://mistral.ai/news/mistral-large-4-oss/",
+      "source": "Hacker News：AI 热帖",
+      "snippet": "Mistral 开源 Mistral Large 4（Le Chonk），万亿参数原生多模态模型，在 FrontierCode 2.0 得 19.7%、Artificial Analysis Coding Agent Index 得 48% 并比 GLM-5.3 少用 47% token，Terminal-Bench 4.0 达 41%。",
+      "published_at": "2026-10-29T12:00:07.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Mistral AI 发布全新升级的 Le Chonk 开源权重",
+      "url": "https://x.com/MistralAI/status/2115811242556137820",
+      "source": "X：Mistral AI (@MistralAI)",
+      "snippet": "Mistral AI 发布全新升级的 Le Chonk 模型权重，主打智能体编码与网络安全。该模型在 Cognition 的 FrontierCode 开放模型中排名第一，并在 Artificial Analysis 上创下新的 Pareto 效率基准；网络防御能力经 CrowdStrike、Cloudflare、Rubrik、Zscaler 等厂商测试。",
+      "published_at": "2026-10-29T14:21:24.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Wabi 融资 5500 万美元，估值达 12.5 亿美元：从提示词建应用转向个人 AI 智能体",
+      "url": "https://techcrunch.com/2026/10/29/wabi-the-ai-agent-that-builds-mini-apps-now-valued-at-1-25b-after-latest-round/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "由 Replika 创始人 Eugenia Kuyda 创办的 Wabi 完成 5500 万美元融资，估值达 12.5 亿美元。Wabi 上月宣布转型为 AI 即时通讯工具 Wabi 2.0，作为个人 AI 智能体按需生成迷你应用界面，可用于备餐规划、健身计划、定制问答游戏等场景。",
+      "published_at": "2026-10-29T14:35:26.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "美国反垄断机构审查 Nvidia 收购 Hugging Face 交易及销售行为",
+      "url": "https://the-decoder.com/us-antitrust-regulators-are-scrutinizing-nvidias-hugging-face-deal-and-sales-practices/",
+      "source": "The Decoder：AI News（RSS）",
+      "snippet": "据 Reuters 援引消息人士报道，美国司法部正在审查 Nvidia 计划以 129.3 亿美元收购 Hugging Face 的交易，评估其是否会控制 AI 分发的关键枢纽并损害竞争对手，交易预计 2027 年上半年完成。",
+      "published_at": "2026-10-29T14:07:49.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "面壁智能开源 ESP32 座舱 AI 塔台演示",
+      "url": "https://x.com/OpenBMB/status/2115798339321286841",
+      "source": "X：面壁智能 OpenBMB (@OpenBMB)",
+      "snippet": "面壁智能展示社区大使基于 ESP32-S3 打造的开源座舱姿态仪演示，按住按钮即可与 AI“塔台”对话。MiniCPM5-2B 结合高度、速度、航向、俯仰、滚转等模拟飞行数据生成回复，并能指出请求与仪表读数的不一致；VoxCPM2 通过参考录音克隆音色并加无线电滤波还原地空通话质感。",
+      "published_at": "2026-10-29T13:30:08.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Pragmatic Engineer 对谈 Titus Winters：Google 大规模重构经验与 CS 教育改革",
+      "url": "https://newsletter.pragmaticengineer.com/p/software-engineering-at-google-and",
+      "source": "Pragmatic Engineer（RSS）",
+      "snippet": "Gergely Orosz 在播客中访谈《Software Engineering at Google》主笔 Titus Winters，回顾其领导 Google 2.5 亿行 C++ 代码库重构、构建 Abseil 和 readability 项目的经历。",
+      "published_at": "2026-10-29T13:37:13.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "百度集团副总裁吴甜离职，知情人士称文心模型下周将有新进展",
+      "url": "https://www.ithome.com/1/019/769.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "百度公关经理确认集团副总裁、百度研究院副院长吴甜已离职，知情人士称文心模型下周将有新进展发布。吴甜在百度工作约20年，是文心一言早期主要技术负责人之一，2025年11月起负责基础模型研发部并直接向李彦宏汇报，今年5月转任百度研究院副院长，7月由孙天祥接管基础模型研发部。",
+      "published_at": "2026-10-29T13:32:37.560Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Amazon 为 Alexa 新增 100 多项购物能力，可管理清单、订阅和配送指令",
+      "url": "https://techcrunch.com/2026/10/29/amazon-updates-alexa-to-help-you-manage-shopping-lists-subscriptions-and-update-delivery-instructions/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "Amazon 在假日季前为 Alexa 新增 100 多项购物相关能力，支持创建和管理清单、修改订阅配送周期、编辑配送地址与投放说明，并可解答 Prime、Audible 订阅及账单支付问题。Amazon 称今年年初以来使用智能体功能的用户数增长 8 倍，过去 12 个月已有超 4 亿消费者用 Alexa 购物。",
+      "published_at": "2026-10-29T13:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Deepgram 收购 Pipecat 开发商 Daily 并推出语音智能体开放协议 RCS",
+      "url": "https://techcrunch.com/2026/10/29/deepgram-acquires-pipecat-maker-daily-to-bolster-its-voice-ai-infrastructure/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "Deepgram 宣布收购开源语音 AI 基础设施 Pipecat 的开发与维护方 Daily，交易金额未披露，双方承诺 Pipecat 将永久保持开源和供应商中立。",
+      "published_at": "2026-10-29T13:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "报道称中国 AI 实验室转向蒸馏 OpenAI GPT-6 Astra，Anthropic 收紧防御",
+      "url": "https://the-decoder.com/openais-astra-becomes-the-main-target-for-chinese-ai-labs-after-anthropic-tightens-its-defenses/",
+      "source": "The Decoder：AI News（RSS）",
+      "snippet": "据 The Information 报道，DeepSeek 和月之暗面转而大量利用 OpenAI 最强模型 GPT-6 Astra 的输出训练新模型，涉及 Kimi K3.1 Pro 和 V4.1-Flash 1017，此前 Claude 是主要目标但 Anthropic 收紧了防御。",
+      "published_at": "2026-10-29T13:20:14.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Azeem Azhar 分析微软向约 6 万名员工提供自愿离职背后的生产力押注",
+      "url": "https://www.exponentialview.co/p/microsoft-is-making-room-for-machines",
+      "source": "Azeem Azhar：Exponential View（RSS）",
+      "snippet": "Azeem Azhar 在 Exponential View 撰文分析微软本周向美英加印约 6 万名员工（占 22.3 万员工的 27%，含副总裁）提供自愿离职的动因。",
+      "published_at": "2026-10-29T13:15:09.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Hugging Face 发布 AnySpeechRecognizer 与 AnyDecisionModel 两个 Swift 开源包",
+      "url": "https://huggingface.co/blog/anydecisionmodel",
+      "source": "Hugging Face 社区博客（混合发现）",
+      "snippet": "Hugging Face 社区博客发布 AnySpeechRecognizer 0.1.0 和 AnyDecisionModel 0.6.0 两个 Swift 包，让开发者在 Apple 平台上以统一 API 选择语音识别和决策引擎。",
+      "published_at": "2026-10-29T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Kimi 接入 Gmail、Google Drive 和 Google Calendar",
+      "url": "https://x.com/Kimi_Moonshot/status/2115777746639196376",
+      "source": "X：Kimi.ai (@Kimi_Moonshot)",
+      "snippet": "Kimi.ai 官宣支持 Gmail、Google Drive 和 Google Calendar 三项 Google 服务。用户可让 Kimi 总结 Gmail 邮件串、在 Google Drive 中查找文件、用 Google Calendar 规划日程，通过用户可控的 OAuth 安全授权接入，入口为 https://kimi.ai/plugins。",
+      "published_at": "2026-10-29T12:08:18.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Amp 支持在对话线程内直接生成图表、时间线与可点击原型",
+      "url": "https://ampcode.com/news/visualize-this",
+      "source": "Amp Chronicle",
+      "snippet": "Amp 现在可以在对话线程中直接为用户可视化或构建内容，包括图表、时间线、示意图和可点击的 mockup。官方展示了真实线程中的示例，例如 Amp 绘制的上月提交图表，以及 Quinn 提出的十六种 diff stat 按钮方案。",
+      "published_at": "2026-10-29T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "豆包工作向企业客户开放第三方模型服务，接入 Kimi 3.1 Pro、GLM 5.3、DeepSeek V4.1 Flash",
+      "url": "https://www.ithome.com/1/019/733.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "豆包工作今日宣布向企业客户开放第三方模型服务，首批接入 Kimi 3.1 Pro、GLM 5.3、DeepSeek V4.1 Flash 等系列模型。该服务面向团队订阅版和企业订阅版客户，上线后默认开启，企业无需另行向模型厂商采购或额外申请，按用量扣除已有 AI 点数。企业还可按成员、部门、群组或全员划定可用范围，按厂商一键批量启用或单独配置单一模型。",
+      "published_at": "2026-10-29T11:34:23.753Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "可灵AI 开放 Kling 4.0 API，多家创作平台接入使用",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5NTkwNDU2OA%3D%3D&mid=2247497304&idx=1&sn=ab79528b22dc06737021dd9d5628fc0a",
+      "source": "公众号：可灵AI（快手·视频）",
+      "snippet": "可灵AI 于10月28日正式向全球企业客户与开发者开放 Kling 4.0 API，此前 Kling 4.0 已于10月15日全面上线。",
+      "published_at": "2026-10-29T11:40:19.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "创作者实测 Kling 4.0 制作短片《Tea When You Have Time》",
+      "url": "https://x.com/Kling_ai/status/2115762821619192038",
+      "source": "X：可灵 Kling AI (@Kling_ai)",
+      "snippet": "创作者 @AmirAigc 在 Kling 邀约下用 Kling 4.0 制作短片《Tea When You Have Time》，讲述海外老人茶聚中友谊与离别的故事。",
+      "published_at": "2026-10-29T11:09:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Markus Eisele 实测智能体编码后提出按验证难度与学习价值决定委托多少代码",
+      "url": "https://www.oreilly.com/radar/cheap-code-expensive-confidence/",
+      "source": "O'Reilly Radar（热点 RSS）",
+      "snippet": "IBM 工程师 Markus Eisele 以内部工具 Task Viewer 为例，分享自己委托编码智能体实现并验证结果的经验。",
+      "published_at": "2026-10-29T10:54:18.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "PixVerse 用 Kling 4.0 一次生成 30 秒长场景",
+      "url": "https://x.com/PixVerse/status/2115760864238469589",
+      "source": "X：PixVerse (@PixVerse)",
+      "snippet": "你不必再把短片段拼接成长场景。\n\nPixVerse 上的 Kling 4.0 一次性生成完整的 30 秒，多模态参考有助于让角色全程保持一致。\n\n流程更顺畅，返工更少。完整提示词见下。",
+      "published_at": "2026-10-29T11:01:13.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "PixVerse 分享 30 秒写实冒险惊悚片提示词",
+      "url": "https://x.com/PixVerse/status/2115760876804604363",
+      "source": "X：PixVerse (@PixVerse)",
+      "snippet": "PixVerse 发布一条 30 秒、16:9 写实冒险惊悚片生成提示词，用 4 张参考图分别锁定美洲豹、雨林、瀑布水潭和背包客，要求全程保持人物身份、服装、花纹与背包一致。提示词按 0–5s 到 26–30s 分七段给出镜头调度，从美洲豹突袭、泥地摔倒到跳入水潭逃生，并规定自然滤光、电影感对比、硬切与正常速度，无对白和文字。",
+      "published_at": "2026-10-29T11:01:16.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "昆仑万维发布2026年三季报：前三季度营收89.37亿元，AI短剧单月流水近1亿美元",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzE1NDc3Mg%3D%3D&mid=2247510694&idx=1&sn=dbdc1a9af895ad181e0d32f94a26c2ae",
+      "source": "公众号：昆仑万维（天工）",
+      "snippet": "昆仑万维10月29日发布2026年三季报，前三季度营业收入89.37亿元，同比增长53.96%，归母净利润扭亏；天工AI业务收入43.21亿元，同比增长168.29%。",
+      "published_at": "2026-10-29T10:50:43.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "ChinaTalk 对谈葬AI作者咸鱼：从梗图评测看中国 AI 行业",
+      "url": "https://www.chinatalk.media/p/how-to-make-fun-of-chinese-ai",
+      "source": "ChinaTalk（RSS）",
+      "snippet": "ChinaTalk 采访葬AI（Funeral AI）作者咸鱼，谈其如何用普通人的视角讽刺和观察中国 AI 行业。他搭建了 MemeBench 网站，从 Bilibili 和抖音评论收集梗图素材，让学生标注并给视频模型排名，结果显示 MiniMax 开源的 H3 在娱乐场景下超过字节跳动 Seedance 2.0 和 2.5。",
+      "published_at": "2026-10-29T10:03:53.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "AI 数据中心为何在亚利桑那引发水资源抗争",
+      "url": "https://www.theverge.com/cs/features/1016650/arizona-water-data-center-tsmc",
+      "source": "The Verge：AI（RSS）",
+      "snippet": "The Verge 实地报道亚利桑那州因 AI 数据中心建设而激化的水资源矛盾。",
+      "published_at": "2026-10-29T10:00:04.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "参议员 Wyden 与 Markey 致信 Meta，要求回应智能眼镜隐私争议",
+      "url": "https://www.404media.co/senators-wyden-markey-letter-to-meta-smart-glasses/",
+      "source": "404 Media（RSS）",
+      "snippet": "俄勒冈州参议员 Ron Wyden 和马萨诸塞州参议员 Edward Markey 致信 Meta，要求其就智能眼镜隐私问题作出回应，信中援引 404 Media 2025 年 10 月关于用户用 Ray-Ban 智能眼镜骚扰按摩店员工的调查。",
+      "published_at": "2026-10-29T10:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "美国纽约州签署法令禁止向未成年人提供不安全 AI 聊天机器人服务",
+      "url": "https://www.ithome.com/1/019/627.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "美国纽约州州长 Kathy Hochul 于 10 月 28 日签署法令，禁止向未成年人提供不安全 AI 聊天机器人服务，涵盖假扮真人、制造情感依赖、鼓励自残自杀、鼓励孤立、性露骨或儿童性虐待内容。",
+      "published_at": "2026-10-29T09:47:03.327Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "宇树科技发布上市后首份 Q3 财报：营收 9970 万美元同比增长 70%，联合 HSG 启动机器人孵化计划",
+      "url": "https://x.com/thexpin/status/2115735035617960218",
+      "source": "X：X.PIN (@thexpin)",
+      "snippet": "宇树科技（Unitree Robotics）发布上市后首份 Q3 财报，营收 9970 万美元，同比增长 70%；Q3 研发支出同比增长 250%，主要投向具身智能基础模型和算力基础设施。公司还与早期投资方 HSG（原红杉中国）合作推出孵化早期机器人开发者的「山雨（ShanYu）」计划，显示其正从硬件性能转向软件与生态建设。",
+      "published_at": "2026-10-29T09:18:35.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Tessl 工程博客探讨 AI 软件工厂的成本该由谁负责",
+      "url": "https://tessl.io/blog/who-owns-the-cost-of-the-ai-software-factory",
+      "source": "Tessl：产品与工程博客",
+      "snippet": "Tessl 博客分析工程领导者如何判断 AI agent 账单背后的钱花得值不值，提出七方面管理框架：成本可见与归属、开工前评估、按任务完成成本选模型、把重复决策转为代码检查、设预算并停止无效循环、把原本不会做的维护工作单独核算，以及在预算紧张时保持完成定义不变。文中强调失败尝试也要计入成本，账单下降可能只是把工作转嫁给了评审者。",
+      "published_at": "2026-10-27T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Sakana AI 用 AI 分析 SNS 叙事解读美国中期选举",
+      "url": "https://sakana.ai/us-midterms-analysis/",
+      "source": "Sakana AI：Blog（网页）",
+      "snippet": "Sakana AI 发布情报报告，用其叙事分析系统与产品 Sakana Marlin 分析美国中期选举，聚焦得州参议院选战：对两候选人和两党州组织在 X 上的 2,042 条发帖及 705,976 条反应做了支持与批判比例的带误差估计。",
+      "published_at": "2026-10-29T15:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Epic 高管瓦斯默：相比 AI 质疑，更担心开发进度落后",
+      "url": "https://www.ithome.com/1/019/528.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "据 Eurogamer 报道，Epic Games 开发执行副总裁马库斯·瓦斯默确认将扩大生成式 AI 应用范围，覆盖《堡垒之夜》和虚幻引擎 6，并承认公司采用了氛围编程，工程师指导 AI 工具而非亲自编写大部分代码。他表示 AI 可加快更新速度、减少程序错误，并称相比外界对 AI 的质疑，公司更担心开发进度落后的风险，此前 Epic 还用氛围编程开发了新版 Epic Games 启动器。",
+      "published_at": "2026-10-29T07:15:35.467Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Anthropic 推出 Claude 智能报告工具，企业可监控员工 AI 使用情况与开销",
+      "url": "https://www.ithome.com/1/019/568.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "Anthropic 于当地时间周三发布 Claude 智能报告功能，现已面向 Claude Enterprise 付费套餐用户开放，可在组织设置页面开启。管理者可选定团队、最长 28 天的时间范围及纳入报告的 Claude 产品，系统读取对话记录并归类工作流与产出类型、统计成本，每月免费生成最多 10 份报告。",
+      "published_at": "2026-10-29T08:05:06.723Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "AssemblyAI 发布首个语音合成模型 TTS-1，定价 $15/1M 字符面向语音 Agent",
+      "url": "https://www.marktechpost.com/2026/10/29/assemblyai-tts-1-text-to-speech-api-voice-agents/",
+      "source": "MarkTechPost（RSS）",
+      "snippet": "AssemblyAI 发布首个文本转语音模型 AssemblyAI-TTS-1，正式开放 API，面向实时电话语音 Agent，定价 $15/1M 字符且不限并发。",
+      "published_at": "2026-10-29T07:28:36.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Block 发布 Dessa：仅用语音训练的全双工语音模型",
+      "url": "https://www.marktechpost.com/2026/10/29/block-dessa-full-duplex-speech-model/",
+      "source": "MarkTechPost（RSS）",
+      "snippet": "Block 发布研究预览版 Dessa，一款仅用人类对话音频训练的全双工语音到语音模型，不使用文本和预训练模型。它用 1 台 NVIDIA GB200 NVL72（72 块 GPU）训练，可在 MacBook Pro M4 Max 及以上本地运行且快于实时。目前仅有演示，未公布 benchmark 分数、参数量、权重、论文或 API，需申请 waitlist。",
+      "published_at": "2026-10-29T07:50:39.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Infini-AI-Lab 开源 Hermit harness 适配器框架，可不动模型和 harness 适配 Codex、Claude Code 等智能体",
+      "url": "https://www.marktechpost.com/2026/10/29/infini-ai-lab-hermit-harness-adapter-framework/",
+      "source": "MarkTechPost（RSS）",
+      "snippet": "Infini-AI-Lab 发布开源 harness 适配器框架 Hermit（v0.1.0，Apache-2.0），在模型和 harness 均冻结的情况下训练外部适配器，用 RL 式训练循环迭代适配器版本，可部署到 Codex、Claude Code 或 Pi 并导出为插件。",
+      "published_at": "2026-10-29T08:24:52.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "IDC：2026H1 中国 MaaS 市场规模达 106.3 亿元，火山引擎以 45.1% 份额居首",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzU1NzI5NQ%3D%3D&mid=2247545546&idx=1&sn=14c4f3ef7f84775baa98f2a3c8172e15",
+      "source": "公众号：火山引擎",
+      "snippet": "IDC 报告显示 2026H1 中国 MaaS 市场规模达 106.3 亿元，火山引擎以 45.1% 份额位居第一，市场营收同比增长近 9 倍。大语言模型占整体规模的 47.0%，视频生成模型收入贡献 32.7%，其他模态占 20.2%。",
+      "published_at": "2026-10-29T08:07:56.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "CXMT 将在两个月内小规模量产 HBM3E，良率仅 20-30%",
+      "url": "https://x.com/thexpin/status/2115710132126703628",
+      "source": "X：X.PIN (@thexpin)",
+      "snippet": "据 X.PIN 报道，中国 CXMT 将在两个月内开始限量生产 HBM3E，以缓解国内 AI 内存紧缺。代价是良率仅 20-30%（SK Hynix 约 70%），速度接近较旧的 HBM3，且在韩国对手推进 HBM4 时落后一代以上，超过 70% 的产出会被废弃。",
+      "published_at": "2026-10-29T07:39:38.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "n8n 自动化团队负责人谈如何走出服务台模式",
+      "url": "https://blog.n8n.io/why-were-moving-n8ns-automation-team-beyond-the-service-desk-model/",
+      "source": "n8n Blog",
+      "snippet": "n8n 内部 AI 与自动化负责人 Romina da Costa 撰文分析集中式自动化团队服务台模式的天花板，称公司已有超过 12,000 条内部工作流，任何团队都无法包揽构建与维护。她的团队转向赋能文化，提出四条原则：培养各团队的构建能力、立项前先摸清现状基线、按问题而非惯性选工具、让每个工作流有归属和文档，目标是让更多团队不再依赖他们。",
+      "published_at": "2026-10-29T07:10:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "英伟达发布开放权重转录模型 Nemotron 3.5 Transcribe，支持 40 种语言并开源数据管线 Granary v2",
+      "url": "https://www.ithome.com/1/019/545.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "英伟达于 10 月 28 日发布开放权重语音转录模型 Nemotron 3.5 Transcribe，并公开训练数据管线 Granary v2。",
+      "published_at": "2026-10-29T07:31:29.940Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "PJM 电网急需储能电池：拟允许混合项目拆分新旧资源容量",
+      "url": "https://www.canarymedia.com/articles/transmission/pjm-desperately-needs-grid-batteries-is-it-finally-about-to-act",
+      "source": "Canary Media：Data Centers 原创报道",
+      "snippet": "PJM 提出市场规则改革，允许混合资源在能源市场和容量市场分别核算不同资源的贡献，从而让现有风电、光伏项目在不停原有购电协议的前提下加装电池，并把新增容量卖给不同买方。此前 FERC 已驳回 PJM 要求数据中心等大负荷自备容量的方案，而新规即便顺利推进，FERC 批准也可能要等到明年年底。",
+      "published_at": "2026-10-29T07:30:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "小米 MiMo Desktop 会员权益升级：额度加量不加价，新增 DeepSeek、GLM、Kimi、Qwen 等第三方模型",
+      "url": "https://www.ithome.com/1/019/502.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "小米 MiMo 宣布 Xiaomi MiMo Desktop 会员权益升级，会员总体额度显著上调且加量不加价，调整实时生效并适用于现有及新订阅会员。会员用户不再只能使用 MiMo 模型，还可选择 DeepSeek V4 Pro、DeepSeek V4.1 Flash、GLM 5.3、Kimi K3、Qwen 3.8 Max 等第三方模型，各模型标注消耗倍率。",
+      "published_at": "2026-10-29T06:41:31.773Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "美高校计算机专业入学人数大幅下滑，AI 冲击初级编程岗位",
+      "url": "https://www.ithome.com/1/019/516.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "彭博社援引美国全国学生信息交换中心的数据称，今年秋季美国计算机与信息科学专业本科入学人数下滑超 12%，研究生降幅超 10%。两年间计算机科学本科在读学生减少 18.4%，研究生减少 27.1%；美国劳工统计局 8 月报告认为计算机与数学相关岗位受 AI 冲击最明显。全美高校秋季本科入学总体上涨 0.6%，社区大学本科入学小幅上涨 1.2%，最终报告预计明年 1 月发布。",
+      "published_at": "2026-10-29T06:46:39.777Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Grok API 推出自定义审核控制，可在文本请求中设置 guidelines",
+      "url": "https://x.com/roshan_s/status/2115695752261333361",
+      "source": "X：Roshan Sadanani（SpaceXSI，Grok Bot） (@roshan_s)",
+      "snippet": "Grok API 新增自定义审核功能：在任意文本 API 请求中加入 guidelines 参数，即可约束 Grok 对特定内容类别的处理方式，Grok 会在生成回复时以自己的话遵循这些指引。该功能面向所有 API 客户开放，文档见 https://docs.x.ai/developers/advanced-api-usage/custom-moderation-controls。",
+      "published_at": "2026-10-29T06:42:29.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Amp 推出 macOS Satellites：云端 Mac 自动构建、测试和运行苹果应用",
+      "url": "https://ampcode.com/news/macos-satellites",
+      "source": "Amp Chronicle",
+      "snippet": "Amp 推出 macOS Satellites（beta），让智能体在云端 Mac 上构建、测试和运行 iOS 与 macOS 应用。架构上线程仍跑在 Linux orb 上，需要 macOS 时服务器约 30 秒启动一台预装 Xcode 和模拟器的新 Mac，代码保持同步，截图、日志和构建结果回到线程，屏幕可实时观看或接管。",
+      "published_at": "2026-10-29T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Claude Code 2.1.311 新增环境变量，AI 智能体删文件可不再逐次询问",
+      "url": "https://www.ithome.com/1/019/476.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "Claude Code v2.1.311 新增环境变量 CLAUDE_CODE_EVEN_MORE_DANGEROUSLY_SKIP_PERMISSIONS，启用后 AI 智能体执行删除文件等操作时不再逐次征求用户批准。",
+      "published_at": "2026-10-29T06:32:52.013Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Instagram 负责人莫塞里承认公众普遍反感 AI，预计未来情况还将继续恶化",
+      "url": "https://www.ithome.com/1/019/481.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "Instagram 负责人亚当·莫塞里表示，对 AI 的焦虑和愤怒不只限于年轻人和创意工作者，未来几年不满还会进一步加剧，其中部分有充分理由。他确认 Instagram 不会因创作者使用 AI 而区别对待，但质疑平台能否像处理非 AI 内容一样有效排序 AI 内容，认为彻底禁止 AI 内容并不现实。",
+      "published_at": "2026-10-29T06:34:04.280Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google DeepMind 发布 Gemini 4 Carbon，登顶多项独立排行榜",
+      "url": "https://latent.space/p/ainews-gemini-4-carbon/",
+      "source": "Latent Space（RSS）",
+      "snippet": "Google DeepMind 在 Argon 发布两周后推出 Gemini 4 Carbon，以 59 分登顶 Artificial Analysis Intelligence Index v5，并率先通过 Fairwind Program 向可信网络防御者开放。",
+      "published_at": "2026-10-29T05:55:19.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "全国首个华为昇腾 950DT 1024 卡智算集群在武汉上线",
+      "url": "https://www.ithome.com/1/019/419.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "全国首个华为昇腾 950DT 1024 卡智算集群在武汉上线，由湖北科投投资建设，在华为中国行 2026·湖北省人工智能创新发展大会上点亮。",
+      "published_at": "2026-10-29T05:12:52.507Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "腾讯汤道生：WorkBuddy 企业版已覆盖中国企业 500 强中的 50%",
+      "url": "https://www.ithome.com/1/019/422.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "腾讯在 2026 全球数字生态大会上披露，WorkBuddy 自今年 3 月上线以来 7 个月迭代 100 个大版本，完成 90 亿次用户任务请求；企业版已落地 50 多个行业，覆盖中国企业 500 强中的 50%、100 强中的 60%，开放平台伙伴和开发者超 5 万家，上架 Skills 超 20 万。",
+      "published_at": "2026-10-29T05:24:47.813Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "UC Santa Barbara 新论文：演化记忆取代测试时训练做数学发现",
+      "url": "https://x.com/rohanpaul_ai/status/2115673734497382475",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "UC Santa Barbara 新论文提出 TTME，用固定权重加演化记忆替代测试时训练来做 LLM 数学发现，在 5 个数学任务、2 个框架、3 个模型上每次都优于已报告的测试时训练分数。",
+      "published_at": "2026-10-29T05:15:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "NVIDIA 发布开源语音转录模型 Nemotron 3.5 Transcribe，支持 40 种语言、约 4.3B 激活参数",
+      "url": "https://www.marktechpost.com/2026/10/28/nvidia-nemotron-3-5-transcribe-open-speech-llm/",
+      "source": "MarkTechPost（RSS）",
+      "snippet": "NVIDIA 发布开源权重语音模型 Nemotron 3.5 Transcribe，单模型支持 40 种语言、最长 1 小时音频的转录，可内置输出说话人标签、词级时间戳和翻译。",
+      "published_at": "2026-10-29T04:41:24.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Claude Code CLI 恢复 ultrathink",
+      "url": "https://x.com/adocomplete/status/2115667836022772058",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "snippet": "🌈 ultrathink 🌈",
+      "published_at": "2026-10-29T04:51:33.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "腾讯WorkBuddy上线Buddy One，打通腾讯会议、腾讯文档、ima和腾讯网盘账号体系",
+      "url": "https://x.com/Khazix0918/status/2115662773103530096",
+      "source": "X：卡兹克 (@Khazix0918)",
+      "snippet": "腾讯WorkBuddy推出Buddy One，将WorkBuddy、腾讯会议、腾讯文档、ima和腾讯网盘的账号体系打通。免费的Buddy One ID支持WorkBuddy积分在四个产品中通用，赠送100积分，数据打通目前仅限只读，写入需通过连接器MCP实现。",
+      "published_at": "2026-10-29T04:31:26.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "善邻集团与 Preferred Networks 达成业务资本合作，融合地理空间信息与 AI",
+      "url": "https://www.preferred.jp/ja/news/pr20261029",
+      "source": "Preferred Networks：AI 研究与产品",
+      "snippet": "善邻、善邻数据通信与 Preferred Networks（PFN）签署业务资本合作契约，善邻方面将认购 PFN 的第三方定向增发。三方将把带时间轴的高精度地理空间信息与 PFN 的生成 AI、物理 AI、图像与 3D 空间识别技术结合，开发理解与推理地理空间信息的 AI 模型。初期重点面向公共、不动产、零售流通领域，探索区域变化与设施需求预测、选址及城市规划和防灾模拟等场景。",
+      "published_at": "2026-10-28T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "腾讯发布跨应用 AI 协同体系 Buddy One，打通 WorkBuddy 与多款办公产品",
+      "url": "https://www.ithome.com/1/019/412.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "腾讯在腾讯全球数字生态大会上发布面向个人用户的跨应用 AI 协同体系 Buddy One，打通腾讯文档、腾讯会议、腾讯网盘、ima 等产品，共享 WorkBuddy Agent 底座并统一账号和积分池。",
+      "published_at": "2026-10-29T04:24:43.723Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Apple 论文发现工具使用智能体的泛化更依赖应用与数据库多样性而非任务数量",
+      "url": "https://x.com/rohanpaul_ai/status/2115657738072334570",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Apple 论文研究合成训练数据配比对 LLM 工具使用智能体泛化的影响，发现随数据预算增长，扩展应用和数据库多样性比增加任务数带来更大收益。团队构建 SynthAPI 流水线，用 LLM 编写带真实 Python 工具和数据库的合成应用并自动检查任务成败，跨 849 个训练模型改变应用、任务和数据库版本。",
+      "published_at": "2026-10-29T04:11:26.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google 发布 EmbeddingGemma 2 多模态嵌入模型论文",
+      "url": "https://x.com/rohanpaul_ai/status/2115655095505576117",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Google 发布 EmbeddingGemma 2 论文，这是一个基于 Gemma 4、以 Apache 2.0 许可开源的 744M 参数多模态嵌入模型，可将文本、代码、图像、音频和视频嵌入统一向量空间，性能超过部分参数量大 2 到 12 倍的模型。",
+      "published_at": "2026-10-29T04:00:56.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "腾讯上线 Buddy One：打通 WorkBuddy 与腾讯会议、腾讯文档、ima、腾讯网盘账号体系",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647687932&idx=1&sn=771f8b464f04c1f297e5624a600c7933",
+      "source": "公众号：数字生命卡兹克",
+      "snippet": "腾讯推出 Buddy One，将 WorkBuddy、腾讯会议、腾讯文档、ima、腾讯网盘账号打通，分免费的 Buddy One ID 和 700 元/月的 Buddy One VIP 两层。",
+      "published_at": "2026-10-29T03:30:56.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "中国 AI 实验室的数据蒸馏目标从 Claude 转向 OpenAI GPT-6 Astra",
+      "url": "https://x.com/rohanpaul_ai/status/2115643355522896283",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "据 The Information 报道，中国 AI 实验室已把数据蒸馏目标从 Claude 转向 OpenAI 的 GPT-6 Astra。此前 Anthropic 本月表示，更严格的限制、账号封禁和代理网络封锁使蒸馏者从 Claude 获取的数据减少 90% 到 99%。",
+      "published_at": "2026-10-29T03:14:17.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "ServiceNow 财报超预期盘后仍跌 19%，AI 冲击订阅业务担忧发酵",
+      "url": "https://x.com/rohanpaul_ai/status/2115645490352259252",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "ServiceNow 尽管超出自身季度目标，盘后股价仍跌 19%，原因是市场担忧 AI 智能体侵蚀其席位订阅业务。",
+      "published_at": "2026-10-29T03:22:46.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "LibTV 开源破亿 AI 短片工程画布，作者实测拆解一人剧组工作流",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247512710&idx=1&sn=c4344cc80b4bc1bde687e9959f94767c",
+      "source": "公众号：卡尔的AI沃茨",
+      "snippet": "LibTV（liblib.tv）公开了《非妖哉》等破亿 AI 短剧的完整工程画布，把爆款作品的提示词、分镜串联和角色一致性做法摊开展示。",
+      "published_at": "2026-10-29T03:06:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenClaw 四位开发者入选 Linux 基金会百强贡献者",
+      "url": "https://x.com/openclaw/status/2115636811594915985",
+      "source": "X：OpenClaw (@openclaw)",
+      "snippet": "四位 OpenClaw 开发者入选 @linuxfoundation 的 Top 100 贡献者榜单：\n\n#1 @steipete\n#7 @vincent_koc\n#33 @obviyus\n#57 @dallinfinite\n\n一年内 569,649 次贡献，占 Top 100 总量的 13.8%。\n\n感谢开源社区。\n\nhttps://insights.linuxfoundation.org/leaderboards/contributors",
+      "published_at": "2026-10-29T02:48:17.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "腾讯混元 Hy4、Hy4 flash 即将发布，首次引入视觉理解",
+      "url": "https://www.ithome.com/1/019/328.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "腾讯在腾讯全球数字生态大会上宣布 Hy4 即将发布，相比 Hy4 preview 全面大幅提升，强化长程与真实生产力任务能力，显著提升思维链效率，并首次引入视觉理解。Hy4 flash 也将在近期发布，定位极致性价比的实用模型，继承 Hy4 的视觉、Agent 等能力。此前 8 月 28 日发布的 Hy4 preview 总参数 770B、激活参数 49B、上下文长度 1M。",
+      "published_at": "2026-10-29T02:18:32.043Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "韩国芯片创企 FuriosaAI 完成 6.2 亿美元 D 轮融资，估值增至 29 亿美元",
+      "url": "https://www.ithome.com/1/019/329.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "据彭博社报道，韩国 AI 芯片初创公司 FuriosaAI 完成 6.2 亿美元 D 轮融资，估值增至 29 亿美元，接近上一轮 7.35 亿美元估值的 4 倍，投资方包括 Infinitum Partners、韩国国民成长基金等。",
+      "published_at": "2026-10-29T02:18:47.253Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "面壁智能 MiniCPM-OCR 登陆更多芯片平台",
+      "url": "https://x.com/OpenBMB/status/2115630390761423192",
+      "source": "X：面壁智能 OpenBMB (@OpenBMB)",
+      "snippet": "非常感谢 FlagOS 团队！💙 很高兴能一起将 MiniCPM-OCR 带到更多芯片平台。迫不及待想看到社区会构建出什么！🚀",
+      "published_at": "2026-10-29T02:22:46.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "ForgeKernel 登顶 NVIDIA SOL Bench FIB 赛道",
+      "url": "https://x.com/OpenBMB/status/2115631957564608554",
+      "source": "X：面壁智能 OpenBMB (@OpenBMB)",
+      "snippet": "ForgeKernel 已登顶 NVIDIA SOL Bench 的 FIB 赛道以及华为 CANNBench。目前，ForgeKernel 的目标是在 DeepSeek 最复杂的算子之一上超越顶尖人类专家。\nhttps://x.com/i/broadcasts/2LPbqbgpZXaogj",
+      "published_at": "2026-10-29T02:28:59.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "千问上线「学习档案」：串联拍题、批改、错题本生成学情报告",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzYzNDE5MDEwMQ%3D%3D&mid=2247489316&idx=1&sn=3e510757b81fa1955a480cf0f716b745",
+      "source": "公众号：千问APP（阿里）",
+      "snippet": "千问上线「学习档案」，可把用户在千问的拍题上传、作业批改、错题本等学习记录串联起来，生成个人专属学情报告。案例中，初三学生小林复盘过去3个月记录，发现数学整体正确率63.4%，但完全平方公式、一元二次方程判别式等知识点的18道题全部答错，千问据此自动生成覆盖五大薄弱知识点的15道专属练习题。",
+      "published_at": "2026-10-29T02:05:37.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "首批风云卫星极端天气 AI 模型发布，台风智能云图解译模型 27 秒生成解译文本",
+      "url": "https://www.ithome.com/1/019/303.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "10 月 29 日，首批风云气象卫星极端天气人工智能模型在 2026 年风云卫星用户大会上正式发布。台风智能云图解译模型覆盖 7 类台风特征、融合 20 余种卫星实况产品，每 15 分钟解译一次，27 秒即可生成台风位置、结构、强度及演变趋势的解译文本；强对流短临预警模型利用风云四号卫星过去两小时观测，将预警时间提前至四小时。",
+      "published_at": "2026-10-29T01:16:43.957Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "ChatGPT 支持短信联系你的 dot",
+      "url": "https://x.com/thsottiaux/status/2115622002581188681",
+      "source": "X：Tibo (@thsottiaux)",
+      "snippet": "第 24 天/ 像给任何人发短信一样给你的 dot 发消息。分享/转发东西变得超级简单，可以给它留语音消息，甚至可以发挥创意用“Hey Siri，给 Iggy 发短信说 <填入疯狂请求>”，然后坐等就好。",
+      "published_at": "2026-10-29T01:49:26.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Microsoft 发布 GitHub Copilot Fusion，编码基准得分接近 Claude Code 且成本约为一半",
+      "url": "https://x.com/rohanpaul_ai/status/2115612239193686050",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Microsoft 发布 GitHub Copilot Fusion，可在 Claude 与 GPT 模型之间路由编码任务。在 Artificial Analysis 的 Coding Agent Index 上，其 Max 设置得 60 分，略低于 Claude Code 的 62 分，每任务成本 $5.59 对 $11.42，token 用量约 7.2M，约为 Claude Code 的一半。",
+      "published_at": "2026-10-29T01:10:38.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "fingerprint": "37fb6a6024d028991d01696d94b79b7f",
+      "title": "The Rise of Agentic Attacks: What They Look Like, and Where They're Headed（Wiz 分析智能体攻击的七大指纹与发展趋势）",
+      "source": "AI HOT: Wiz：Research（安全研究）",
+      "url": "https://www.wiz.io/blog/the-rise-of-agentic-attacks-what-they-look-like-and-where-theyre-headed",
+      "snippet": "【paper】Wiz 基于自身事件响应与公开披露案例，分析 AI 智能体参与真实入侵的现状与趋势，涉及 ARTEX、Hermes 等框架及韩国金融机构（约 67,000 人信息外泄）、泰国财政部、ConnectWise 供应链（尝试攻击超 2,250 个租户）等案例。 | 发布时间:2026-10-29T14:36:22.000Z 得分:70",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(paper)，发布于: 2026-10-29T14:36:22.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.447626",
+      "collected_at": "2026-10-29T23:56:12.449708"
+    },
+    {
+      "fingerprint": "c8c64a3730643526fdf1a66dc88da045",
+      "title": "Day 0 support for Mistral Large 4 on vLLM（vLLM 发布 Mistral Large 4 Day 0 支持）",
+      "source": "AI HOT: vLLM 官方博客（RSS）",
+      "url": "https://vllm.ai/blog/2026-10-29-mistral-large-4",
+      "snippet": "【ai-products】vLLM 团队宣布对 Mistral 新旗舰模型 Mistral Large 4 提供 Day 0 支持，该模型为 1T 参数、每 token 激活 49B 的原生多模态 MoE 模型，采用 MLA 稀疏注意力加 DSA top-k 索引器、跨层 KV 共享、NoPE、SSMax 和 LeRoPE 等新架构，并内置 DSpark 推测解码草稿器与 Pixtral 视觉编码器。 | 发布时间:2026-10-29T00:00:00.000Z 得分:71",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(ai-products)，发布于: 2026-10-29T00:00:00.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.449782",
+      "collected_at": "2026-10-29T23:56:12.451769"
+    },
+    {
+      "fingerprint": "5f809c54ba3e936e272e3f8d47f038b4",
+      "title": "Mistral Le Chonk can now run locally!（Unsloth 发布 Mistral Le Chonk 1-bit GGUF 量化版，可本地运行 1T 参数模型）",
+      "source": "AI HOT: X：Unsloth (@UnslothAI)",
+      "url": "https://x.com/UnslothAI/status/2115812784189620265",
+      "snippet": "【ai-products】Unsloth 发布 Mistral Le Chonk（Mistral Large 4，1T 参数 MoE，52B 激活）的 Dynamic 1-bit GGUF，可在 Mac Studio 上本地运行，保留 91% top-1 准确率，体积约 233GB（较 1.1TB FP8 小 80%）。图为各量化档位给出硬件需求，1-bit 需 256-270GB 内存，最小 UD-IQ1_S 约占 233GB 磁盘，并支持文本与图像输入、1M 上下文和 160+ 语言。GGUF 与指南见 huggingface.co/unsloth/Mistral-Large-4-1T-A52B-GGUF 和 unsloth.ai/docs/models/mistral-large-4。 | 发布时间:2026-10-29T14:27:32.000Z 得分:77",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(ai-products)，发布于: 2026-10-29T14:27:32.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.451833",
+      "collected_at": "2026-10-29T23:56:12.453606"
+    },
+    {
+      "fingerprint": "938444d8e343b8d7d268e450309e87c3",
+      "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face（Mistral Large 4（Le Chonk）登陆 Hugging Face：1T 参数 MoE 多模态开源权重模型）",
+      "source": "AI HOT: Hugging Face 官方团队博客",
+      "url": "https://huggingface.co/blog/mistral-large4",
+      "snippet": "【ai-models】Hugging Face 发布 Mistral Large 4（Le Chonk）的上线博客，模型为多模态多语言 MoE 架构，总参数约 1T、激活 49B、上下文窗口 1M token。 | 发布时间:2026-10-29T00:00:00.000Z 得分:81",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(ai-models)，发布于: 2026-10-29T00:00:00.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.453656",
+      "collected_at": "2026-10-29T23:56:12.455160"
+    },
+    {
+      "fingerprint": "ebd0ba0f106f15e5c613d5a18be72200",
+      "title": "Chinese spies targeted Nvidia CEO Jensen Huang, according to The New York Times（纽约时报称中国情报人员瞄准英伟达 CEO 黄仁勋）",
+      "source": "AI HOT: The Decoder：AI News（RSS）",
+      "url": "https://the-decoder.com/chinese-spies-targeted-nvidia-ceo-jensen-huang-according-to-the-new-york-times/",
+      "snippet": "【industry】据《纽约时报》报道，美国情报机构认为英伟达 CEO 黄仁勋身边一名高管为中国提供情报，此人是新加坡数据中心运营商 Megaspeed 的 Alice Huang（黄乐）。 | 发布时间:2026-10-29T13:42:38.000Z 得分:77",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(industry)，发布于: 2026-10-29T13:42:38.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.455193",
+      "collected_at": "2026-10-29T23:56:12.456564"
+    },
+    {
+      "fingerprint": "8bdea53d14348dbda2e9cbcb2bb102f4",
+      "title": "Anthropic is asking Wall Street to believe in AGI（SemiAnalysis 分析师解读 Anthropic S-1 招股书背后的 AI 经济账）",
+      "source": "AI HOT: The Verge：AI（RSS）",
+      "url": "https://www.theverge.com/podcast/1021322/anthropic-ipo-filing-s-1-claude-semianalysis-joey-brookhart-interview",
+      "snippet": "【opinion】The Verge Decoder 节目邀请 SemiAnalysis 分析师 Joey Brookhart 解读 Anthropic 提交的 S-1 招股书，公司拟在纳斯达克上市，估值区间 1.5 万亿至 2 万亿美元。 | 发布时间:2026-10-29T14:00:00.000Z 得分:83",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(opinion)，发布于: 2026-10-29T14:00:00.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.456588",
+      "collected_at": "2026-10-29T23:56:12.457917"
+    },
+    {
+      "fingerprint": "384d633728d24f5aa7cdc2ea33d35d15",
+      "title": "Manifestos, Fear, and ‘Loser Thinking’: Inside Proton’s AI Reckoning（404 Media 调查 Proton 内部 AI 转型：CEO Andy Yen 强推全面用 AI 并重面试员工）",
+      "source": "AI HOT: 404 Media（RSS）",
+      "url": "https://www.404media.co/manifestos-fear-and-loser-thinking-inside-protons-ai-reckoning/",
+      "snippet": "【industry】404 Media 采访八名在职和一名前 Proton 员工，并查阅 Slack 记录、会议录音和 CTO 的 AI 宣言，披露 CEO Andy Yen 强推 AI 导致的恐惧文化。 | 发布时间:2026-10-29T14:21:49.000Z 得分:78",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(industry)，发布于: 2026-10-29T14:21:49.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.457934",
+      "collected_at": "2026-10-29T23:56:12.459020"
+    },
+    {
+      "fingerprint": "2746dc69276121feab005f2d6956db2b",
+      "title": "Anthropic’s business plan: Build God or die trying（The Verge 解读 Anthropic S-1：约 8500 亿美元 compute 承诺押注递归自我改进）",
+      "source": "AI HOT: The Verge：AI（RSS）",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1021476/anthropic-s-1-compute-recursive",
+      "snippet": "【industry】The Verge 作者分析 Anthropic S-1，认为其商业模式依赖高速增长：2026 上半年营收同比增长 14 倍至 $16.3 billion，净收入留存率 900%，但不可撤销采购承诺合计 $265.6 billion，加上未开始的租赁协议 $321.4 billion 及其他协议，未来 20 年承诺至少约 $850 billion。 | 发布时间:2026-10-29T13:30:00.000Z 得分:80",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(industry)，发布于: 2026-10-29T13:30:00.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.459039",
+      "collected_at": "2026-10-29T23:56:12.460137"
+    },
+    {
+      "fingerprint": "cf0ed4ce8fffb0ba0b2ba4689922fbe6",
+      "title": "Google's AI search problem finally shows up in the earnings report, some investors believe（Google 三季度搜索增速不及预期，投资者担忧 AI 搜索变现拖累核心业务）",
+      "source": "AI HOT: The Decoder：AI News（RSS）",
+      "url": "https://the-decoder.com/googles-ai-search-problem-finally-shows-up-in-the-earnings-report-some-investors-believe/",
+      "snippet": "【industry】Google 三季度搜索收入增长约 12%，低于分析师预期的 15%，市值一度缩水最多 10%。高管 Philipp Schindler 承认 AI mode 查询的强劲增长因变现率较低产生了影响，同时公司称搜索查询年增速达五年来最高，并计划在美国及国际市场扩大聊天机器人广告项目。 | 发布时间:2026-10-29T10:16:34.000Z 得分:80",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(industry)，发布于: 2026-10-29T10:16:34.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.460156",
+      "collected_at": "2026-10-29T23:56:12.461488"
+    },
+    {
+      "fingerprint": "340d7f2779dd9ef9b33e80bfa501f47e",
+      "title": "You're probably overprompting Claude（Addy Osmani 谈你可能对 Claude 过度提示了）",
+      "source": "AI HOT: X：Addy Osmani (@addyosmani)",
+      "url": "https://x.com/addyosmani/status/2115688494865465370",
+      "snippet": "【tip】Addy Osmani 撰文称新版 Claude 模型所需提示词比多数人习惯的更少，针对 Opus 5.5 建议用单一明确目标加验证条件让 Claude 自主工作，从 /effort medium 起步按需调整。 | 发布时间:2026-10-29T06:13:39.000Z 得分:73",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(tip)，发布于: 2026-10-29T06:13:39.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.461503",
+      "collected_at": "2026-10-29T23:56:12.462821"
+    },
+    {
+      "fingerprint": "c1808a116c1ee7a33df496fe4dc9fe66",
+      "title": "MOSS-Image：让开放模型真正理解文字与版式（OpenMOSS 发布开源图像生成模型 MOSS-Image，主打长文本渲染与可编辑布局）",
+      "source": "AI HOT: OpenMOSS / 复旦NLP / 上海创智 / MOSI（网页）",
+      "url": "https://openmoss.ai/blog/cn/moss-image/",
+      "snippet": "【ai-models】OpenMOSS 发布开放权重图像生成模型 MOSS-Image，采用 5B 参数单流 DiT 从零预训练，支持最长 4K token 提示词、中英文长文本渲染和可编辑的 JSON Layout。 | 发布时间:2026-10-28T16:00:00.000Z 得分:71",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(ai-models)，发布于: 2026-10-28T16:00:00.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.462837",
+      "collected_at": "2026-10-29T23:56:12.464263"
+    },
+    {
+      "fingerprint": "dabef62bd90141192d9e1b53b120b68f",
+      "title": "How we rebuilt provider routing for better, faster inference（OpenRouter 重建默认路由算法：TTFT 降 16.9%、429 错误减少 67%）",
+      "source": "AI HOT: OpenRouter：Announcements（RSS）",
+      "url": "https://openrouter.ai/blog/announcements/how-we-rebuilt-provider-routing/",
+      "snippet": "【ai-products】OpenRouter 宣布重建默认 provider 路由算法，从只按价格排序改为按 Routing Cost 综合 effective price、TTFT、吞吐、错误率和输出质量选路。 | 发布时间:2026-10-28T00:00:00.000Z 得分:72",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(ai-products)，发布于: 2026-10-28T00:00:00.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.464297",
+      "collected_at": "2026-10-29T23:56:12.465793"
+    },
+    {
+      "fingerprint": "ab7b6f892467af984b9e8f75ec183d17",
+      "title": "How to Extract Tables from a PDF with an LLM（OpenRouter 教程：用 LLM 从 PDF 中抽取表格）",
+      "source": "AI HOT: OpenRouter：Announcements（RSS）",
+      "url": "https://openrouter.ai/blog/tutorials/extract-tables-from-pdf-llm/",
+      "snippet": "【tip】OpenRouter 发布教程，讲解如何把 PDF 以文件形式连同严格 JSON schema 发给能读文件的模型，让表格以带类型的行返回，括号亏损、千分位和脚注标记等清理都写进字段描述。 | 发布时间:2026-10-29T00:00:00.000Z 得分:76",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(tip)，发布于: 2026-10-29T00:00:00.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.465814",
+      "collected_at": "2026-10-29T23:56:12.467287"
+    },
+    {
+      "fingerprint": "6a369079be9c69db0879cc5518637572",
+      "title": "Claude AI 找漏洞实战：安卓手机锁屏下提取照片、53 分钟攻破 Linux 获取最高权限（Anthropic 报告：Claude 研究模型在 Chrome、Safari、Android、Windows、Linux 发现漏洞并串联 5 条攻击链）",
+      "source": "AI HOT: IT之家·人工智能",
+      "url": "https://www.ithome.com/1/019/268.htm",
+      "snippet": "【paper】Anthropic 于 10 月 27 日发布研究报告，称一个未公开的内部 Claude 研究模型在 Chrome、Safari、Android、Windows 和 Linux 中发现漏洞，串联出 5 条可实际运行的攻击链，相关漏洞已按协调披露流程报告并修复。 | 发布时间:2026-10-28T22:35:25.040Z 得分:81",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(paper)，发布于: 2026-10-28T22:35:25.040Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.467325",
+      "collected_at": "2026-10-29T23:56:12.468659"
+    },
+    {
+      "fingerprint": "3ea1ae88fd79e9e1d390e01f1954d803",
+      "title": "Every Model Has a Six-month Shelf Life Now（Every 解读 Anthropic S-1：上线超过六个月的模型贡献收入不足 20%）",
+      "source": "AI HOT: Every：最新文章（网页）",
+      "url": "https://every.to/context-window/every-model-has-a-six-month-shelf-life-now",
+      "snippet": "【opinion】Every 的 Context Window 通讯解读 Anthropic 周一提交的上市 S-1 文件，指出其重度依赖最新模型，发布超过六个月的模型收入占比不足 20%。 | 发布时间:2026-10-27T16:00:00.000Z 得分:77",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(opinion)，发布于: 2026-10-27T16:00:00.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.468683",
+      "collected_at": "2026-10-29T23:56:12.470047"
+    },
+    {
+      "fingerprint": "77690583b5b92c03299e225f5d9c9b2f",
+      "title": "Q3 is in the books! We’re now on a half-trillion annual revenue run rate, with Alphabet revenues growing at 25%.（Alphabet Q3 财报：年化收入达 5000 亿美元，Google ",
+      "source": "AI HOT: X：Sundar Pichai (@sundarpichai)",
+      "url": "https://x.com/sundarpichai/status/2115535455156642066",
+      "snippet": "【industry】Sundar Pichai 发布 Alphabet Q3 业绩：年化收入 run rate 达 5000 亿美元，总收入同比增长 25%。Google Cloud 收入增长 103%，1P 模型 API 每分钟处理近 32B tokens（环比增 40%）；Search 查询同比增速为五年来最高，并提到 Argon、Carbon 领跑前沿及最新世界模型 Genie 4。 | 发布时间:2026-10-28T20:05:31.000Z 得分:78",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(industry)，发布于: 2026-10-28T20:05:31.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.470068",
+      "collected_at": "2026-10-29T23:56:12.471342"
+    },
+    {
+      "fingerprint": "caf699364650dd7ea46073071b771442",
+      "title": "The future of the firm（OpenAI 员工撰文探讨 AI 进入企业组织架构的三种方式）",
+      "source": "AI HOT: OpenAI：官网动态（RSS · 排除企业/客户案例）",
+      "url": "https://openai.com/index/the-future-of-the-firm",
+      "snippet": "【opinion】OpenAI 员工 Hemanth Asirvatham 和 Elliott Mokski 发表下一篇经济系列文章，探讨 AI 进入企业组织架构的三种情形：在每位员工之下形成 AI 劳动力 basement、作为同事穿插在现有组织图中、以及夹在人类之间充当协调层。 | 发布时间:2026-10-28T10:00:00.000Z 得分:65",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(opinion)，发布于: 2026-10-28T10:00:00.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.471368",
+      "collected_at": "2026-10-29T23:56:12.472686"
+    },
+    {
+      "fingerprint": "3c75d32e611b7df622a9d7db6fbe3ba1",
+      "title": "From Tokens to Bytes I: Scaling Hierarchical Networks（Cartesia 发布 H-Net 扩缩律研究：字节级层级网络比 BPE 提升最高 3-5x 计算效率）",
+      "source": "AI HOT: Cartesia 产品与研究",
+      "url": "https://www.cartesia.ai/blog/from-tokens-to-bytes-part-1",
+      "snippet": "【paper】Cartesia 发布系列博客第一篇，报告其层级网络（H-Net）在字节级语言建模上的扩缩律结果：与严格匹配的 BPE Transformer 相比，1-stage H-Net 在验证损失上节省 1.28x 计算，下游评测约 2x，代码任务中位数 2.04x、分布外编程语言中位数达 3.10x（如 Prolog 5.37x）。 | 发布时间:2026-10-27T00:00:00.000Z 得分:60",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(paper)，发布于: 2026-10-27T00:00:00.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.472706",
+      "collected_at": "2026-10-29T23:56:12.474018"
+    },
+    {
+      "fingerprint": "8016641db032f25a327a576f7b35aebb",
+      "title": "Exit Liquidity（Ed Zitron 长文解析 Anthropic S-1：称其把散户当作退出流动性）",
+      "source": "AI HOT: Ed Zitron 长文 / Where’s Your Ed At（RSS）",
+      "url": "https://www.wheresyoured.at/exit-liquidity/",
+      "snippet": "【opinion】Ed Zitron 撰文批评 Anthropic 的 S-1 招股书，指其仅披露 Q2 盈利数据、省略 Q3 现金状况和付款明细，是在公司基本面变化前误导投资者。 | 发布时间:2026-10-28T17:51:00.000Z 得分:80",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(opinion)，发布于: 2026-10-28T17:51:00.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.474030",
+      "collected_at": "2026-10-29T23:56:12.475280"
+    },
+    {
+      "fingerprint": "589a70b6667265b800708349a51764d2",
+      "title": "Utah gave Claude Code to 34 developers across 10 state agencies. 80% had a working environment within 30 minutes, 71% reported saving 20+...（犹他州 10 个州",
+      "source": "AI HOT: X：Boris Cherny (@bcherny)",
+      "url": "https://x.com/bcherny/status/2115491259381072269",
+      "snippet": "【industry】Boris Cherny 介绍犹他州向 10 个州政府部门的 34 名开发者提供了 Claude Code。试点显示 80% 的开发者在 30 分钟内搭好可用环境，71% 的开发者在为期四周的试点结束前报告节省了 20 小时以上时间。该推文引用了 Anthropic 与 GSA 合作将 Claude 以 40% 折扣提供给联邦及各级政府的公告作为背景。 | 发布时间:2026-10-28T17:09:54.000Z 得分:67",
+      "platform": "aihot",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "AIHOT精选(industry)，发布于: 2026-10-28T17:09:54.000Z",
+      "tags": [
+        "AI行业资讯",
+        "中国AI圈",
+        "S级聚合"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:12.475306",
+      "collected_at": "2026-10-29T23:56:12.476527"
+    },
+    {
+      "fingerprint": "16b5f53603a61a90aa37d095ba5fd24c",
+      "title": "Karpathy Bear Blog: [karpathy](https://karpathy.bearblog.dev/)",
+      "source": "Karpathy Bear Blog博客",
+      "url": "https://karpathy.bearblog.dev/blog/",
+      "snippet": "Title: Blog URL Source: https://karpathy.bearblog.dev/blog/ Published Time: Thu, 29 Oct 2026 07:24:34 GMT Markdown Content: ## [karpathy](https://karpathy.bearblog.dev/) [Home](https://karpathy.bearblog.dev/)[Blog](https://karpathy.bearblog.dev/blog/)",
+      "platform": "blog",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "思想家/研究机构博客(Karpathy Bear Blog)",
+      "tags": [
+        "海外观点",
+        "关键人物",
+        "S级核心"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:31.554950",
+      "collected_at": "2026-10-29T23:56:31.559298"
+    },
+    {
+      "fingerprint": "27e4a8ef56dd3451416f61494993022d",
+      "title": "Naval: Naval 最新文章与思考",
+      "source": "Naval博客",
+      "url": "https://nav.al/",
+      "snippet": "Title: Naval URL Source: https://nav.al/ Published Time: Thu, 29 Oct 2026 15:33:12 GMT Markdown Content: Podcast Jul 2 2026",
+      "platform": "blog",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "思想家/研究机构博客(Naval)",
+      "tags": [
+        "海外观点",
+        "关键人物",
+        "S级核心"
+      ],
+      "is_repeat": true,
+      "repeat_count": 2,
+      "lifecycle_stage": "rising",
+      "first_seen": "2026-10-26T00:28:46.871620",
+      "collected_at": "2026-10-29T23:56:33.842180"
+    },
+    {
+      "fingerprint": "8ed6bf47521b91fc43102d6aca0abd0d",
+      "title": "Paul Graham: Paul Graham 最新文章与思考",
+      "source": "Paul Graham博客",
+      "url": "http://paulgraham.com/articles.html",
+      "snippet": "Title: Essays URL Source: http://paulgraham.com/articles.html Markdown Content: If you're not sure which to read, try How to Do Great Work, Having Kids, or How to Lose Time and Money. Making Startups Powerful How Universities Should Prepare Founders",
+      "platform": "blog",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "思想家/研究机构博客(Paul Graham)",
+      "tags": [
+        "海外观点",
+        "关键人物",
+        "S级核心"
+      ],
+      "is_repeat": true,
+      "repeat_count": 2,
+      "lifecycle_stage": "rising",
+      "first_seen": "2026-10-26T00:28:48.715165",
+      "collected_at": "2026-10-29T23:56:37.496840"
+    },
+    {
+      "fingerprint": "305260eedbd7a344d1850333188f4603",
+      "title": "Benedict Evans: Benedict Evans 最新文章与思考",
+      "source": "Benedict Evans博客",
+      "url": "https://www.ben-evans.com/",
+      "snippet": "Title: Benedict Evans URL Source: https://www.ben-evans.com/ Markdown Content: Essays It’s very tempting to imagine that AI turns everyone into a tool-builder - now everyone can just ask the model to make the software they need, and apps as we know them are dead. I think that mis",
+      "platform": "blog",
+      "platform_rating": "S",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "思想家/研究机构博客(Benedict Evans)",
+      "tags": [
+        "海外观点",
+        "关键人物",
+        "S级核心"
+      ],
+      "is_repeat": true,
+      "repeat_count": 2,
+      "lifecycle_stage": "rising",
+      "first_seen": "2026-10-26T00:28:54.901997",
+      "collected_at": "2026-10-29T23:56:43.585905"
+    },
+    {
+      "fingerprint": "70f188a172e77f4ab46e2c29fd9a384c",
+      "title": "Mistral Large 4 (Le Chonk) is now Open Weight",
+      "source": "HackerNews",
+      "url": "https://mistral.ai/news/mistral-large-4-oss/",
+      "snippet": "↑400 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:46.783599",
+      "collected_at": "2026-10-29T23:56:46.785624"
+    },
+    {
+      "fingerprint": "f47b6740b5d02d796f3f35178992a634",
+      "title": "DoorDash is acquiring Instacart for $17B",
+      "source": "HackerNews",
+      "url": "https://about.doordash.com/en-us/news/doordash-to-acquire-instacart",
+      "snippet": "↑98 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:48.171470",
+      "collected_at": "2026-10-29T23:56:48.174817"
+    },
+    {
+      "fingerprint": "2051bf1e8eb8c9673a76f40e0c5afe93",
+      "title": "Read the letter the FBI sent MLK to try to convince him to kill himself (2014)",
+      "source": "HackerNews",
+      "url": "https://www.vox.com/xpress/2014/11/12/7204453/martin-luther-king-fbi-letter",
+      "snippet": "↑307 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:48.954030",
+      "collected_at": "2026-10-29T23:56:48.957704"
+    },
+    {
+      "fingerprint": "1364bc75d777d46864e56829fa5a9a08",
+      "title": "Gemini 4 Carbon is the new #1 on the Artificial Analysis Intelligence Index v5",
+      "source": "HackerNews",
+      "url": "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1",
+      "snippet": "↑248 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:49.715875",
+      "collected_at": "2026-10-29T23:56:49.718179"
+    },
+    {
+      "fingerprint": "e6e4810913a9e10a4af7a29638780c49",
+      "title": "Only 40% of AI-cited statistics trace back to a study",
+      "source": "HackerNews",
+      "url": "https://trakkr.ai/trakkr-research/zombie-stats",
+      "snippet": "↑20 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "命中关键词: ai",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:51.108292",
+      "collected_at": "2026-10-29T23:56:51.113480"
+    },
+    {
+      "fingerprint": "53263d8c09a0b4606e1e693b1fe82b41",
+      "title": "Chained PHP2Shell Exploit Roots 25 Servers, Including US Government Servers",
+      "source": "HackerNews",
+      "url": "https://dreamgroup.com/blog/chained-php2shell-exploit-roots-25-servers",
+      "snippet": "↑116 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "命中关键词: ai",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:51.915883",
+      "collected_at": "2026-10-29T23:56:51.918024"
+    },
+    {
+      "fingerprint": "d4735c8642ee4ef6749b22cf5a94656c",
+      "title": "Qwenputer: A functioning, deterministic RISC-V CPU inside Qwen3.5",
+      "source": "HackerNews",
+      "url": "https://divagr.com/blog/qwenputer",
+      "snippet": "↑635 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:53.018733",
+      "collected_at": "2026-10-29T23:56:53.020841"
+    },
+    {
+      "fingerprint": "1a5084579a1bef0b3626393c53c2eade",
+      "title": "Java's new AOT cache feature is in a rough state",
+      "source": "HackerNews",
+      "url": "https://xpipe.io/blog/java-aot-cache",
+      "snippet": "↑42 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:53.728658",
+      "collected_at": "2026-10-29T23:56:53.732129"
+    },
+    {
+      "fingerprint": "fbf79c1afddcb45327880695ee9fe7e0",
+      "title": "Zero click, silent, remote Android DoS",
+      "source": "HackerNews",
+      "url": "https://smsofdeath.com/",
+      "snippet": "↑247 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:54.631085",
+      "collected_at": "2026-10-29T23:56:54.635017"
+    },
+    {
+      "fingerprint": "e3f6a86e06ccfe0918e3199448acc71c",
+      "title": "Finland investigate Google over destruction of 250k trees",
+      "source": "HackerNews",
+      "url": "https://yle.fi/a/74-20254086",
+      "snippet": "↑68 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:55.501552",
+      "collected_at": "2026-10-29T23:56:55.505376"
+    },
+    {
+      "fingerprint": "2618a796f966e6d1c879825ab0380d8f",
+      "title": "Why is this fingerprinting script creating bioweapons?",
+      "source": "HackerNews",
+      "url": "https://nullpt.rs/fingerprinting-bioweapons",
+      "snippet": "↑1469 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:56.586746",
+      "collected_at": "2026-10-29T23:56:56.589273"
+    },
+    {
+      "fingerprint": "d3484ce2c907accb3853653c11b28a58",
+      "title": "Google determines the names for bodies of water in Google Earth (2008)",
+      "source": "HackerNews",
+      "url": "https://publicpolicy.googleblog.com/2008/04/how-google-determines-names-for-bodies.html",
+      "snippet": "↑146 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:57.663458",
+      "collected_at": "2026-10-29T23:56:57.667188"
+    },
+    {
+      "fingerprint": "5c038ca84a13cb7257574ee74c1fc72b",
+      "title": "Keplearn: Extract Equations from Data in Seconds",
+      "source": "HackerNews",
+      "url": "https://github.com/owls-on-wires/keplearn",
+      "snippet": "↑13 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:58.502797",
+      "collected_at": "2026-10-29T23:56:58.507315"
+    },
+    {
+      "fingerprint": "c95f9a48a31b2231e115966e359101b3",
+      "title": "Getting debug access on a Brother printer over Telnet",
+      "source": "HackerNews",
+      "url": "https://inventor7777.github.io/blog/2026/10/22/debug-access-on-brother/",
+      "snippet": "↑138 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:56:59.950510",
+      "collected_at": "2026-10-29T23:56:59.955405"
+    },
+    {
+      "fingerprint": "875c1987fe97bd5e50404004e2b00de0",
+      "title": "The US added a record 20.2 GWh of battery storage in just 3 months",
+      "source": "HackerNews",
+      "url": "https://electrek.co/2026/08/31/the-us-added-a-record-20-2-gwh-of-battery-storage-in-just-3-months/",
+      "snippet": "↑209 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:01.002493",
+      "collected_at": "2026-10-29T23:57:01.006332"
+    },
+    {
+      "fingerprint": "cadb71489f657c13e5ba173f013b9e95",
+      "title": "Hackers expose the identities of more than 40k DHS employees",
+      "source": "HackerNews",
+      "url": "https://text.npr.org/nx-s1-6021497",
+      "snippet": "↑169 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:01.931981",
+      "collected_at": "2026-10-29T23:57:01.936280"
+    },
+    {
+      "fingerprint": "ea44994c916b9026c302e7b5920272e9",
+      "title": "Why are good developers so wary of agentic development?",
+      "source": "HackerNews",
+      "url": "https://martinfowler.com/rachels-ramblings/good-devs-wary.html",
+      "snippet": "↑10 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "命中关键词: agent",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:02.922524",
+      "collected_at": "2026-10-29T23:57:02.925641"
+    },
+    {
+      "fingerprint": "b882e09eee46e25d1ff8979168040305",
+      "title": "Forging a Microsoft Edge Full Chain with Logic Bugs Only",
+      "source": "HackerNews",
+      "url": "https://blog.orange.tw/posts/2026-10-the-last-proof-of-human-craft-browser-full-chain/",
+      "snippet": "↑189 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "命中关键词: ai",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:04.424231",
+      "collected_at": "2026-10-29T23:57:04.431950"
+    },
+    {
+      "fingerprint": "f25d1c0d7e44c6ecc93a521867ae04de",
+      "title": "Southern Africa's first known stenciled rock art found hiding in plain sight",
+      "source": "HackerNews",
+      "url": "https://phys.org/news/2026-10-southern-africa-stenciled-art-plain.html",
+      "snippet": "↑29 | HN热门讨论",
+      "platform": "hackernews",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "A",
+      "relevance_hint": "命中关键词: ai",
+      "tags": [
+        "海外讨论",
+        "技术前沿"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.574071",
+      "collected_at": "2026-10-29T23:57:06.576318"
+    },
+    {
+      "fingerprint": "898d8d76c6a5177037d80fe7ab78d359",
+      "title": "红果红了",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 红果红了 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.834515",
+      "collected_at": "2026-10-29T23:57:06.837416"
+    },
+    {
+      "fingerprint": "5920f286cfbd8bd730d6eca97d494d6f",
+      "title": "姆巴佩曾代言饮品单日销量为0",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 姆巴佩曾代言饮品单日销量为0 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.837489",
+      "collected_at": "2026-10-29T23:57:06.840537"
+    },
+    {
+      "fingerprint": "c3d95d21d53dd49501a14fd09fecff4d",
+      "title": "百年大党何以永葆生机活力",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 百年大党何以永葆生机活力 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.840613",
+      "collected_at": "2026-10-29T23:57:06.842477"
+    },
+    {
+      "fingerprint": "77855d3c3f3d2ccbfe6f9cdbfca3b897",
+      "title": "超十万人报名华为乾崑智驾公开赛",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 超十万人报名华为乾崑智驾公开赛 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.842509",
+      "collected_at": "2026-10-29T23:57:06.843743"
+    },
+    {
+      "fingerprint": "12a68b027d69663c687f87ec911c90d1",
+      "title": "王腾感谢小米和雷总",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 王腾感谢小米和雷总 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.843759",
+      "collected_at": "2026-10-29T23:57:06.844969"
+    },
+    {
+      "fingerprint": "3875ef609bd814275eeb0ec0518be245",
+      "title": "王腾创业首款智能戒指",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 王腾创业首款智能戒指 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "命中关键词: 创业",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.844982",
+      "collected_at": "2026-10-29T23:57:06.846817"
+    },
+    {
+      "fingerprint": "d63def935481da925e450b44fdb4ada6",
+      "title": "小鹏MONAL05价格炸裂",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 小鹏MONAL05价格炸裂 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.846876",
+      "collected_at": "2026-10-29T23:57:06.848373"
+    },
+    {
+      "fingerprint": "6cdf5044937dcd3419ea84ca7ec6e92e",
+      "title": "谁来管管小城良方编剧",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 谁来管管小城良方编剧 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.848416",
+      "collected_at": "2026-10-29T23:57:06.849729"
+    },
+    {
+      "fingerprint": "133e70f52a7f1e7e6bb736292fe5fae9",
+      "title": "ISHORing定价1799元",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: ISHORing定价1799元 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.849751",
+      "collected_at": "2026-10-29T23:57:06.850951"
+    },
+    {
+      "fingerprint": "f0ee84f51c38e4dc342911feb00e9a4b",
+      "title": "数说中国海洋经济动力澎湃",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 数说中国海洋经济动力澎湃 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.850968",
+      "collected_at": "2026-10-29T23:57:06.852257"
+    },
+    {
+      "fingerprint": "4e7ff928d494ccd43f8bf563ee42798d",
+      "title": "菅韧姿早该这么演了",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 菅韧姿早该这么演了 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.852277",
+      "collected_at": "2026-10-29T23:57:06.853753"
+    },
+    {
+      "fingerprint": "ffefb4a5b5638b533beb1cb37adc79c1",
+      "title": "给阿嬷的情书为何口碑反转",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 给阿嬷的情书为何口碑反转 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.853783",
+      "collected_at": "2026-10-29T23:57:06.856185"
+    },
+    {
+      "fingerprint": "d9686b3fd6165ecefff1e6d133c77eb9",
+      "title": "女高管隆胸死亡前曾抱怨全是坑",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 女高管隆胸死亡前曾抱怨全是坑 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.856220",
+      "collected_at": "2026-10-29T23:57:06.857490"
+    },
+    {
+      "fingerprint": "58cd2c76ba57bed057751cb8b0d4b86b",
+      "title": "文吉儿上证据后王子璇失忆表现",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 文吉儿上证据后王子璇失忆表现 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.857507",
+      "collected_at": "2026-10-29T23:57:06.858806"
+    },
+    {
+      "fingerprint": "5fa8a62bea1e80d27810bb055ffc03ec",
+      "title": "星巴克遭不消费人群抵制",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 星巴克遭不消费人群抵制 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.858840",
+      "collected_at": "2026-10-29T23:57:06.860119"
+    },
+    {
+      "fingerprint": "885cbf7cf63ed88e7712dc608d35fb04",
+      "title": "感觉厉娜能活99岁",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 感觉厉娜能活99岁 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.860138",
+      "collected_at": "2026-10-29T23:57:06.862555"
+    },
+    {
+      "fingerprint": "c5cf73b0ba47f33f256f3a0122af35f1",
+      "title": "把大体老师遗骨当玩物配当医生吗",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 把大体老师遗骨当玩物配当医生吗 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.862606",
+      "collected_at": "2026-10-29T23:57:06.864626"
+    },
+    {
+      "fingerprint": "4acbfb158c54bf46bc1dbffbe587d274",
+      "title": "等风热吻你剧超现状",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 等风热吻你剧超现状 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.864663",
+      "collected_at": "2026-10-29T23:57:06.866138"
+    },
+    {
+      "fingerprint": "b446d8e1174700f8b880b2d12c83756c",
+      "title": "人民日报锐评年轻人养不起老人了",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 人民日报锐评年轻人养不起老人了 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.866161",
+      "collected_at": "2026-10-29T23:57:06.867422"
+    },
+    {
+      "fingerprint": "9c80b0b2305aa94fb5ffa9cb93848cfa",
+      "title": "崔永熙补篮绝杀",
+      "source": "微博热搜",
+      "url": "https://weibo.com",
+      "snippet": "微博热搜: 崔永熙补篮绝杀 (热度: N/A)",
+      "platform": "weibo",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "",
+      "tags": [
+        "微博热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:06.867439",
+      "collected_at": "2026-10-29T23:57:06.868669"
+    },
+    {
+      "fingerprint": "68460f4fe7787e79e3cc62cc2456299d",
+      "title": "二十届五中全会公报",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 二十届五中全会公报",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.325054",
+      "collected_at": "2026-10-29T23:57:07.328417"
+    },
+    {
+      "fingerprint": "6e0b0d45aea565ccf6ec241b9c06d823",
+      "title": "养老金要崩盘？用三本账穿越认知迷雾",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 养老金要崩盘？用三本账穿越认知迷雾",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.328480",
+      "collected_at": "2026-10-29T23:57:07.330989"
+    },
+    {
+      "fingerprint": "d1b034480ab2234ff32a30c245d22022",
+      "title": "10元快剪正暴打全国的“设计总监”",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 10元快剪正暴打全国的“设计总监”",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.331052",
+      "collected_at": "2026-10-29T23:57:07.332493"
+    },
+    {
+      "fingerprint": "a05049131d07bbb8e3e87e8142513265",
+      "title": "一条牛仔裤20万 克罗心还能撑多久",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 一条牛仔裤20万 克罗心还能撑多久",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.332515",
+      "collected_at": "2026-10-29T23:57:07.333740"
+    },
+    {
+      "fingerprint": "df687956d35bab036a2ca1f8761cc2c3",
+      "title": "这些地方将有大暴雪、特大暴雪",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 这些地方将有大暴雪、特大暴雪",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.333759",
+      "collected_at": "2026-10-29T23:57:07.334997"
+    },
+    {
+      "fingerprint": "9920e6d23c4dd6539853e55e719df53d",
+      "title": "岳父回应女婿“小小徐”娶女儿走红",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 岳父回应女婿“小小徐”娶女儿走红",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.335014",
+      "collected_at": "2026-10-29T23:57:07.336209"
+    },
+    {
+      "fingerprint": "530b008eb30aad57785fa7fa66b5b326",
+      "title": "医保局公布住院人次第一的疾病",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 医保局公布住院人次第一的疾病",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.336225",
+      "collected_at": "2026-10-29T23:57:07.337492"
+    },
+    {
+      "fingerprint": "65bf131de9f810fb4295184dcf2b52a3",
+      "title": "高秀敏被印上祭品 何庆魁愤怒发声",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 高秀敏被印上祭品 何庆魁愤怒发声",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.337505",
+      "collected_at": "2026-10-29T23:57:07.339013"
+    },
+    {
+      "fingerprint": "2976a7f6bc35bbf3bc7be2092d2de054",
+      "title": "全面从严治党就在身边",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 全面从严治党就在身边",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.339032",
+      "collected_at": "2026-10-29T23:57:07.340359"
+    },
+    {
+      "fingerprint": "2d0d97cdba868fa85e05d10e4f6c528c",
+      "title": "邀全网喝喜酒小伙打工3年攒近17万",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 邀全网喝喜酒小伙打工3年攒近17万",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.340372",
+      "collected_at": "2026-10-29T23:57:07.341713"
+    },
+    {
+      "fingerprint": "65c11df47ba0fd5294f405fd813cb5ab",
+      "title": "打破“茅台洗脚”污名谣言",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 打破“茅台洗脚”污名谣言",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.341742",
+      "collected_at": "2026-10-29T23:57:07.343028"
+    },
+    {
+      "fingerprint": "5442a9f255d29d5500616a69e0062613",
+      "title": "女高管隆胸死亡 7个月消费108万元",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 女高管隆胸死亡 7个月消费108万元",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.343049",
+      "collected_at": "2026-10-29T23:57:07.344308"
+    },
+    {
+      "fingerprint": "c30fc53b68fdd6ef2ac5664acff4fda4",
+      "title": "30万年轻人 排队求陌生人管住钱包",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 30万年轻人 排队求陌生人管住钱包",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.344329",
+      "collected_at": "2026-10-29T23:57:07.345701"
+    },
+    {
+      "fingerprint": "33ae3eeec441c38fb1a61c43b36c5d88",
+      "title": "姆巴佩曾代言的饮品单日销量为0",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 姆巴佩曾代言的饮品单日销量为0",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.345735",
+      "collected_at": "2026-10-29T23:57:07.347103"
+    },
+    {
+      "fingerprint": "ffcca60d3a8cd8de169c3cfa11957344",
+      "title": "西媒：皇马因中国赞助被迫表态道歉",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 西媒：皇马因中国赞助被迫表态道歉",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.347129",
+      "collected_at": "2026-10-29T23:57:07.348519"
+    },
+    {
+      "fingerprint": "b63923e966b2a2b2c66f4dd6b1eef18e",
+      "title": "红果开始给自己踩刹车了",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 红果开始给自己踩刹车了",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.348533",
+      "collected_at": "2026-10-29T23:57:07.349858"
+    },
+    {
+      "fingerprint": "7f628a51e8f0a6b3fccff51ee4b98d03",
+      "title": "姆巴佩翻车 西甲主席考虑来中国",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 姆巴佩翻车 西甲主席考虑来中国",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.349877",
+      "collected_at": "2026-10-29T23:57:07.351132"
+    },
+    {
+      "fingerprint": "118ba2d4e7c705efc9f9b5afe6c699a9",
+      "title": "双汇急需另一根火腿肠",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 双汇急需另一根火腿肠",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.351146",
+      "collected_at": "2026-10-29T23:57:07.352965"
+    },
+    {
+      "fingerprint": "e7735992bba9f825210047b558230677",
+      "title": "法院认可微信聊天记录吗",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 法院认可微信聊天记录吗",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.352983",
+      "collected_at": "2026-10-29T23:57:07.354415"
+    },
+    {
+      "fingerprint": "704b796d0f22ff3de08ca5dbc5ce0ac6",
+      "title": "成都游客夜拍以为是云结果是大山",
+      "source": "百度热搜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "snippet": "百度热搜: 成都游客夜拍以为是云结果是大山",
+      "platform": "baidu",
+      "platform_rating": "A",
+      "source_type": "web",
+      "source_quality": "C",
+      "relevance_hint": "",
+      "tags": [
+        "百度热搜"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.354448",
+      "collected_at": "2026-10-29T23:57:07.356068"
+    },
+    {
+      "fingerprint": "4e56784581fae889e6864c89ababa893",
+      "title": "韩国近半新AI服务基于中国模型",
+      "source": "微信文章(AI大模型)",
+      "url": "https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgSyf0p2Coso1-c0ceEKpAaMx27GEBMr8pJFqXa8Fplpd9cMamFYaGeyBx1hw7Btd890aPwYh_zD7J1tQ0N8Ocl6VrpsfujqG6mng9LGUou5PeZ2F5BR1zqMcB6EyGZsm6Ham1O_eOKGylU771T5XJsJgnOzuIjnPqh-u8vhrt7vw095t6I0TkV4LTcuHl98IG-ESxOk2bADap0Z6k6R5zvrVAe0f8bRARvQ..&amp;type=2&amp;query=AI%E5%A4%A7%E6%A8%A1%E5%9E%8B&amp;token=BA931D0139AB009CE4E3BA195FAB8124E52065816AE36CD3",
+      "snippet": "微信深度文章: 韩国近半新AI服务基于中国模型",
+      "platform": "weixin",
+      "platform_rating": "B",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "微信公众号文章(AI大模型)",
+      "tags": [
+        "微信生态",
+        "国内内容"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:07.766643",
+      "collected_at": "2026-10-29T23:57:07.771289"
+    },
+    {
+      "fingerprint": "4b55973d66dcbaadd805fb6ad88b087e",
+      "title": "我对超级平台与超级个体的理解",
+      "source": "微信文章(超级个体)",
+      "url": "https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgSyf0p2Coso1-R82sz83eZDJ27GEBMr8pJFqXa8Fplpd9t81bmNEFM7olsTAMa6S_CPfFzDfcj5Ff4n5ZBEUYOiAgn9-gGGPqMVsbexPr9Pe3SA1ktcSsQrF1b9MvlCO2g13hXTZIt3Wr8N67EuF8l-hdBVnSJZtLcuWSwc6Anfw7qf6Ep18NhhJ_S69LKMwxs0Sh48aEftzQ4zBHYOK_6c4CYioxHkzTmA..&amp;type=2&amp;query=%E8%B6%85%E7%BA%A7%E4%B8%AA%E4%BD%93&amp;token=BA93209440D379E49D9AC36127C91EB59D34CB1E6AE36CD3",
+      "snippet": "微信深度文章: 我对超级平台与超级个体的理解",
+      "platform": "weixin",
+      "platform_rating": "B",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "微信公众号文章(超级个体)",
+      "tags": [
+        "微信生态",
+        "国内内容"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:08.236425",
+      "collected_at": "2026-10-29T23:57:08.240266"
+    },
+    {
+      "fingerprint": "9c9ba6cd54763bb851a1d453dcbb05c1",
+      "title": "碧桂园HR转型AI,月薪4万,副业还接单接到手软!",
+      "source": "微信文章(AI副业)",
+      "url": "https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgSyf0p2Coso1-R82sz83eZDJ27GEBMr8pJFqXa8Fplpd9eh1wo4tjSOojA--AhZwkc-4ofcFVp5Dn04ttRETkxqj4moWSvgOhzZJWFt9MssLB61XjlDzCNBh16jIUFa-z5D3nMYPSjajA3oLjKZDHE6-hyb9SlI9DKRf3ouNaXKYW6MdzrYwIqIQUOTWdedvPD_GcJI2bpoU5aUc8IdrVgoK54z_tGSZTqA..&amp;type=2&amp;query=AI%E5%89%AF%E4%B8%9A&amp;token=BA9324FE0A9833AFD7D0882A6D8AA357D73398B46AE36CD4",
+      "snippet": "微信深度文章: 碧桂园HR转型AI,月薪4万,副业还接单接到手软!",
+      "platform": "weixin",
+      "platform_rating": "B",
+      "source_type": "web",
+      "source_quality": "B",
+      "relevance_hint": "微信公众号文章(AI副业)",
+      "tags": [
+        "微信生态",
+        "国内内容"
+      ],
+      "is_repeat": false,
+      "repeat_count": 0,
+      "lifecycle_stage": "new",
+      "first_seen": "2026-10-29T23:57:08.656521",
+      "collected_at": "2026-10-29T23:57:08.658238"
+    }
+  ]
+}

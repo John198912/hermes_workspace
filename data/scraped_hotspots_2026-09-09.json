@@ -1,0 +1,45 @@
+{
+  "scraping_date": "2026-09-09",
+  "data_sources": {
+    "aihot_api": {
+      "items_count": 4,
+      "highlights": [
+        "数学家巴克马斯特多项方程 blowup 结果公开",
+        "Mistral 完成 30 亿欧元 D 轮融资估值超 210 亿",
+        "GPT-6 Astra 操控 Blender 保姆级教程发布",
+        "Anthropic 签约 5170 亿美元算力协议锁定 14.8GW"
+      ]
+    },
+    "key_persons_blog": {
+      "sources": ["Sam Altman", "Benedict Evans", "Ethan Mollick", "Paul Graham"],
+      "focus_topics": [
+        "AI agents production deployment",
+        "Solopreneur tech stack optimization",
+        "Vibe coding tools comparison",
+        "Human judgment training in AI age"
+      ]
+    }
+  },
+  "core_insights": {
+    "open_ai_automated_intern": {
+      "status": "achieved_early",
+      "efficiency_ratio": "3.1:1",
+      "significance": "production_ready_agents_reality"
+    },
+    "gpt_6_astra_practical_usage": {
+      "tool": "Blender 3D modeling",
+      "cost_example": "$200 for 4-hour tutorial project",
+      "accessibility": "non-technical users_can_create_3d_content"
+    },
+    "ai_infrastructure_scale": {
+      "anthropic_deal_value": "$517 billion",
+      "capacity_locked": "14.8 GW",
+      "trend": "aggressive_expansion_pre_IPO"
+    },
+    "solo_founder_economics": {
+      "monthly_cost": "$84",
+      "team_equivalent": "5-10 person team",
+      "tools_needed": 8
+    }
+  }
+}

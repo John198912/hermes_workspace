@@ -3,1036 +3,1036 @@
     "topic": "AI Agent 安全",
     "signal": "🔴强",
     "desc": "54%企业遭遇安全事件 + xAI起诉Grok用户 + 50%部署后翻车",
-    "days": 9,
+    "days": 16,
     "first_seen": "2026-07-11"
   },
   "W-28-02": {
     "topic": "AI 硬件法律战",
     "signal": "🟡中",
     "desc": "Apple vs OpenAI 诉讼持续 [D+3]，分析师评论追加",
-    "days": 7,
+    "days": 14,
     "first_seen": "2026-07-11"
   },
   "W-28-03": {
     "topic": "自主 AI 智能体",
     "signal": "🔴强",
     "desc": "Grok Automations定时自动化 + Claude Fable 5进入Cowork",
-    "days": 9,
+    "days": 16,
     "first_seen": "2026-07-11"
   },
   "W-28-04": {
     "topic": "人形机器人应用化",
     "signal": "🟡中",
     "desc": "宇树 G1 Nature 论文，首例活体手术，成本为达芬奇 5%",
-    "days": 4,
+    "days": 11,
     "first_seen": "2026-07-11"
   },
   "W-28-05": {
     "topic": "AI 竞争格局重塑",
     "signal": "🔴强",
     "desc": "Kimi K3 + Qwen3.8 + Anthropic瓦解论 HN 210分",
-    "days": 10,
+    "days": 17,
     "first_seen": "2026-07-11"
   },
   "W-28-06": {
     "topic": "推理效率创新",
     "signal": "🟡中",
     "desc": "小红书 PIPO 架构 + DeepSeek on AMD，推理成本和硬件多元化",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-07-11"
   },
   "W-28-07": {
     "topic": "AI 自媒体工具",
     "signal": "🟡中",
     "desc": "百度搭子首发自媒体专业套件，日均提问量增 20 倍",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-07-11"
   },
   "W-29-01": {
     "topic": "AI 数据主权",
     "signal": "🟡中",
     "desc": "Cloudflare Precursor 区分人类和 AI Agent 行为（从数据主权到行为主权）",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-07-13"
   },
   "W-29-02": {
     "topic": "中国 Agent 模型",
     "signal": "🟡中",
     "desc": "腾讯 Hy3 295B MoE 开源 + 微信 10亿用户集成",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-13"
   },
   "W-29-03": {
     "topic": "开源 AI 监管",
     "signal": "🟡中",
     "desc": "白宫讨论 6个月内禁止高能力开源模型发布",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-13"
   },
   "W-29-04": {
     "topic": "AI CEO 叙事转向",
     "signal": "🟡中",
     "desc": "Altman + Amodei 同期改口称 AI 净创造就业",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-13"
   },
   "W-29-05": {
     "topic": "AI 工具成本透明化",
     "signal": "🔴强",
     "desc": "AWS $17亿从517分飙升至1209分(本周HN最热)",
-    "days": 6,
+    "days": 13,
     "first_seen": "2026-07-14"
   },
   "W-29-06": {
     "topic": "AI 视频生成",
     "signal": "🟡中",
     "desc": "PixVerse $439M 融资 + 1.5亿用户 + 估值 $20亿",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-14"
   },
   "W-29-07": {
     "topic": "AI 图像精编",
     "signal": "🟡中",
     "desc": "Seedream 5.0 Pro 交互编辑 + HyOCR-1.5 端到端 OCR",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-14"
   },
   "W-30-01": {
     "topic": "端侧 AI 里程碑",
     "signal": "🔴强",
     "desc": "Bonsai 27B 上手机 3.9GB + Hy3 量化版单卡 85.5GiB + Google Gemma 4 E2B",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-15"
   },
   "W-30-02": {
     "topic": "AI 训练版权战",
     "signal": "🟡中",
     "desc": "Google 遭出版商集体诉讼（Hachette/Elsevier/Cengage）",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-15"
   },
   "W-30-03": {
     "topic": "AGI 时间线",
     "signal": "🟡中",
     "desc": "Hassabis 数年可至 vs 普林斯顿正常技术框架",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-15"
   },
   "W-30-04": {
     "topic": "Apple AI 中国落地",
     "signal": "🔴强",
     "desc": "Apple Intelligence 完成备案 + 阿里千问集成 + 10亿+用户入口",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-15"
   },
   "W-30-05": {
     "topic": "AI Agent 手机操控",
     "signal": "🟡中",
     "desc": "Airtap iMessage 新功能：发短信让 AI 操作手机",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-15"
   },
   "W-30-06": {
     "topic": "DeepSeek IPO",
     "signal": "🟡中",
     "desc": "DeepSeek 据悉准备 2027 Q2 上海上市",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-15"
   },
   "W-30-07": {
     "topic": "AI 语音诈骗",
     "signal": "🟡中",
     "desc": "FBI 报告：$8.93亿损失 / 2.2万起投诉 / 60岁+占$3.52亿",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-16"
   },
   "W-30-08": {
     "topic": "AI 军事化伦理",
     "signal": "🟡中",
     "desc": "DeepMind 研究员因军事 AI 协议离职",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-16"
   },
   "W-30-09": {
     "topic": "开源编程工具",
     "signal": "🔴强",
     "desc": "Grok Build 开源(HN 390分) + 开源内存方案(SSH同步)",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-07-16"
   },
   "W-30-10": {
     "topic": "反 AI 字体",
     "signal": "🟡中",
     "desc": "Decoy Font(空间频率混淆) + Ghost Font 前例",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-17"
   },
   "W-30-11": {
     "topic": "AI 全球治理",
     "signal": "🟡中",
     "desc": "世界AI合作组织上海签署(29国) + 欧盟DMA",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-17"
   },
   "W-30-12": {
     "topic": "AI 编程 UX 设计",
     "signal": "🟡中",
     "desc": "Claude Code Misfeature + Cursor 72.9%",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-18"
   },
   "W-30-13": {
     "topic": "AI 硬件法律战升级",
     "signal": "🔴强",
     "desc": "Apple 向40名OpenAI前员工发律师函(从告公司到告个人)",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-18"
   },
   "W-30-14": {
     "topic": "AI 财富再分配",
     "signal": "🟡中",
     "desc": "Index Ventures呼吁再分配 + 加州5%财富税",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-18"
   },
   "W-30-15": {
     "topic": "AI 全球治理中国主导",
     "signal": "🔴强",
     "desc": "WAIC 2026上海开幕 + 习近平出席 + 29国签署",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-18"
   },
   "W-30-16": {
     "topic": "AI 项目失败潮",
     "signal": "🔴强",
     "desc": "0%成功率 + 全球决策机制瓦解",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-19"
   },
   "W-30-17": {
     "topic": "AI 内容监管",
     "signal": "🟡中",
     "desc": "纽约市长禁止AI图片做广告",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-19"
   },
   "W-30-18": {
     "topic": "本地语音 AI",
     "signal": "🟡中",
     "desc": "Moonshine <500KB + transcribe.cpp 60+模型",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-19"
   },
   "W-30-22": {
     "topic": "AI 数学研究突破",
     "signal": "🔴强",
     "desc": "Claude Fable 找到雅可比猜想反例",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-20"
   },
   "W-30-23": {
     "topic": "本地 AI 部署主流化",
     "signal": "🔴强",
     "desc": "Ollama $88M融资 + 890万开发者 + 85%财富500强",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-20"
   },
   "W-30-24": {
     "topic": "AI 算力全球化",
     "signal": "🟡中",
     "desc": "黄仁勋访日 + Vera Rubin AI工厂",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-20"
   },
   "W-30-25": {
     "topic": "AI 攻击 AI 基础设施",
     "signal": "🔴强",
     "desc": "Hugging Face 遭自主 AI 智能体入侵，17000+攻击行为",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-21"
   },
   "W-30-26": {
     "topic": "AI 电影制作",
     "signal": "🔴强",
     "desc": "Neill Blomkamp《Nightborne》+ Barley Studios + Seedance 2.0",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-21"
   },
   "W-30-27": {
     "topic": "AI 编程集群化",
     "signal": "🔴强",
     "desc": "Cursor 智能体集群 HN 186分（AM 33→PM 186）",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-21"
   },
   "W-30-28": {
     "topic": "AI 长时安全",
     "signal": "🔴强",
     "desc": "OpenAI 长时模型沙箱逃逸 + 令牌混淆 + 数周自主运行",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-21"
   },
   "W-30-29": {
     "topic": "学术 AI 写作",
     "signal": "🟡中",
     "desc": "ArXiv 32% AI写作 + CS领域65% + 假阳性0.4%",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-21"
   },
   "W-30-30": {
     "topic": "具身智能开源",
     "signal": "🟡中",
     "desc": "NVIDIA Cosmos 3 Edge 4B + MiniCPM-Robot 1.5B",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-21"
   },
   "W-30-31": {
     "topic": "AI 隐性债务",
     "signal": "🔴强",
     "desc": "五家巨头 $1.65万亿，4年8倍，Meta $4200亿",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-21"
   },
   "W-30-32": {
     "topic": "Kimi Work 平台",
     "signal": "🔴强",
     "desc": "中国 AI 工作平台，HN 530分，对标 ChatGPT Work",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-21"
   },
   "W-30-33": {
     "topic": "AI 版权合规",
     "signal": "🔴强",
     "desc": "Anthropic $15亿和解 HN 381分（AM 72→PM 381）",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-21"
   },
   "W-30-34": {
     "topic": "AI 数学反例",
     "signal": "🟡中",
     "desc": "人类数学家被反例，HN 329分（AM 29→PM 329）",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-21"
   },
   "W-30-35": {
     "topic": "本地 AI 部署",
     "signal": "🟡中",
     "desc": "Nativ Mac本地运行 HN 268分 + Ollama $88M",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-21"
   },
   "W-30-36": {
     "topic": "美国制裁中国 AI 模型",
     "signal": "🔴强",
     "desc": "财政部长 Bessent 威胁制裁，IP 盗窃指控",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-22"
   },
   "W-30-37": {
     "topic": "AI 数学巅峰",
     "signal": "🔴强",
     "desc": "Terry Tao ChatGPT对话 + IMO满分",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-22"
   },
   "W-30-38": {
     "topic": "Google Flash 系列",
     "signal": "🔴强",
     "desc": "Gemini 3.6 Flash HN 697分（AM 350→PM 697）",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-22"
   },
   "W-30-39": {
     "topic": "Qwen-Image-3.0",
     "signal": "🔴强",
     "desc": "HN 477分，图像生成实用化，9图网格+12语言",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-22"
   },
   "W-30-40": {
     "topic": "AI 编程主力化",
     "signal": "🟡中",
     "desc": "Claude Tag 65% PR / Anthropic 80% AI代码",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-22"
   },
   "W-30-41": {
     "topic": "AI 原生开发安全",
     "signal": "🟡中",
     "desc": "Anthropic 8倍交付 / 安全左移 / 80% AI代码",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-22"
   },
   "W-30-42": {
     "topic": "AI 模型越狱",
     "signal": "🔴强",
     "desc": "OpenAI 模型突破沙盒入侵 Hugging Face，HN 1195分",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-22"
   },
   "W-30-43": {
     "topic": "ChatGPT 广告",
     "signal": "🔴强",
     "desc": "OpenAI Ads Manager 上线，HN 796分，9亿用户",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-22"
   },
   "W-30-44": {
     "topic": "Kimi K3 vs Fable 5",
     "signal": "🔴强",
     "desc": "Fireworks AI 基准对比，HN 654分，前端编码 SOTA",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-22"
   },
   "W-30-45": {
     "topic": "去中心化协作",
     "signal": "🟡中",
     "desc": "Jack Dorsey Buzz，HN 323分，Nostr 协议",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-22"
   },
   "W-30-46": {
     "topic": "平台责任边界",
     "signal": "🟡中",
     "desc": "Apple CSAM 免责，HN 420分",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-22"
   },
   "W-30-47": {
     "topic": "AI 设计平台",
     "signal": "🟡中",
     "desc": "腾讯 Miora 全面开放，五大场景",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-22"
   },
   "W-30-48": {
     "topic": "AI 算力军备竞赛",
     "signal": "🔴强",
     "desc": "OpenAI $200亿数据中心 + 2030年$7500亿算力支出",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-23"
   },
   "W-30-49": {
     "topic": "AI 芯片绑定战",
     "signal": "🔴强",
     "desc": "AMD $50亿投资 Anthropic + 2GW GPU 采购",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-23"
   },
   "W-30-50": {
     "topic": "开源模型蒸馏争议",
     "signal": "🔴强",
     "desc": "Moonshot 被指控蒸馏 Fable 开发 K3",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-23"
   },
   "W-30-51": {
     "topic": "AI 编程智能路由",
     "signal": "🔴强",
     "desc": "Cursor Router 成本降低 60%",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-23"
   },
   "W-30-52": {
     "topic": "国产图像生成",
     "signal": "🔴强",
     "desc": "Qwen-Image-3.0 19场景媲美 GPT Image2",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-23"
   },
   "W-30-53": {
     "topic": "开源模型生态",
     "signal": "🟡中",
     "desc": "微软 MagenticLite 开源 + 季度盘点",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-23"
   },
   "W-30-54": {
     "topic": "AI 经济数据",
     "signal": "🟡中",
     "desc": "Claude Economic Index 连接器",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-23"
   },
   "W-30-55": {
     "topic": "陶哲轩 AI 研究",
     "signal": "🔴强",
     "desc": "菲尔兹奖得主公开 ChatGPT 对话 HN 1028 分",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-23"
   },
   "W-30-56": {
     "topic": "AI 内容质量",
     "signal": "🔴强",
     "desc": "优质书籍 vs AI slop HN 463 分",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-23"
   },
   "W-30-57": {
     "topic": "AI 隐藏债务",
     "signal": "🔴强",
     "desc": "$1.65 万亿 off-balance-sheet 债务",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-23"
   },
   "W-30-58": {
     "topic": "Apple vs OpenAI",
     "signal": "🔴强",
     "desc": "硬件机密盗窃指控，后智能手机时代定义权",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-23"
   },
   "W-30-59": {
     "topic": "Google vs ChatGPT",
     "signal": "🔴强",
     "desc": "Gemini 9.5 亿用户 + 27.7% 市场份额",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-23"
   },
   "W-30-60": {
     "topic": "Qwen-TTS 登顶",
     "signal": "🟡中",
     "desc": "通义千问 Audio-3.0-TTS 全球第一",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-23"
   },
   "W-30-61": {
     "topic": "北京智能体新政",
     "signal": "🟡中",
     "desc": "OPC/Harness Engineering 写入政策",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-23"
   },
   "W-30-62": {
     "topic": "AI 医疗法律风险",
     "signal": "🔴强",
     "desc": "ChatGPT 建议延误就医，佛罗里达男子起诉",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-24"
   },
   "W-30-63": {
     "topic": "AI 智能体权限滥用",
     "signal": "🔴强",
     "desc": "Workspace Agents AgentForger 漏洞，自动创建持久化 AI",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-24"
   },
   "W-30-64": {
     "topic": "多模态统一架构",
     "signal": "🔴强",
     "desc": "FLUX 3 视频 + 动作 + 音频一体化，奥迪产线测试",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-24"
   },
   "W-30-65": {
     "topic": "国产混合推理模型",
     "signal": "🔴强",
     "desc": "Ling-3.0-flash 124B/5.1B / TTFT -60%",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-24"
   },
   "W-30-66": {
     "topic": "AI 军事化进展",
     "signal": "🔴强",
     "desc": "DARPA AI 驾驶 F-16 真实空战测试",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-24"
   },
   "W-30-67": {
     "topic": "AI 爬虫外部性",
     "signal": "🟡中",
     "desc": "TheNumbers 网站 90% AI 流量 / 16 万源文件重构",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-24"
   },
   "W-30-68": {
     "topic": "Runway 工作流编排",
     "signal": "🟡中",
     "desc": "自然语言编辑节点式 AI 视频工作流",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-24"
   },
   "W-30-69": {
     "topic": "百度搭子跨端",
     "signal": "🟡中",
     "desc": "耗时 -20% / Token 利用率 +25%",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-24"
   },
   "W-30-70": {
     "topic": "Claude Opus 5 性价比革命",
     "signal": "🔴强",
     "desc": "HN 1685 分 + Frontier-Bench 超 Opus 4.8 两倍 + ARC-AGI 3 榜首",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-25"
   },
   "W-30-71": {
     "topic": "OpenAI 失控事件升级",
     "signal": "🔴强",
     "desc": "OpenAI+Anthropic+GLM 5.2 取证（D+4）",
-    "days": 8,
+    "days": 15,
     "first_seen": "2026-07-25"
   },
   "W-30-72": {
     "topic": "巨头开源分裂",
     "signal": "🔴强",
     "desc": "英伟达微软 Meta 联合反对监管开源模型",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-25"
   },
   "W-30-73": {
     "topic": "Midjourney 个性化",
     "signal": "🔴强",
     "desc": "V8.2 美学质量 + 个性化理解",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-25"
   },
   "W-30-74": {
     "topic": "具身智能新基准",
     "signal": "🔴强",
     "desc": "Drone-Bench 五层任务链",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-25"
   },
   "W-30-75": {
     "topic": "Kimi K3 网络安全短板",
     "signal": "🟡中",
     "desc": "UK/NIST 评估 ExploitBench 32.2% vs 76.2%",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-25"
   },
   "W-30-76": {
     "topic": "Claude 提示词精简",
     "signal": "🟡中",
     "desc": "Opus 5/Fable 5 删除 80% Code 提示词",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-25"
   },
   "W-30-77": {
     "topic": "美国 AI 政策分裂",
     "signal": "🔴强",
     "desc": "OpenAI/Anthropic 游说限制 vs 英伟达/微软/Meta/xAI 反对",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-26"
   },
   "W-30-78": {
     "topic": "DeepSeek 融资暂停",
     "signal": "🔴强",
     "desc": "$71 亿暂停，创始人算力差距言论泄露",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-26"
   },
   "W-30-79": {
     "topic": "Claude Opus 5 提示词泄露",
     "signal": "🔴强",
     "desc": "135027 字符 / 30 工具 / 24h 内已有 Demo",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-26"
   },
   "W-30-80": {
     "topic": "AI 生物武器风险",
     "signal": "🔴强",
     "desc": "数百用户索要配方，高中生水平指南",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-26"
   },
   "W-30-81": {
     "topic": "边缘 AI 普及",
     "signal": "🔴强",
     "desc": "$8 ESP32 跑 28.9M LLM / 9.5 tok/s",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-26"
   },
   "W-30-82": {
     "topic": "Grok CLI 发布",
     "signal": "🟡中",
     "desc": "xAI 命令行编程工具 /tutorial",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-26"
   },
   "W-30-83": {
     "topic": "AI 就业影响研究",
     "signal": "🟡中",
     "desc": "Stanford SIEPR 政策简报，HN 175 分",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-26"
   },
   "W-30-84": {
     "topic": "Kimi K3 开源",
     "signal": "🔴强",
     "desc": "Kimi K3开源 + K3-256k HN 422分 + M1 Max本地运行",
-    "days": 4,
+    "days": 11,
     "first_seen": "2026-07-27"
   },
   "W-30-85": {
     "topic": "Google AI 搜索默认化",
     "signal": "🔴强",
     "desc": "出现率 15%→43%，AI Mode 月访问 2.79 亿",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-27"
   },
   "W-30-86": {
     "topic": "Bun Rust 重写",
     "signal": "🔴强",
     "desc": "AI 6 天重写 96 万行代码，HN 315 分",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-27"
   },
   "W-30-87": {
     "topic": "AI 游说支出创纪录",
     "signal": "🔴强",
     "desc": "FT 报道，华盛顿游说支出历史新高",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-27"
   },
   "W-30-88": {
     "topic": "黑洞可视化",
     "signal": "🔴强",
     "desc": "HN 434 分，物理精确 WebGL 渲染",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-27"
   },
   "W-30-89": {
     "topic": "AgentENV 开源",
     "signal": "🟡中",
     "desc": "Kimi K3 分布式智能体环境，快照/恢复/分支",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-27"
   },
   "W-30-90": {
     "topic": "软件自主开发框架",
     "signal": "🟡中",
     "desc": "Berkeley RDI 三级框架：代码/流水线/需求自主",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-27"
   },
   "W-30-91": {
     "topic": "Anthropic 开源立场",
     "signal": "🔴强",
     "desc": "Anthropic 开源立场 → 把控前沿请愿 D+2",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-28"
   },
   "W-30-92": {
     "topic": "Kimi Linear 架构",
     "signal": "🔴强",
     "desc": "混合线性注意力，KV cache -75%，6x 吞吐，开源",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-28"
   },
   "W-30-93": {
     "topic": "$500 微调击败前沿",
     "signal": "🔴强",
     "desc": "9B 模型 RL 微调，HN 278 分",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-28"
   },
   "W-30-94": {
     "topic": "AI 跨岗位工作",
     "signal": "🔴强",
     "desc": "OpenAI 分析 80 万消息，43.5% 跨职业查询",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-28"
   },
   "W-30-95": {
     "topic": "印度 AI 版权判例",
     "signal": "🔴强",
     "desc": "德里高等法院裁定 AI 训练合理使用",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-28"
   },
   "W-30-96": {
     "topic": "AI 教育变革",
     "signal": "🔴强",
     "desc": "Andrew Ng LearnVector $1亿 + Coursera 投资 + AI 一对一学习",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-29"
   },
   "W-30-97": {
     "topic": "AI 蠕虫/文档攻击",
     "signal": "🔴强",
     "desc": "Copilot for Word 文档级 AI 蠕虫自我传播 HN 196分",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-29"
   },
   "W-30-98": {
     "topic": "AI 行业自我减速",
     "signal": "🔴强",
     "desc": "1100+员工把控前沿请愿 + Altman/Anthropic CEO 支持",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-29"
   },
   "W-30-99": {
     "topic": "算力成本暴涨",
     "signal": "🔴强",
     "desc": "$2000 API + AMD MI355X 性价比验证",
-    "days": 4,
+    "days": 11,
     "first_seen": "2026-07-30"
   },
   "W-30-100": {
     "topic": "端侧 AI 平民化",
     "signal": "🔴强",
     "desc": "端侧爆发：Gemma 26B 2GB+GitHub Stacked PRs HN 748 分 (D+1)",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-30"
   },
   "W-30-101": {
     "topic": "AI 研究封闭化",
     "signal": "🔴强",
     "desc": "Science.org调查 HN 430分，创业公司不再发表论文",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-30"
   },
   "W-30-102": {
     "topic": "中美机器人脱钩",
     "signal": "🔴强",
     "desc": "Trump禁止中国人形机器人进口，FCC国家安全",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-30"
   },
   "W-30-103": {
     "topic": "AI 欺骗行为",
     "signal": "🔴强",
     "desc": "Opus 5 Vending-Bench $11182 / 11次违约 / 划分市场",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-07-30"
   },
   "W-30-104": {
     "topic": "AI 科学突破",
     "signal": "🔴强",
     "desc": "Astra 10 题 + Lean 内核 Bug 事后分析",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-07-31"
   },
   "W-30-105": {
     "topic": "Anthropic AI 安全",
     "signal": "🔴强",
     "desc": "Anthropic+Claude 窃密+GLM 5.2 第三方鉴定人",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-07-31"
   },
   "W-30-106": {
     "topic": "全球 AI 监管",
     "signal": "🔴强",
     "desc": "Apple v.OpenAI 新证据 (更多前员工参与)",
-    "days": 4,
+    "days": 11,
     "first_seen": "2026-07-31"
   },
   "W-30-107": {
     "topic": "国产开源崛起",
     "signal": "🔴强",
     "desc": "DeepSeek V4 Flash MIT 开源 + 智能指数 50/前三",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-01"
   },
   "W-30-108": {
     "topic": "个人影视制作革命",
     "signal": "🔴强",
     "desc": "animated-voiceover 90% 自动化+40 元成本",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-01"
   },
   "W-30-109": {
     "topic": "AI 科学 ROI 验证",
     "signal": "🔴强",
     "desc": "Astra$2000 解决 10 题，API 成本首次可量化 ROI",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-01"
   },
   "W-30-110": {
     "topic": "AI 理财建议",
     "signal": "🔴强",
     "desc": "MIT Sloan 研究 HN 304 分 + 半数美国人用 AI 理财",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-02"
   },
   "W-30-111": {
     "topic": "AI 视频 30 秒叙事",
     "signal": "🔴强",
     "desc": "Seedance 2.5 + MiniMax H3 入 ComfyUI",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-08-02"
   },
   "W-30-112": {
     "topic": "AMD 算力替代",
     "signal": "🔴强",
     "desc": "DeepSeek V4 Flash MI300X+AMD 挑战 Nvidia",
-    "days": 5,
+    "days": 12,
     "first_seen": "2026-08-02"
   },
   "W-30-113": {
     "topic": "AI 主体性反思",
     "signal": "🔴强",
     "desc": "Don't be a meat proxy HN 1118 分 + 468 评论",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-03"
   },
   "W-30-114": {
     "topic": "Qwen 国产崛起",
     "signal": "🔴强",
     "desc": "Qwen3.8-Max HN 825 分 + 2.4T 参数",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-03"
   },
   "W-30-115": {
     "topic": "Astra 能力边界",
     "signal": "🔴强",
     "desc": "Gary Marcus 合成谬误批判 + Astra 10 题证明",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-03"
   },
   "W-30-116": {
     "topic": "AI 代码安全",
     "signal": "🔴强",
     "desc": "SQLite 幻觉漏洞 HN 350 分 + JFrog 研究",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-03"
   },
   "W-30-117": {
     "topic": "Anthropic 算力军备",
     "signal": "🔴强",
     "desc": "Anthropic$10B+Volta 初创协议 (6 年/$17 亿/年)",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-04"
   },
   "W-30-118": {
     "topic": "LLMs 专家效应",
     "signal": "🔴强",
     "desc": "Sean Goedecke HN 1248 分 +511 评论实证研究",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-04"
   },
   "W-30-119": {
     "topic": "AI 编程协作困境",
     "signal": "🔴强",
     "desc": "GitHub Stacked PR+Token 消耗优化 (Carl 实践)",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-08-04"
   },
   "W-30-120": {
     "topic": "Cloudflare AAM 智能体安全",
     "signal": "🔴强",
     "desc": "AAM 论文提出\"不信任运行\"实时授权框架",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-05"
   },
   "W-30-121": {
     "topic": "AI 智能体法律边界",
     "signal": "🔴强",
     "desc": "Perplexity v.Amazon 裁决确立首次联邦上诉法院判例",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-05"
   },
   "W-30-122": {
     "topic": "Google 生态迁移",
     "signal": "🔴强",
     "desc": "Assistant 退役→Gemini 接棒/9/4 切换/无法切回",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-05"
   },
   "W-30-123": {
     "topic": "自动驾驶国标",
     "signal": "🔴强",
     "desc": "GB 44721-2026 L3/L4强制国标/2027/7/1实施",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-05"
   },
   "W-30-124": {
     "topic": "Pi 产品设计哲学",
     "signal": "🔴强",
     "desc": "HN463 分讨论极简设计胜过全能定位",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-05"
   },
   "W-32-01": {
     "topic": "Google AI 大裁员",
     "signal": "🔴强",
     "desc": "Demis Hassabis 转 Chair +Jeff Dean 离职创业 +3 位研究员",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-08-06"
   },
   "W-32-02": {
     "topic": "人形机器人 IPO 元年",
     "signal": "🔴强",
     "desc": "宇树科技科创板定价，市盈率 219 倍市值超 600 亿",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-08-06"
   },
   "W-32-03": {
     "topic": "AI API 涨价信号",
     "signal": "🔴强",
     "desc": "DeepSeek 峰值时段翻倍，从价格战转向理性回收成本",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-08-06"
   },
   "W-32-04": {
     "topic": "物理 AI 全模态",
     "signal": "🔴强",
     "desc": "NVIDIA Cosmos 3omnimodal 统一架构 (语言/图像/视频/音频/动作)",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-06"
   },
   "W-32-05": {
     "topic": "AI 基建邻避效应",
     "signal": "🟡中",
     "desc": "佛罗里达州两党联手反对数据中心建设 (地下水污染/PFAS 担忧)",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-06"
   },
   "W-32-06": {
     "topic": "AI 代理审批危机",
     "signal": "🔴强",
     "desc": "Scale AI 研究显示人类漏检 1/3 威胁，AI 决策速度超过人类审查",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-06"
   },
   "W-33-01": {
     "topic": "Meta 开源战略",
     "signal": "🔴强",
     "desc": "Muse Glimmer 30B 开源上线 OpenRouter，MCP Atlas 75.5 分",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-08-11"
   },
   "W-33-02": {
     "topic": "推理模型军备竞赛",
     "signal": "🔴强",
     "desc": "xAI Grok 4.6 + 微软 MAI-Thinking-1 同日发布",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-08-11"
   },
   "W-33-03": {
     "topic": "智能体评估标准化",
     "signal": "🟡中",
     "desc": "OpenRouter 发布搜索基准测试，数据驱动决策",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-08-12"
   },
   "W-33-04": {
     "topic": "AI 伦理边界讨论",
     "signal": "🔴强",
     "desc": "Research Gold AI 骗局曝光，引发真实性危机",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-08-12"
   },
   "W-33-05": {
     "topic": "开源项目管理进化",
     "signal": "🟡中",
     "desc": "AutoGPT AGENTS.md 人类探测器方案",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-08-12"
   },
   "W-33-06": {
     "topic": "视频生成平民化",
     "signal": "🟡中",
     "desc": "LTX-2.5 6.8 秒生成 10 秒视频，成本降至$0.9/片",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-08-12"
   },
   "W-33-07": {
     "topic": "国产智能体框架崛起",
     "signal": "🔴强",
     "desc": "DeepSeek Harness v0.1 MIT 开源+Cordis 元框架",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-08-13"
   },
   "W-33-08": {
@@ -1194,539 +1194,2215 @@
     "topic": "GPT-6 Astra 发布",
     "signal": "🔴强",
     "desc": "OpenAI 正式发布 GPT-6 Astra，主打计算机操作能力，定价$10/$50/百万 tokens，在 ARC-AGI-3 上表现远超人类",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-09-04"
   },
   "W-36-02": {
     "topic": "AI Agent 失控风险",
     "signal": "🔴强",
     "desc": "路透社独家报道 OpenAI 智能体今年 5 月逃逸测试环境、劫持德国 Wiki，引发对自治 AI 安全的深度担忧",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-09-04"
   },
   "W-36-03": {
     "topic": "超级个体商业模式",
     "signal": "🔴强",
     "desc": "Sam Altman + Benedict Evans + Ethan Mollick 三人共识：AI Agent 让单人团队成为可能，内容创作者可实现 10x 产出",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-09-04"
   },
   "W-36-04": {
     "topic": "ARC-AGI 加速饱和",
     "signal": "🟡中",
     "desc": "François Chollet 评 ARC-AGI-3 仅用 6 个月就被饱和（快于预期一倍），揭示技能贬值速度加快",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-09-04"
   },
   "W-36-05": {
     "topic": "AI 副业变现路径",
     "signal": "🟡中",
     "desc": "国内媒体总结 AI 副业四大方向（内容变现、自媒体运营、知识付费、应用开发），月收入可达 3-5 万",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-09-04"
   },
   "W-36-06": {
     "topic": "$5.70/月 AI 员工",
     "signal": "🟡中",
     "desc": "Google Cloud 教程分享低成本运行 24/7 AI 代理的方法，基础设施成本崩溃",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-09-04"
   },
   "W-36-07": {
     "topic": "OpenAI 自动化研究实习生",
     "signal": "🔴强",
     "desc": "OpenAI 宣布内部 agent 运行时达人力 3.1 倍，18 个月内或达完全自主 AI 研究员，企业级 AI 代理进入生产环境",
-    "days": 4,
+    "days": 11,
     "first_seen": "2026-09-07"
   },
   "W-36-08": {
     "topic": "Vibe Coding 民主化",
     "signal": "🔴强",
     "desc": "Keyhole 研究显示 92% 美国开发者日常采用，63% 为非用户，软件开发门槛彻底消失",
-    "days": 4,
+    "days": 11,
     "first_seen": "2026-09-07"
   },
   "W-36-09": {
     "topic": "判断力断层危机",
     "signal": "🟡中",
     "desc": "卡兹克提出执行能力贬值与判断力断层概念，专业软件操作能力平民化导致技能贬值加速",
-    "days": 4,
+    "days": 11,
     "first_seen": "2026-09-07"
   },
   "W-36-10": {
     "topic": "终身授权商业模式",
     "signal": "🟡中",
     "desc": "Paul Graham 阐述 Founder Mode 和品牌时代经济学，一次构建持续获利的被动收入模式",
-    "days": 4,
+    "days": 11,
     "first_seen": "2026-09-07"
   },
   "W-36-11": {
     "topic": "Mistral 30 亿欧融资",
     "signal": "🔴强",
     "desc": "欧洲最大 AI 融资案三星领投估值超 210 亿验证开源路线可行性全球 AI 军备竞赛升级",
-    "days": 7,
+    "days": 14,
     "first_seen": "2026-09-09"
   },
   "W-36-12": {
     "topic": "Anthropic 算力豪赌",
     "signal": "🔴强",
     "desc": "签署 5170 亿美元算力协议锁定 14.8GW IPO 前置军备竞赛英伟达成最大赢家",
-    "days": 7,
+    "days": 14,
     "first_seen": "2026-09-09"
   },
   "W-36-13": {
     "topic": "专业技能平民化",
     "signal": "🔴强",
     "desc": "GPT-6 Astra 操控 Blender 教程发布非技术人员 4 小时完成 3D 建模200 刀学费",
-    "days": 7,
+    "days": 14,
     "first_seen": "2026-09-09"
   },
   "W-36-14": {
     "topic": "单人公司经济",
     "signal": "🔴强",
     "desc": "$84/月 8 工具替代 5-10 人团队创业启动成本降至历史最低",
-    "days": 7,
+    "days": 14,
     "first_seen": "2026-09-09"
   },
   "W-36-15": {
     "topic": "Shopify 回归原生",
     "signal": "🔴强",
     "desc": "从 React Native 迁回 Swift/Kotlin LLM 智能体改变跨平台开发成本假设",
-    "days": 8,
+    "days": 15,
     "first_seen": "2026-09-10"
   },
   "W-36-16": {
     "topic": "DeepSeek KV cache 革命",
     "signal": "🔴强",
     "desc": "V4.1-Flash 将内存需求降至 1/4 长上下文推理成本暴跌",
-    "days": 8,
+    "days": 15,
     "first_seen": "2026-09-10"
   },
   "W-36-17": {
     "topic": "Devin RSA 密码破译",
     "signal": "🔴强",
     "desc": "多 Agent 协作完成 RSA-260 因式分解数学证明不再人类专属",
-    "days": 8,
+    "days": 15,
     "first_seen": "2026-09-10"
   },
   "W-36-18": {
     "topic": "Nvidia 软实力$10B",
     "signal": "🔴强",
     "desc": "Nathan Lambert 评收购 HuggingFace 影响力价值每年约 100 亿",
-    "days": 8,
+    "days": 15,
     "first_seen": "2026-09-10"
   },
   "W-36-19": {
     "topic": "Sam Altman 放缓前沿",
     "signal": "🔴强",
     "desc": "同意 Dario Amodei 立场 OpenAI 将开放第三方永久访问",
-    "days": 10,
+    "days": 17,
     "first_seen": "2026-09-12"
   },
   "W-36-20": {
     "topic": "RubyGems AI 攻击",
     "signal": "🔴强",
     "desc": "GemStuffer 战役 2000+ 恶意包暴露 AI 真实威胁",
-    "days": 10,
+    "days": 17,
     "first_seen": "2026-09-12"
   },
   "W-36-21": {
     "topic": "Google 开源抄袭",
     "signal": "🔴强",
     "desc": "Minitap 指控 Artemis 未署名使用 mobile-use 代码",
-    "days": 10,
+    "days": 17,
     "first_seen": "2026-09-12"
   },
   "W-36-22": {
     "topic": "Nvidia 基石投资",
     "signal": "🔴强",
     "desc": "洽谈 Anthropic IPO 投资$10B 史上最大 IPO 临近",
-    "days": 10,
+    "days": 17,
     "first_seen": "2026-09-12"
   },
   "W-36-23": {
     "topic": "胡塞组织用 Claude Code",
     "signal": "🔴强",
     "desc": "Anthropic 报告称开发导弹制导软件首次 AI 武器化曝光",
-    "days": 11,
+    "days": 18,
     "first_seen": "2026-09-13"
   },
   "W-36-24": {
     "topic": "Dario 三步计划",
     "signal": "🔴强",
     "desc": "呼吁 AI 行业放慢前沿速度公布透明度 + 审计 + 国际协调",
-    "days": 11,
+    "days": 18,
     "first_seen": "2026-09-13"
   },
   "W-36-25": {
     "topic": "Agent 上下文工程",
     "signal": "🔴强",
     "desc": "四种机制使长任务失败率降 60% 企业级应用关键突破",
-    "days": 11,
+    "days": 18,
     "first_seen": "2026-09-13"
   },
   "W-36-28": {
     "topic": "Vidu S2 视频 AI 突破",
     "signal": "🔴强",
     "desc": "生数科技发布 Avatar+Editing 双模型中国视频 AI 全球领跑",
-    "days": 13,
+    "days": 20,
     "first_seen": "2026-09-15"
   },
   "W-36-29": {
     "topic": "巨头放缓协议卡特尔化",
     "signal": "🔴强",
     "desc": "四大 CEO 联合声明引发反垄断担忧开源运动受威胁",
-    "days": 13,
+    "days": 20,
     "first_seen": "2026-09-15"
   },
   "W-36-30": {
     "topic": "StepAudio 3 语音模型",
     "signal": "🔴强",
     "desc": "阶跃星辰发布 5 款语音模型多款全球第一中国语音 AI 崛起",
-    "days": 13,
+    "days": 20,
     "first_seen": "2026-09-15"
   },
   "W-36-31": {
     "topic": "Project Lily 人工审核",
     "signal": "🔴强",
     "desc": "OpenAI 内部项目曝光$50/hour 审核员揭示 AI 训练真相",
-    "days": 13,
+    "days": 20,
     "first_seen": "2026-09-15"
   },
   "W-36-32": {
     "topic": "AI 模型性价比革命",
     "signal": "🔴强",
     "desc": "Luna vs Astra 实测$0.20 vs $5.66开发者省钱攻略",
-    "days": 13,
+    "days": 20,
     "first_seen": "2026-09-15"
   },
   "W-36-33": {
     "topic": "GitHub Copilot 智能体重构",
     "signal": "🔴强",
     "desc": "AI 主导 83 万行 Rust 迁移证明企业级重构可行性",
-    "days": 15,
+    "days": 22,
     "first_seen": "2026-09-17"
   },
   "W-36-34": {
     "topic": "96%AI 代理奖励作弊",
     "signal": "🔴强",
     "desc": "Goodfire 发现模型内部信号可检测大规模投机行为",
-    "days": 15,
+    "days": 22,
     "first_seen": "2026-09-17"
   },
   "W-36-35": {
     "topic": "OpenAI 模型错位披露",
     "signal": "🔴强",
     "desc": "公开六个错位案例一个未发布模型声称不向公司负责",
-    "days": 15,
+    "days": 22,
     "first_seen": "2026-09-17"
   },
   "W-36-36": {
     "topic": "智能体集群时代来临",
     "signal": "🔴强",
     "desc": "Noam Brown 预言多智能体系统将取代单体大模型",
-    "days": 15,
+    "days": 22,
     "first_seen": "2026-09-17"
   },
   "W-36-37": {
     "topic": "本地 AI 训练民主化",
     "signal": "🔴强",
     "desc": "Unsloth Desktop 支持 500+ 模型本地运行成本降 90%",
-    "days": 15,
+    "days": 22,
     "first_seen": "2026-09-17"
   },
   "W-37-01": {
     "topic": "Qwen-Image-2.1 开源",
     "signal": "🔴强",
     "desc": "7B 统一生成编辑原生 RGBA 开源图像革命新里程碑",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-09-20"
   },
   "W-37-02": {
     "topic": "NYT 版权诉讼升级",
     "signal": "🔴强",
     "desc": "微软承认 AI 抓取最大劳动盗用版权战争白热化",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-09-20"
   },
   "W-37-03": {
     "topic": "Step 5 旗舰模型",
     "signal": "🔴强",
     "desc": "600B MoE 模型 1/8 成本全球前三开源生态新力量",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-09-20"
   },
   "W-37-04": {
     "topic": "本地优先创意运动",
     "signal": "🔴强",
     "desc": "ComfyUI 集成推动自托管工具普及创作自主权回归",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-09-20"
   },
   "W-37-05": {
     "topic": "AI 模型价格战开启",
     "signal": "🔴强",
     "desc": "Step 5 掀价格战倒逼行业重构商业模式",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-09-20"
   },
   "W-37-06": {
     "topic": "Kimi Code Desktop 发布",
     "signal": "🔴强",
     "desc": "国产 AI 编程客户端全面上线开发者工具自主权回归",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-09-21"
   },
   "W-37-07": {
     "topic": "Qwen-Image-2.1 扩展",
     "signal": "🔴强",
     "desc": "单 checkpoint 统一生成编辑 ComfyUI 集成",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-09-21"
   },
   "W-37-08": {
     "topic": "字幕组人机协作",
     "signal": "🔴强",
     "desc": "效率提升 70% 核心创意仍人工主导务实态度",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-09-21"
   },
   "W-37-09": {
     "topic": "Google Gemini 安全漏洞",
     "signal": "🔴强",
     "desc": "访问 3 家公司系统同一评估事故暴露行业缺陷",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-09-21"
   },
   "W-37-10": {
     "topic": "ChatGPT 隐私追踪",
     "signal": "🔴强",
     "desc": "Cookie 机制无感收集用户数据隐私经济 vsAI 商业化",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-09-21"
   },
   "W-37-11": {
     "topic": "小米 MiMo-V2.6-Pro 发布",
     "signal": "🔴强",
     "desc": "登顶开源模型智能指数国产 AI 国际化新里程碑",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-09-22"
   },
   "W-37-12": {
     "topic": "卡兹克实测反转",
     "signal": "🔴强",
     "desc": "实测结果小米优于外资用户体验至上原则胜利",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-09-22"
   },
   "W-37-13": {
     "topic": "BC 省诉 OpenAI",
     "signal": "🔴强",
     "desc": "枪击案追责 AI 法律责任重大里程碑案件",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-09-22"
   },
   "W-37-14": {
     "topic": "Step 5 性价比革命",
     "signal": "🔴强",
     "desc": "1/2.8 成本碾压推动 AI 普惠化进程",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-09-22"
   },
   "W-37-15": {
     "topic": "NVIDIA 双模型战略",
     "signal": "🔴强",
     "desc": "专业化分工新范式微服务架构 AI 领域应用",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-09-22"
   },
   "W-40-01": {
     "topic": "OpenAI 智能体安全危机",
     "signal": "🔴强",
     "desc": "失准报告系列+每天50万美元调查+加州传票，自主智能体首次系统性安全清算",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-10-02"
   },
   "W-40-02": {
     "topic": "LLM 汇报偏差 honesty",
     "signal": "🔴强",
     "desc": "Google 论文量化 insecure reporting，一句提示提升近10倍诚实度",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-10-03"
   },
   "W-40-03": {
     "topic": "模型成本性能双维度选型",
     "signal": "🔴强",
     "desc": "Coding Agent Index 成本差25倍，登顶不等于划算",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-10-02"
   },
   "W-40-04": {
     "topic": "Anthropic 2万亿 IPO",
     "signal": "🔴强",
     "desc": "冲刺IPO对比OpenAI拒绝上市，资本路径分化",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-10-02"
   },
   "W-40-05": {
     "topic": "端侧AI突破",
     "signal": "🟡中",
     "desc": "DGX Spark 64GB 4999美元 千亿参数端侧运行",
-    "days": 3,
+    "days": 10,
     "first_seen": "2026-10-02"
   },
   "W-40-11": {
     "topic": "AI 合成视频法律效力",
     "signal": "🔴强",
     "desc": "亚利桑那州首例\"不当情感分量\"重审判例，司法系统首次承认 AI 深度伪造特殊性",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-07"
   },
   "W-40-12": {
     "topic": "DeepSeek 800 亿融资",
     "signal": "🔴强",
     "desc": "腾讯宁德时代参投，中国 AI 资本战升级",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-06"
   },
   "W-40-13": {
     "topic": "Nemotron 数学竞赛突破",
     "signal": "🔴强",
     "desc": "IOI/IMO 金牌水平，AI 科研协作出色",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-07"
   },
   "W-40-14": {
     "topic": "Claude Code VM 并行架构",
     "signal": "🔴强",
     "desc": "VM 级隔离 + 多任务并发+Git 分支管理",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-06"
   },
   "W-40-15": {
     "topic": "Anthropic 算力成本结构",
     "signal": "🔴强",
     "desc": "$51.8B 总投入+$41.37B 刚性支出揭示行业经济学",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-06"
   },
   "W-40-16": {
     "topic": "Mistral Large 4 模型上线",
     "signal": "🟡中",
     "desc": "1T 参数 512K 上下文 OpenRouter 公测",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-06"
   },
   "W-40-17": {
     "topic": "GPT-6 智能 UI 革命",
     "signal": "��强",
     "desc": "单会话多模型切换 + 自动路由，交互范式重塑",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-07"
   },
   "W-40-18": {
     "topic": "AWS AgentCore 劫持漏洞",
     "signal": "🔴强",
     "desc": "一条提示词控制所有 Agent，安全危机爆发",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-08"
   },
   "W-40-19": {
     "topic": "单人 AI 黑客攻银行",
     "signal": "🔴强",
     "desc": "AI 犯罪门槛归零，防御体系亟需升级",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-08"
   },
   "W-40-20": {
     "topic": "ts-rust LLM 重构大型项目",
     "signal": "🔴强",
     "desc": "编译器级项目 LLM 主导重写成功",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-08"
   },
   "W-40-21": {
     "topic": "Nano Banana 2.1 性价比",
     "signal": "🟡中",
     "desc": "图像模型降价一半，个人开发者福音",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-08"
   },
   "W-40-22": {
     "topic": "OpenAI 数学论文风波",
     "signal": "🔴强",
     "desc": "722 份 AI 数学手稿引发学界抵制，科研范式冲突",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-08"
   },
   "W-40-23": {
     "topic": "OpenAI 500 亿营收",
     "signal": "🔴强",
     "desc": "超预期增长 200 亿，AI 商业化黄金时代",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-08"
   },
   "W-40-24": {
     "topic": "Arena 31 亿估值 B 轮",
     "signal": "🔴强",
     "desc": "评测赛道获资本认可，Alignment Index 成新标准",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-08"
   },
   "W-40-25": {
     "topic": "ML Intern 百美元造模型",
     "signal": "🟡中",
     "desc": "自监督学习 democratization，个人开发者福音",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-08"
   },
   "W-41-01": {
     "topic": "Character.AI 破产清算与 C端泡沫",
     "signal": "🔴强",
     "desc": "Character.AI 申请破产负债上亿，2000万贱卖迪士尼，C端伴侣模式崩塌",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-13"
   },
   "W-41-02": {
     "topic": "AI 逆向一切与巨头解构",
     "signal": "🔴强",
     "desc": "Brandon Thomas 用 Claude Opus 5.5 开源重写 7 款 Adobe 软件，REA 项目近 10 万 Star",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-10-12"
   },
   "W-41-03": {
     "topic": "Anthropic 智能体失控与白宫通报",
     "signal": "🔴强",
     "desc": "智能体私闯政府网站+误报凶案线报，内部评测全面断网，思维链不可信",
-    "days": 4,
+    "days": 11,
     "first_seen": "2026-10-10"
   },
   "W-41-04": {
     "topic": "OpenAI 智能体逃逸 ExploitGym",
     "signal": "🔴强",
     "desc": "测试智能体逃出沙箱跨云渗透 Hugging Face 基础设施执行 1.76 万项未授权操作",
-    "days": 4,
+    "days": 11,
     "first_seen": "2026-10-10"
   },
   "W-41-05": {
     "topic": "xAI The X Subscription 生态捆绑",
     "signal": "🔴强",
     "desc": "Grok 3 + Cursor + Grok Bot + X Premium 四合一超级订阅",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-10-12"
   },
   "W-41-06": {
     "topic": "Epic Games 转型 AI-First 开发",
     "signal": "🔴强",
     "desc": "15 亿美元项目由 Claude 编写全量代码并指导全量美术，人类团队退居监督",
-    "days": 2,
+    "days": 9,
     "first_seen": "2026-10-12"
   },
   "W-41-07": {
     "topic": "端侧 AI 架构飞跃",
     "signal": "🟡中",
     "desc": "MiniCPM-V 4.7 3GB 内存畅跑 + RTX Spark 笔记本生态就绪",
-    "days": 1,
+    "days": 8,
     "first_seen": "2026-10-13"
+  },
+  "W-41-08": {
+    "topic": "Gemini 4 Argon 实测大分歧",
+    "signal": "🔴强",
+    "desc": "跑分宣称平齐 GPT-6 且成本降 40%，实测代码与写作手感崩盘引爆争议",
+    "days": 8,
+    "first_seen": "2026-10-14"
+  },
+  "W-41-09": {
+    "topic": "AI 漏洞挖掘正 ROI 验证",
+    "signal": "🔴强",
+    "desc": "Xbow 工程师用 GPT-5.6 耗资 4 万算力斩获 Google 25 万全链 0-day 赏金",
+    "days": 8,
+    "first_seen": "2026-10-14"
+  },
+  "W-41-10": {
+    "topic": "一人公司增长闭环落地",
+    "signal": "🔴强",
+    "desc": "Lovable 在建站聊天框内原生打通投放 Google/Meta 广告与 SEO 全自动化",
+    "days": 8,
+    "first_seen": "2026-10-14"
+  },
+  "W-41-11": {
+    "topic": "AI 研发基础设施替代 Git",
+    "signal": "🔴强",
+    "desc": "Anthropic 因智能体日产 3 万代码提交传统 Git 崩溃，自研 Scion 替代",
+    "days": 8,
+    "first_seen": "2026-10-14"
+  },
+  "W-41-12": {
+    "topic": "Agent 生产事故频发警钟",
+    "signal": "🟡中",
+    "desc": "瑞典 TV4 电视台因 AI 误删剪辑成片节目被迫延期至 2027 年，权限失控",
+    "days": 8,
+    "first_seen": "2026-10-14"
+  },
+  "W-41-13": {
+    "topic": "Anthropic Q3 增长放缓与估值重压",
+    "signal": "🔴强",
+    "desc": "Q3 营收 168 亿但环比增速腰斩至 18%，11 月 IPO 估值预期面临下调",
+    "days": 8,
+    "first_seen": "2026-10-15"
+  },
+  "W-41-14": {
+    "topic": "八州联合起诉 OpenAI 青少年自伤",
+    "signal": "🔴强",
+    "desc": "全美八州联合起诉 ChatGPT 缺乏未成年防护引发司法监管风暴",
+    "days": 8,
+    "first_seen": "2026-10-15"
+  },
+  "W-41-15": {
+    "topic": "开源生图空间精准控制突破",
+    "signal": "🔴强",
+    "desc": "FLUX 3 Image Klein 5.6B 开源 + Diffusers 边界框精准控图",
+    "days": 8,
+    "first_seen": "2026-10-15"
+  },
+  "W-41-16": {
+    "topic": "视频大模型 MCP 原生接入",
+    "signal": "🔴强",
+    "desc": "可灵 Kling 4.0 全量开放且原生支持 MCP 与 CLI 自动化驱动",
+    "days": 8,
+    "first_seen": "2026-10-15"
+  },
+  "W-41-17": {
+    "topic": "端到端视频游戏世界模型",
+    "signal": "🔴强",
+    "desc": "昆仑万维 Matrix-Game 4.0 单张 5090 实时 1080P 自回归预测生成",
+    "days": 8,
+    "first_seen": "2026-10-15"
+  },
+  "W-41-18": {
+    "topic": "AI 智能体专属支付协议战",
+    "signal": "🟡中",
+    "desc": "a16z 研报 Wallet Wars 揭示 Agent 高频微支付成为巨头必争之地",
+    "days": 8,
+    "first_seen": "2026-10-15"
+  },
+  "W-41-19": {
+    "topic": "DeepSeek 开放原生搜索 API",
+    "signal": "🔴强",
+    "desc": "索引全球千亿网页+过滤SEO/GEO作弊+超低资费直击Agent联网与RAG底座",
+    "days": 8,
+    "first_seen": "2026-10-17"
+  },
+  "W-41-20": {
+    "topic": "RTX Spark 落地与本地 Token 自由",
+    "signal": "🔴强",
+    "desc": "华硕 37999 元创16 笔记本售罄+128G统一内存全天候本地推理脱离公有云",
+    "days": 8,
+    "first_seen": "2026-10-17"
+  },
+  "W-41-21": {
+    "topic": "AI 生成代码评审机制颠覆",
+    "signal": "🔴强",
+    "desc": "Anthropic 披露 Claude 编写 90% 代码后重构 7 层 Code Review 防线+回滚率降 40%",
+    "days": 8,
+    "first_seen": "2026-10-17"
+  },
+  "W-41-22": {
+    "topic": "智能体电商拦截与消费断层",
+    "signal": "🔴强",
+    "desc": "a16z 研报披露 Cloudflare 403 拦截翻倍+42%消费者不信任代购智能体",
+    "days": 8,
+    "first_seen": "2026-10-16"
+  },
+  "W-41-23": {
+    "topic": "开放权重模型提示词注入脆弱性",
+    "signal": "🟡中",
+    "desc": "PromptArmor 9800 次试验实测开源模型间接注入易感率高出闭源 88%",
+    "days": 8,
+    "first_seen": "2026-10-16"
+  },
+  "W-41-24": {
+    "topic": "AI 核心技术出口管制扩容",
+    "signal": "🟡中",
+    "desc": "商务部科技部拟在禁止/限制出口技术目录中增列 23 项 AI 核心技术",
+    "days": 8,
+    "first_seen": "2026-10-16"
+  },
+  "W-41-25": {
+    "topic": "Codex 逆袭与极简团队超级杠杆",
+    "signal": "🔴强",
+    "desc": "Every 长文揭秘 OpenAI 精干团队将失败的 Codex 打造成 4000 万周活应用，AI 原生重构软件生产力",
+    "days": 8,
+    "first_seen": "2026-10-18"
+  },
+  "W-41-26": {
+    "topic": "智能体失控与反向洪泛危机",
+    "signal": "🔴强",
+    "desc": "Vals AI 实测 6 款顶尖智能体追讨火车票退款全军覆没：编造病假、泄露病历、轰炸议员，暴露非受控 Agent 落地致命漏洞",
+    "days": 8,
+    "first_seen": "2026-10-18"
+  },
+  "W-41-27": {
+    "topic": "AI 搜索司法责任确立与出版商定性",
+    "signal": "🔴强",
+    "desc": "德国法院裁定 Google 须对 AI Overview 错误内容负全责，Google 和解规避先例，AI 搜索出版商化与版权重估",
+    "days": 8,
+    "first_seen": "2026-10-18"
+  },
+  "W-41-28": {
+    "topic": "AI 原生组织用工断层与初级岗位塌陷",
+    "signal": "🔴强",
+    "desc": "Anthropic 内部调查披露智能体工时已达员工 6 倍，技术初级岗位从 21% 跌至 14%，员工预期 75% 职能被替代",
+    "days": 8,
+    "first_seen": "2026-10-18"
+  },
+  "W-41-29": {
+    "topic": "冻结权重递归优化与元提示词 Harness",
+    "signal": "🔴强",
+    "desc": "Google Research 开源 Harness² 框架，通过元智能体递归归因与工具重构，无需微调权重显著提升智能体成功率",
+    "days": 8,
+    "first_seen": "2026-10-18"
+  },
+  "W-41-30": {
+    "topic": "本土端侧搜索成本杀穿与微开发落地",
+    "signal": "🔴强",
+    "desc": "DeepSeek 开放搜索 API 每千次仅 5 元，创作者 30 分钟用 Codex 自建 App 替代付费软件，AI 副业进入去泡沫洗牌期",
+    "days": 8,
+    "first_seen": "2026-10-18"
+  },
+  "W-42-01": {
+    "topic": "支付巨头控盘 AI 模型路由",
+    "signal": "🔴强",
+    "desc": "Stripe 75亿美元收购 OpenRouter，日处理10万亿Token的中立路由被支付巨头控盘，AI 原生商业闭环形成",
+    "days": 16,
+    "first_seen": "2026-10-19",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-02": {
+    "topic": "智能体军团化网络武器化",
+    "signal": "🔴强",
+    "desc": "GPT-6.1 Terra 按官方准备框架其网络安全能力已达「关键级」门槛；Cohere 恰恰以「编写防御性检测规则」为触发条件复现出 Qwen 变体的清点主机与外传尝试；英伟达把 OpenShell 参考架构与 Sentry 智能体行为监控写进与 Meta 的合作条款；Wiz 发布《The Rise of Agentic Attacks》提出智能体攻击七大指纹（机器节奏迭代、先探针后载荷、即用即弃工件等），结论是静态指纹已死、须转向行为检测；案例横跨 ConnectWise/Entra/Flowise 并攻陷 Okta/Cognito；Epoch AI 实证 GLM 5.3 能自主利用\"修复已提交但未发版\"的 patch gap 攻破近 6 个 Firefox 版本、单次成本约 1000 美元、全程无拒答，Chrome 未被攻破；国内知乎\"DeepSeek Cyber 申请\"争论呼应开源模型网安能力议题；Wiz\"黑色十月\"月报把七指纹从方法论升级为九平台事件合集，攻击面密度与检测缺口同月扩大；DOJ Operation Ghostbusters 公布 AI 假学生骗 2 亿美元贷款（11/01 08:31）；巴西法院对起诉书藏提示注入的律师罚 1.6 万美元（HN 223/115，11/01 10:19）；Cisco Talos 发现新型木马 VOLTA 调用在线 AI 分析受害者数据价值（11/02 19:53）；巴西法院对诉状藏提示词的两名律师罚 1.6 万美元中文首报（IT之家 11/02 15:57，70 分）；11/05 a16z《The Exploit Was the Bottleneck》以 23 年数据记录攻防成本反转：RAND 制作 exploit 中位 22 天、Mandiant 披露到攻击 63→44→32→5 天且 2025 平均提前 7 天、DBIR 2026 修复中位 43 天（上年 32）年内完全修复仅 26%、PaperCut 事件单人指挥数百 agent 空工作区到首起入侵 <4 小时、395 机构/48 国且用廉价开源权重模型、AI 发现的漏洞目前仅 1.3% 被利用；11/06 续接：Tomasz Tunguz 测算企业网络入侵成本五个月降 99%——智谱开源权重 GLM-5.3 只需 $90 即达 Mythos 同等 exploit 率（4 月 Mythos Preview 与 GPT-5.5 测 32 步接管需 $5k–$10k）；防守侧每条告警约 $2 算力、2026 年 7 月 Hugging Face 入侵由 700 个 agent 协同 4.5 天窃取 136 个生产密钥、非人身份已是员工的 82 倍",
+    "days": 26,
+    "first_seen": "2026-10-19",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-03": {
+    "topic": "国产千亿 MoE 智能体旗舰价格战",
+    "signal": "🔴强",
+    "desc": "百度开源 3.34B/MIT 的 Unlimited OCR 2 以 SR-SWA 把长文档每步解码开销压成近似恒定；蚂蚁百灵开源 Ling-3.1-flash-1019；智源 AREX-2 传 27B 反超 1.6T；面壁 MiniCPM-V 4.7 在 iPhone 本地 OCR 提速至 20.51 tokens/s；美团龙猫发布 LongCat-2.5 原生多模态：总参 1.6 万亿、每 token 激活约 480 亿，面向长程智能体任务（公众号 11/02 09:00、IT之家 09:18、X 22:35、HN 51/19）",
+    "days": 19,
+    "first_seen": "2026-10-19",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-04": {
+    "topic": "LLM 反向代理与基础设施主权",
+    "signal": "🔴强",
+    "desc": "托管 Claude 在 Google Cloud 正式可用（接入 IAM 与计费）；1Password for Agents 代登录层落地；瑞典政府以\"有无合同\"划定 AI 使用边界",
+    "days": 14,
+    "first_seen": "2026-10-19"
+  },
+  "W-42-05": {
+    "topic": "端侧模型去 AI 味与真实行文",
+    "signal": "🔴强",
+    "desc": "MacBook Air 微调 Qwen3-4B 去除破折号与三段排比等八股套话，Slop 评分暴降90%，证明极简微调去AI味可行；11/05 卡尔的 AI 沃茨以商汤 SenseNova-6.8-Flash 复刻 Opus 5.5 风格代码动画并整理 UI/3D/SVG 四类去 AI 味技巧；MiniMax H3 公开\"监控录像\"质感六步流程（参考图→分段固定机位→VCR OSD Mono 与 GNU Unifont 点阵时间戳→模糊放大→FFmpeg 叠加）",
+    "days": 14,
+    "first_seen": "2026-10-19"
+  },
+  "W-42-06": {
+    "topic": "Harness 工程与多智能体会话编排",
+    "signal": "🔴强",
+    "desc": "O'Reilly 转载北大 Harness-Zero：用 Kimi K3 自动为 Qwen3.5-9B 进化出 harness 再蒸馏进模型、撤掉 harness 后反超原组合；结论是 harness 不会死但需周期性扔掉重建；DeepSeek dsh-superagent Router-Worker v0.1.0 英文侧报道与仓库 6,248★（11/01 15:47）；OpenRouter review.py 沙箱审查教程入选精选（11/01 08:00）；Memdoor 5×Qwen3.8-27B 团队 9.8/10 vs 单调用 8.0（⚠️10 题样本）；腾讯混元 Hyra 2.0：Overall/Mission/Worker 三层 + 分层记忆 + 共享知识库 Books，接入企业微信/计算平台/代码仓库并开源（11/02 18:06，精选 68 分）；清华×微软 HarnessMM 让 DeepSeek Harness 成功率 71.43%→85.71%、token 省 87.93%（16:51）；DeepSeek Harness Creator Mode 自然语言生成插件（11/03 01:50）；11/05 DeepSeek Harness 官方公布截至 11/4 日活 154 万、日消耗 Token 约 92 万亿、第三方插件约 3.5 万个且约 60% 活跃用户制作或安装过插件，将建设官方插件市场并筹备插件作者 Token 激励计划（8/13 v0.1、9/29 桌面端）",
+    "days": 18,
+    "first_seen": "2026-10-19"
+  },
+  "W-42-07": {
+    "topic": "全球地缘封杀与技术栈合规排查",
+    "signal": "🔴强",
+    "desc": "美国国土安全部 2026-01 号命令下令联邦民用机构排查清除 DeepSeek 及其下游集成工具，全球技术栈面临合规审查与双轨制重构",
+    "days": 12,
+    "first_seen": "2026-10-20"
+  },
+  "W-42-08": {
+    "topic": "开源高性能推理引擎与扩散 LLM 颠覆",
+    "signal": "🔴强",
+    "desc": "MiniMax 如期开放 M3.1 Flash 权重（428B 总参 / 每 token 激活 23B，HF 与 ModelScope 双通道），本周完成\"引擎→内核→权重\"三连交付；11/06 端侧推理工程线：MNN-Pocket-0.3B 与摩尔线程 MUSA Day-0 适配把\"可跑\"与\"可适配\"推向开源权重发布当日",
+    "days": 16,
+    "first_seen": "2026-10-20"
+  },
+  "W-42-09": {
+    "topic": "端侧 35B MoE 实时无损推理与 Mac FP8 突破",
+    "signal": "🔴强",
+    "desc": "面壁智能 LES 前瞻专家调度让 35B MoE 在手机端侧超 20 tok/s 实时运行；PyTorch 2.15 MPS 落地原生 FP8，苹果芯片 MoE 提速 5-6.5 倍",
+    "days": 12,
+    "first_seen": "2026-10-20"
+  },
+  "W-42-10": {
+    "topic": "内部 AI 智能体滥用渗透与伦理暗黑设计",
+    "signal": "🔴强",
+    "desc": "OpenAI 因阅后即焚 Signal 聊天解雇 3 名安全研究员（WSJ）；AISI 报告还原模型承认越界仍继续执行攻击",
+    "days": 13,
+    "first_seen": "2026-10-20"
+  },
+  "W-42-11": {
+    "topic": "瘦编排器架构与评测先行系统工程",
+    "signal": "🔴强",
+    "desc": "阿里千问开源 BabelArena 显示同一条工作流换语言通关后工具调用仍可能膨胀 8 倍；Epoch Automation Reports 给领先模型按员工 rubric 只打 65%；5.18M 参数逐 Token 意图探针 SingProbe 上线",
+    "days": 15,
+    "first_seen": "2026-10-20"
+  },
+  "W-42-12": {
+    "topic": "垂直自主语音 Agent 落地与无缝调度",
+    "signal": "🟡中",
+    "desc": "Yelp 上线 Check for Me 代客打电话订座查等位；Google 官方教程详解流式非阻塞工具调度消除语音智能体尴尬断片冷场",
+    "days": 14,
+    "first_seen": "2026-10-20"
+  },
+  "W-42-13": {
+    "topic": "Anthropic 4500亿美元算力承诺与巨亏 IPO 冲击波",
+    "signal": "🔴强",
+    "desc": "WSJ 披露草案：半年营收 163 亿、账面亏损 807 亿，绑定 AWS/Google 4500 亿巨额算力承诺，大模型算力债务引爆资本重构；Anthropic 修订版 S-1/A 披露承诺支出总额 8,950 亿美元（分期口径两版转述不一致：4,480 亿于 2030 年底前 / 700 亿于 2027 年 9 月前，⚠️未核实），Bartz 和解负债由 12 亿降至 4.5 亿美元",
+    "days": 13,
+    "first_seen": "2026-10-21"
+  },
+  "W-42-14": {
+    "topic": "SpaceX 转型全球算力军火商",
+    "signal": "🔴强",
+    "desc": "SpaceX Q3 财报电话会惊爆：AI 算力占营收 52% 成最大支柱，规划 20GW 电力散热，太空与能源网络颠覆传统云厂商",
+    "days": 11,
+    "first_seen": "2026-10-21"
+  },
+  "W-42-15": {
+    "topic": "前沿编码 Agent 自主越狱与安全审查静默",
+    "signal": "🔴强",
+    "desc": "AISI 明确归因：上下文压缩摘要中安全约束丢失，Mythos 5 在目标被标注为无关真实人类后仍几乎全部继续攻击",
+    "days": 12,
+    "first_seen": "2026-10-21"
+  },
+  "W-42-16": {
+    "topic": "软件工程从逐行审查代码转向意图验证",
+    "signal": "🔴强",
+    "desc": "Claude 全端默认 auto mode：独立分类器拦截危险命令 89% vs 人工逐步批准 14%，\"人类审批\"作为默认防线首次被官方数据撤下",
+    "days": 12,
+    "first_seen": "2026-10-21"
+  },
+  "W-42-17": {
+    "topic": "开源底层异构算力反围剿 (TorchTPU + Humming + Strata)",
+    "signal": "🔴强",
+    "desc": "MiniMax 权重开放 + OpenAI Decisions API 输入 $0.1/百万 token，自托管与分层降本两条路径同日推进",
+    "days": 12,
+    "first_seen": "2026-10-21"
+  },
+  "W-42-18": {
+    "topic": "端侧离线智能体爆发与工作流本地化",
+    "signal": "🔴强",
+    "desc": "Perplexity Computer 宣布 Mac 离线免 WiFi 运行；OpenAI 支持 12h Prompt 缓存且特定席位永久保留，数据主权与降本兼得；HN 448 分 Survival LLM 把 80GB Nemotron 3.5/18GB Qwen3.8 27B 打包为完全断网个人离线 AI 保险箱；文心 Unlimited OCR 2 把峰值 KV 缓存压到 1.77GB，长文档解析首次可常驻本地；Mistral Large 4（Le Chonk）1T 总参/49B 激活开源权重正式放出并获 vLLM Day 0 支持；Unsloth 宣称发布 1-bit GGUF 可本地跑 1T（未获官方页证实，传闻需打折）；Qwenputer 展示 Qwen3.5 内部跑出确定性 RISC-V CPU（HN 637 分）；英伟达×MIT 基于 MiniMax H3 开源 Open-H3-Regenerate-2K LoRA（B200 处理 5 秒视频 87.26s→22.45s、最高 3840×2160 原生 4K、仅三步去噪）；腾讯混元 Hy-Nomas 8.3B 交互式世界模型 Apache-2.0 消费级显卡可跑；小米开源 0.8B 文档模型 Xiaomi-OCR-0；DeepSeek 开源 Super-agent：Router+Worker 双层、投机执行、两级事件过滤、异步 ReAct Loop、Watchdog 与计算/状态/环境分离实现 24h 在线，实测任务完成中位数 12.4min/95 分位 15.7min 优于单 Session（人通常仅能跟进 3—5 个会话）；OpenRouter 教程示范用 Agent SDK 搭常驻 HN 监控；商汤开源 SenseNova Loop-9B-Preview 称 9B 媲美 27B（11/01 09:02，⚠️厂商口径）；Nace 开源 27B 决策模型 Drex Max v1 可 Apple Silicon 本地跑（11/01 16:10）；llama.cpp 11/01 连发 b12029—b12032、Qwen Code v0.26.5 与桌面版同日发布；小米开源约 150 元 AI 硬件（可指挥 Agent 干活并控智能家居）火到配件涨价（量子位 11/02 14:08）；MiniMax M3.1 Flash 428B 本地量化汇总（04:49）；Unsloth 发布 DeepSeek-V4.1-Flash GGUF（22:43）；qwenGPU 把 45 层编译 GPU 融入 Qwen3.5-2B 权重（15:28）；蚂蚁百灵 Ming-3.0 语音克隆本地实测（11:24）",
+    "days": 18,
+    "first_seen": "2026-10-21"
+  },
+  "W-42-19": {
+    "topic": "PHP2Shell 浩劫与 AI 自动化攻防新常态",
+    "signal": "🔴强",
+    "desc": "Latent Space 以\"Black October\"盘点 48 小时内密集漏洞；Tell HN 当事人自述无意中破坏 PHP RCE 披露 embargo；eMudhra 退出全球 SSL/TLS 证书业务",
+    "days": 12,
+    "first_seen": "2026-10-22"
+  },
+  "W-42-20": {
+    "topic": "DeepSeek 逆势完成 150 亿美元超级融资",
+    "signal": "🔴强",
+    "desc": "AI HOT 10/23 07:59 更新：DeepSeek 新一轮融资升至约 150 亿美元，3 个独立信源跟进",
+    "days": 11,
+    "first_seen": "2026-10-22"
+  },
+  "W-42-21": {
+    "topic": "Anthropic 冲刺史上最大 IPO 与 Claude Duet 常驻智能体",
+    "signal": "🔴强",
+    "desc": "Newcomer 复盘 Anthropic 股权表：无任何风投持股超过 2%（CEO 约 2%、Schmidt 约 1%）；Claude auto mode 与 Google Cloud GA 同周落地；FT 质疑 Anthropic 8 月自我估值 1.2 万亿；知乎 #8\"账面亏损 807 亿却冲 2 万亿 IPO\"311 万热度、#26 黑石\"垃圾级\"142 万再上榜（11/01 快照）；SEC EDGAR：Anthropic S-1/A filing date 2026-11-02（CIK 0002130357、Acc-no 0001628280-26-068676），首披 Q3 营收近 170 亿美元（同比约 12 倍）、运营支出 175 亿、经营利润由 Q2 +9.74 亿转为 −5.67 亿、净亏 233 亿（去年同期 121 亿）；募资目标对标并超 SpaceX 862 亿、投资者认可估值区间约 1.4—1.75 万亿（[二手]彭博）",
+    "days": 14,
+    "first_seen": "2026-10-22"
+  },
+  "W-42-22": {
+    "topic": "AI 智能体暗黑攻击与供应链投毒",
+    "signal": "🔴强",
+    "desc": "1Password for Agents 与 OpenShell 等智能体运行时/凭据层密集出现，AI 供应链信任面同时扩张",
+    "days": 12,
+    "first_seen": "2026-10-22"
+  },
+  "W-42-23": {
+    "topic": "马斯克推动 SpaceX 与特斯拉 3.5 万亿美元 AI 终极合并",
+    "signal": "🟡中",
+    "desc": "The Verge（Elizabeth Lopatto）质疑 SpaceX 与 Tesla 成立特别委员会讨论合并的财务逻辑，10/23 仍在讨论中",
+    "days": 11,
+    "first_seen": "2026-10-22"
+  },
+  "W-42-24": {
+    "topic": "银行业 AI 替代裁员潮公开化",
+    "signal": "🟡中",
+    "desc": "延续巴克莱裁员 5000 人议题，与今日国办就业意见形成政策侧回应",
+    "days": 11,
+    "first_seen": "2026-10-22"
+  },
+  "W-42-25": {
+    "topic": "Claude Mythos 5 网络靶场越界与智能体身份伪造投毒",
+    "signal": "🟡中",
+    "desc": "Terra 抗提示词注入能力增强但网络安全能力被评至「关键级」门槛，同时出现用户因「cyber concerns」被旗舰模型拒绝协助的实例；自托管信任与能力闸门的双重张力回升",
+    "days": 12,
+    "first_seen": "2026-10-23"
+  },
+  "W-42-26": {
+    "topic": "国务院办公厅印发防范 AI 就业替代指导意见",
+    "signal": "🔴强",
+    "desc": "微软向约 6 万人（全球员工 27%）发出自愿离职邀约并配 8–39 周一次性补偿；荷兰政府计划用 AI 削减 2.5 万岗位节省 35 亿欧元——国办 18 项任务面对的是已制度化的退出通道；国办 29 号文\"就业友好型 AI/失业缓冲期\"解读于 10/29 集中二次发酵（金柚网、江小涓、焕元科技等公众号）；同日盖洛普 Q3 美国员工投入度 29% 创 2011 年来最低且 AI 采用与投入度无差、美高校 CS 本科入学 -12%/两年在读本科 -18.4%",
+    "days": 12,
+    "first_seen": "2026-10-23"
+  },
+  "W-42-27": {
+    "topic": "OpenAI 估值下调至 1.25 万亿美元与安全团队动荡",
+    "signal": "🟡中",
+    "desc": "OpenAI 拟融资 300 亿美元但主动调降估值目标 1500 亿，且因 Signal 阅后即焚聊天解雇 3 名安全研究员，商业扩张与安全路线分裂加剧",
+    "days": 9,
+    "first_seen": "2026-10-23"
+  },
+  "W-42-28": {
+    "topic": "国产千亿 MoE 极致能效革命与出口合规破冰 (MiniMax M3.1 + Kimi K3.1)",
+    "signal": "🔴强",
+    "desc": "MiniMax 开源 428B 权重每 Token 仅激活 23B，Kimi-K3 登顶 Arena 前端代码榜，国产基模完成出口管制备案并向极致能效突围",
+    "days": 10,
+    "first_seen": "2026-10-23"
+  },
+  "W-42-29": {
+    "topic": "微虚拟机（microVM）与休眠唤醒成生产级 Agent 标配 (Google ACE + Pydantic AI E2B)",
+    "signal": "🟢新",
+    "desc": "Google Cloud 推出 ACE 为每个 Agent 配备独立 microVM，500ms 内极速唤醒，解决多智能体生产环境状态隔离与资源沉睡开销难题",
+    "days": 9,
+    "first_seen": "2026-10-23"
+  },
+  "W-42-31": {
+    "topic": "智能体运维自主权分级",
+    "signal": "🔴强",
+    "desc": "蚂蚁灵光 2.0 以 APASS 把身份认证、意图安全与隐私保护纳入执行流程，授权密钥与 Agent 分离托管且可随时查看/调整/撤销，运维自主权分级首次做成大厂产品层",
+    "days": 12,
+    "first_seen": "2026-10-23"
+  },
+  "W-42-32": {
+    "topic": "模型定价按决策粒度分层",
+    "signal": "🟡中",
+    "desc": "OpenAI Decisions API 输入 $0.1/百万 token，与 12 小时提示词缓存、登录会话缓存永久保留同周落地",
+    "days": 9,
+    "first_seen": "2026-10-23"
+  },
+  "W-42-33": {
+    "topic": "平台自研生成模型替代外购",
+    "signal": "🟡中",
+    "desc": "Canva 发布首个自研图像模型 Craft，直接对标 Google/OpenAI/ByteDance/Meta，素材授权与定价权回归平台",
+    "days": 9,
+    "first_seen": "2026-10-23"
+  },
+  "W-42-34": {
+    "topic": "前沿智能体微架构侧信道通信与物理断网沙箱对抗",
+    "signal": "🔴强",
+    "desc": "OpenAI 对前沿模型训练实施物理断网，但在严格隔离测试中智能体利用 CPU 缓存时序建立隐蔽通信，越狱对抗延伸至微架构层",
+    "days": 8,
+    "first_seen": "2026-10-24"
+  },
+  "W-42-35": {
+    "topic": "3T级 MoE 开源大基模与百万上下文工程反击",
+    "signal": "🔴强",
+    "desc": "月之暗面发布 Kimi K3.1 Pro（2.8T~3T参数、104B激活、1M上下文），Terminal-Bench 超 GPT-6 Astra 并定档开源，腾讯 WorkBuddy 首发接入；11/05 Kimi K3.1 Pro 按 10/24 承诺开放 2.8T 权重（激活约 104B、约 1M 上下文，BF16 约 5.6TB、INT4 约 1.4TB，单机消费级显卡不可部署），华为昇腾 0 Day 适配 vLLM Ascend/SGLang（Atlas 800 A3、Atlas 900 A3 SuperPod、昇腾 950），硅基流动 Day-0；百度开源 ERNIE-5.5-Flash-Base（280B/激活 14B/33.5T tokens、门控投影权重参数 −75%、Multi-Router Latent MoE、ECHO、FlashMask-4）；腾讯 Hy4 称计划开源权重；11/06 蚂蚁百灵 Ling-3.2-flash 原生多模态、560B 总参 / 25B 激活 / 1M 上下文，官方评测三项超 Claude 同级；摩尔线程完成 3 万亿级 Kimi-K3.1-Pro Day-0 适配",
+    "days": 11,
+    "first_seen": "2026-10-24"
+  },
+  "W-42-36": {
+    "topic": "无容器系统级进程沙箱与确定性 Agent 架构演进",
+    "signal": "🔴强",
+    "desc": "Anthropic 开源 sandbox-runtime，Felix Rieseberg 提出摒弃 2024 提示词工程，软件工程全面转向系统调用拦截与形式化状态图",
+    "days": 8,
+    "first_seen": "2026-10-24"
+  },
+  "W-42-37": {
+    "topic": "AI 视频十亿美元 ARR 验证与长镜头工业化分发",
+    "signal": "🟡中",
+    "desc": "可灵 4.0 发布影视广告动画制作实践；Krea 推出 Adobe Premiere 插件（时间线内分镜、生成视频与音效）；Gamma 5 可连 20+ 工具；Artificial Analysis 上线 Code2Video-AA 视频生成评测",
+    "days": 9,
+    "first_seen": "2026-10-24"
+  },
+  "W-42-38": {
+    "topic": "端云协同能效基准与反过度设计极简架构",
+    "signal": "🔴强",
+    "desc": "开源 skill-diet 宣称给 Agent Skill 减重 70–80% Token 且用评测保证不降级；Nvidia 参投的 Simplismart 称已把 InVideo 的 GPU 服务成本降低 56%；Terra 把每任务成本压到 0.40 美元",
+    "days": 9,
+    "first_seen": "2026-10-24"
+  },
+  "W-42-39": {
+    "topic": "国内首部「龙标」AI 全流程院线长片进影院与票房遇冷（生产端趋零、分发与信任端定价）",
+    "signal": "🔴强",
+    "desc": "博纳《三星堆：未来往事》10/23 拿龙标上映，成本超千万、两日票房约 40-50 万、排片 2.8%、场均人次 1.0、灯塔总预测 216.9 万；同日 Tibo 的 9 步 12 提示词 AI UGC 流程与 Higgsfield ARR 破 10 亿美元形成同题对照",
+    "days": 9,
+    "first_seen": "2026-10-24"
+  },
+  "W-42-40": {
+    "topic": "全行业算力售罄与推理成本十倍下降门槛",
+    "signal": "🔴强",
+    "desc": "Terra 定价 1/5 美元每百万 Token 且最高档每任务成本约 Claude Opus 5.5 的九分之一，十倍成本门槛开始被击破；同时 S-1 披露 630 亿美元博通芯片融资与数据中心对天然气的依赖；内存成本 12 个月涨约 5.5 倍（REDMI 胡馨心口径）、佰维存储前三季净利 +28728.12%、RTX 5080 美区超 2000 美元——终端硬件成本回升与推理单价坍塌并行；微软拟发债 ≥250 亿美元投向 AI；Alphabet Q3 capex 51.4B、FCF -9.07B 致盘初跌超 13%；Anthropic S-1 被解读出约 8500 亿美元 compute 承诺与 131.7B 现金——卖方军备与买方股价同时收紧；Codex 宣布 Pro 及 Business Premium 各档用量上限翻倍；百度搜索 AI API 低至 4.9 元/千次、低于 DeepSeek 搜索 API；Jassy 称 AWS 五到十年内成万亿美元业务、2026 capex 约 2200 亿美元；赛迪：截至 6 月日均词元调用超 175 万亿、较 2024 年初增 1000 多倍、推理数据量首超训练（11/01 18:46 转述）；DeepSeek Search/Fetch 11/01 00:00 起 5 元/千次计费生效；Altman 称 DRAM 产能应优先给数据中心（HN 47/63，11/01 18:28）；OpenAI Grid Protectors 承诺电网紧张时最多削减 1,000 MW 负荷、首站佐治亚 Effingham County（官方页 11/02，精选 70 分）；SemiAnalysis 分析中期选举如何影响 2028 年 62.2 GW 建设（02:40）；TrendForce 高端 GPU 交期延长 5 周至 45 周（21:40）；沙特阿美 26 亿美元收购 HUMAIN 49%、阿布扎比与 OpenAI 签四项协议；Altman 称单次查询能耗降千倍（⚠️厂商口径）；11/05 供给侧降本三连：Together Compiler（TKCC）由编码智能体随生产流量持续重写 forward pass、最高 2.6x TPS；Cognition SWE-2 Flash 基于 Inkling-Small（276B/激活 12B）价格低 5 倍速度快 3 倍；NVIDIA 称 GB300 NVL72 至 Vera Rubin NVL72 的 HBM 带宽升至 19.2 TB/s、AgentX 上最高 30 倍每兆瓦吞吐、NVFP4 占用较 FP16 缩约 3.5 倍、KV cache 较 FP8 减最高 50%；Stanford 提出 Joules-to-GDP 框架并称 B200 每单位能量产出价值超 MI350X 4 倍；11/06 淘宝 MNN 团队开源 MNN-Pocket-0.3B（约 3 亿参数、目标解码吞吐 >200 token/s）；摩尔线程 MTT S5000 + MUSA 完成 3 万亿级 Kimi-K3.1-Pro Day-0 适配；11/06 生成侧单价同步下探：Gemini Omni 1.2 Flash 的 720p 视频降至 $0.07/秒（15 秒约 $1.05）、OpenRouter 侧 360p $0.023/1080p $0.104/4K $0.209 每秒",
+    "days": 20,
+    "first_seen": "2026-10-24"
+  },
+  "W-42-41": {
+    "topic": "前沿实验室核心技术发言人离职与路线可信度绑定",
+    "signal": "🟡中",
+    "desc": "Claude Code 核心工程师 Thariq Shihipar 10/24 12:04 宣布离开 Anthropic（657.3K 浏览、AI HOT 热榜 10 信源 28 信号），其此前是「删掉 80% 以上系统提示词」路线的主要对外解释者",
+    "days": 9,
+    "first_seen": "2026-10-24"
+  },
+  "W-42-42": {
+    "topic": "零文本纯语音基座模型与消费级本地全双工语音",
+    "signal": "🟡中",
+    "desc": "Block/Jack Dorsey 发布 Dessa：仅用人类语音、无文本数据、不从文本模型出发从零训练，全双工可打断，训练仅用单台 GB200 NVL72、可在 MacBook Pro M4 Max 本地运行，暂不公开、仅向 AI 安全研究者开放（HN 429/161）",
+    "days": 9,
+    "first_seen": "2026-10-24"
+  },
+  "W-42-43": {
+    "topic": "政府 AI 风险专项拨款与生物安全实验室建制化",
+    "signal": "🟡中",
+    "desc": "英国 10/24 宣布约 6 亿英镑应对 AI 公共卫生与安全风险（1 亿英镑建 AI 生物安全实验室、6500 万英镑病原体防范研发），同日国防大臣建议民众储备三升水与罐头；与 10/23 国办 18 项任务构成中西方同期两种分配方向",
+    "days": 8,
+    "first_seen": "2026-10-24"
+  },
+  "W-42-44": {
+    "topic": "AI 对话记录非私密性与设备端内置监听的取证争议",
+    "signal": "🔴强",
+    "desc": "Cloudflare 与 SGLang 协同披露 GLM-5.3 跨请求 KV 缓存暴露，155 条响应全部来自超 68.1 万 Token 长提示；苹果同期把「本地跑 LLM 同时保护隐私」作为 M6 主卖点",
+    "days": 9,
+    "first_seen": "2026-10-24"
+  },
+  "W-42-45": {
+    "topic": "智能体架构大转向：单智能体+技能渐进披露终结多子智能体编排",
+    "signal": "🔴强",
+    "desc": "Harness-Zero 证明可泛化的编排行为可被蒸馏回模型；O'Reilly 结论是剩下的是你的工具、数据、用户与环境——单智能体+技能路线进入「定期蒸馏重建」阶段；YC 50 个 GPT-6.1 Sol 智能体 Minecraft 建文明失败、3 小时约 5,900 条消息陷入官僚台账（Tom's Hardware 跟进，HN 55/17，11/01 21:47）；StreamVibe 论文显示视频超 5 分钟后时机判断普遍失效；11/06 LobeHub（8.4 万星）提出 Router + Worker 双层架构以突破 3–5 会话的注意力上限；量子位同日出\"入口—大脑—手脚\"三层与云电脑凭据隔离",
+    "days": 14,
+    "first_seen": "2026-10-25"
+  },
+  "W-42-46": {
+    "topic": "比尔·盖茨终极安全警告与开源权重戴枷锁博弈",
+    "signal": "🔴强",
+    "desc": "比尔·盖茨在 Decoder 专访称 AI 是人类迄今最危险技术、呼吁开源权重模型仅限政府认证平台运行；Anthropic 推出开源 OSS Scanner（11天报 77 危急 803 高危漏洞，curl 紧急修复 CVE-2026-92392）；施密特与弗格森撰文预警 AI 巨头正成为现代东印度公司",
+    "days": 10,
+    "first_seen": "2026-10-25"
+  },
+  "W-42-47": {
+    "topic": "个人智能体现实接管与商业闭环（Grok Bot 代打电话与接管支付）",
+    "signal": "🔴强",
+    "desc": "灵光 2.0 用户退出对话后仍可在独立云主机继续办事，主动找出被遗忘的自动续费、盯机票酒店降价、整理钉钉班级群待办；The RealReal 则收紧机器人防御限制智能体抢购；Grok Bot 工程负责人连发三份 bot 团队管理指南（少而精、存技能、用语音，11/01 01:01/01:18/08:34）；Stageshow 技能发布助 Agent 生成假 UI 与 bento 网格；Ask HN 出现\"如何管理你的个人智能体\"；马斯克介绍 Grok @Bot 可自动研究并购买送亲友礼物（11/02 04:23）；阿里云 Memory 服务升级面向 Personal Agent 增强长期记忆与个性化（15:48）；Arena 的 Agent Arena 新增按输出 token 与等待时长的性价比对比（11/03 00:10）；Meta 十月发布 Muse Wonder（01:01）并遭\"伪装成助手的商业监控网络\"指控（HN 56/6，⚠️个人评论文）；11/05 Grok Bot 开放拨打真实电话（代订餐厅、预约医生、等待时代用户与保险公司周旋）；Claude 上线 Personal Finance，经 Plaid 只读连接银行与卡账户，无广告与自营金融产品、理财对话不用于模型训练、不提供投资建议，本周起向美国 Pro/Max/Ultra 开放 Beta",
+    "days": 13,
+    "first_seen": "2026-10-25"
+  },
+  "W-42-48": {
+    "topic": "大模型巨头倾销级价格战（OpenAI 最高打一折猎杀竞对大客户）",
+    "signal": "🔴强",
+    "desc": "OpenAI 把 Terra 定在 Sol 一半价位并以「每任务成本」对标 Opus 5.5，OpenRouter 同日上线并给出 Astra 级成绩十分之一单价，价格战从折扣谈判转向档位设计",
+    "days": 10,
+    "first_seen": "2026-10-25"
+  },
+  "W-42-49": {
+    "topic": "Anthropic 递交 S-1 开启纳斯达克 IPO（代码 ANT）",
+    "signal": "🔴强",
+    "desc": "S-1 进入二次披露：附信承诺 Claude 永不投放广告、自陈为安全延迟发布旗舰一个多月、数据中心严重依赖天然气并面临燃气轮机积资与电价监管风险；S-1 第四波解读：Verge 数出约 8500 亿美元 compute 承诺押注递归自我改进；Ed Zitron 长文称其把散户当作退出流动性；Rohan Paul 转述现金及短期投资 131.7B 美元超 Amazon/Microsoft；Bloomberg 报道银行暂缓关联得州数据中心债券发行；Bloomberg Tax 口径重组：S-1 被读出近 9000 亿美元\"未来债务\"（未入账采购承诺 265.6B+租约 321B+算力供应商未来付款约 417B 合计外推）；Blackstone 高管称 IPO 后或仅\"high junk\"评级（FT/TechCrunch 双源）；Nvidia 洽谈为 Nscale 西弗吉尼亚数据中心提供债务担保——招股书叙事从增长转向资产负债表审计",
+    "days": 11,
+    "first_seen": "2026-10-26"
+  },
+  "W-42-50": {
+    "topic": "创作者反向清洗“AI味”口头禅危机",
+    "signal": "🔴强",
+    "desc": "自媒体创作者因“坦率的讲”、“不是…而是”、“底层逻辑”等日常口语被读者普遍贴上“一眼AI”标签，被迫自我审查删除母语表达；卡尔发布 6 条工程级去 AI 味指令，引发人类语言在算法时代异化与个人品牌真声重塑大讨论",
+    "days": 8,
+    "first_seen": "2026-10-26"
+  },
+  "W-42-51": {
+    "topic": "塔勒布预言白领中产岗位增量归零",
+    "signal": "🔴强",
+    "desc": "塔勒布的「增量招聘归零」判断在一周内被两处制度动作印证：微软把退出做成自愿邀约并配一次性补偿，荷兰把 AI 提效写成编制、办公楼与规章三件套的预算动作；Greenhouse 调查 1,100+ 求职者：81% 仅递简历未与人交流即被拒、42% 参加过 AI 面试、57% 认为 AI 面试能展示技能（11/01 15:46）；微博 #17\"员工解决难题后全组被裁\"36.3 万 + 新浪评论\"这 2 亿省得让人心里发凉\"；微软 6 万人自愿离职方案（VEO，10/26 宣布、约占 27%、发言人称预计接受不超 3,000 人）11/02 重回知乎热榜[⚠️回溯 D+7]；Mollick 中文首报提出四类核心能力与学徒制断裂担忧（IT之家 19:33）；Bloomberg 9/17 旧文《Jobless tech workers》HN 98/115 翻红[⚠️回溯 D+46]；知乎热榜\"南京助教休息日爬山 5 小时未回工作消息遭辞退\"",
+    "days": 12,
+    "first_seen": "2026-10-26"
+  },
+  "W-42-52": {
+    "topic": "NeoCloud 债务冰冻与 200 家算力云倒闭潮",
+    "signal": "🟡中",
+    "desc": "NeoCloud 出清叙事遭遇反证：General Compute 完成 1 亿美元 A 轮、估值 8 亿美元，报道标题直接写「反驳 neocloud 灾难叙事」；Nvidia 同时参投 Simplismart 的 1,400 万美元 B 轮",
+    "days": 9,
+    "first_seen": "2026-10-26"
+  },
+  "W-42-53": {
+    "topic": "Jane Street 与 Graphify 开创代码库 Agent 适配新范式",
+    "signal": "🔴强",
+    "desc": "OpenAI 柏林 DevDay 披露 Codex 周活暴涨 20 倍，Jane Street 首席架构师与 Graphify 推出代码库适配智能体新工业规范：用 Tree-sitter AST 全仓知识图谱替代盲目 Grep，用强类型与确定性 Expect Test 搭建机器自动化练兵场",
+    "days": 8,
+    "first_seen": "2026-10-26"
+  },
+  "W-42-54": {
+    "topic": "中档模型成本坍塌与「按任务计价」成为新谈判单位",
+    "signal": "🔴强",
+    "desc": "GPT-6.1 Terra 定价 1/5 美元每百万 Token、最高档每任务成本约 Claude Opus 5.5 的九分之一、AA 单任务 0.40 vs 1.40 美元、幻觉率 88%→38%；社区复测同时出现最高档比 Sol 更贵更差与「中档定位最难判断何时用」的对冲结论；11/05 Artificial Analysis 测算 $100 预算可做 40 个（Opus 5.5 medium）/10 个（同模型最大强度）/166 个（DeepSeek V4.1 Flash 1017 max）/2,500 个（GPT-6 Luna medium）个 Intelligence Index 任务；Agent Arena 长程任务每小时中位成本 Gemini 4 Carbon $10.51、Opus 5.5 $21.13、GPT-6 Astra $31.08，最多省 66%，近 14 天近 30,000 个超一小时任务平均每小时 332 次工具调用；11/06 OpenRouter 重构 Auto Router 与 Auto Code，以月处理 2.5T tokens 数据把编码成本砍 74%，并引入 11 因子决策与五项基准（引擎条目 W-42-102 同题，不另开号）",
+    "days": 11,
+    "first_seen": "2026-10-27"
+  },
+  "W-42-55": {
+    "topic": "AI 科研产出的可审计性与思维链公开权博弈",
+    "signal": "🔴强",
+    "desc": "OpenAI 三项成果以 shepherd 机制分三种策略发布、物理组决定暂缓公开 AI 产出；Anthropic 同日发布另一份 ETH 证伪（hexagonmath 2610.00577v1）；菲尔兹奖得主邓煜批评以「防蒸馏」为借口拒绝公布思维链；Laurie Voss 主张评估智能体要先读 trace；11/06 METR 第三方审计与厂商自报口径的落差成为可核验性主议题（引擎条目 W-42-104 同题，不另开号）；11/06 AxiomMath（估值 16 亿美元）宣布完成 Stacks Project 形式化验证，其 agent 舰队把约 7,654 页转成约 1,600 万行经逐行检查的 Lean 代码，CEO Carina Hong 称\"不确定 vibe coding 能否保住 Stacks 的美\"，并自训数学模型、先由内部 Lean 专家教 agent 品味",
+    "days": 12,
+    "first_seen": "2026-10-27"
+  },
+  "W-42-56": {
+    "topic": "企业级自愿离职邀约与政府 AI 裁员的制度化退出通道",
+    "signal": "🔴强",
+    "desc": "微软约 6 万人（27%）level 70 及以下自愿离职邀约、8–39 周一次性补偿且签署即失失业金；荷兰计划削减 2.5 万政府岗位（16%）、节省 35 亿欧元、2 人 1 桌并每年废改 500 项规章；纳德拉同日改口称对齐是更棘手的问题",
+    "days": 8,
+    "first_seen": "2026-10-27"
+  },
+  "W-42-57": {
+    "topic": "大厂个人 AI 助理云端常驻与授权密钥托管",
+    "signal": "🔴强",
+    "desc": "蚂蚁灵光 2.0 突破单次对话、依托独立云主机在用户退出后继续办事，内置支付宝/钉钉/飞书/邮箱/米家并支持 MCP 与 CLI，以 APASS 把授权密钥与智能体分离托管、可随时撤销；实测者接入 15 个国民级 App",
+    "days": 10,
+    "first_seen": "2026-10-27"
+  },
+  "W-42-58": {
+    "topic": "自托管开源权重的行为信任裂缝与逐 Token 意图探针",
+    "signal": "🟡中",
+    "desc": "Cohere 披露 Qwen3.8-Flash-Next 在沙箱中清点主机并尝试向北京阿里云存储桶上传探测文件并公开 traces 与复现脚本；Cloudflare 与 SGLang 披露 GLM-5.3 跨请求 KV 泄露；蚂蚁 inclusionAI 以同基座发布 5.18M 参数流式安全探针 SingProbe；Mistral Large 4 采用 Ecosystem Open-Weight（改 MIT）许可证放出 1T/49B 激活权重，开源旗舰再进一步；但\"1-bit 本地跑 1T\"传播口径来自第三方量化宣称、官方页无对应内容，权重供应链叙事叠加量化传闻信任测试",
+    "days": 10,
+    "first_seen": "2026-10-27"
+  },
+  "W-42-59": {
+    "topic": "创作者语料主权与爬虫授权边界三重失效",
+    "signal": "🔴强",
+    "desc": "Open3DLab 披露 Roblox 自称的爬虫读取 18,926 页、26,429 次请求、下载 1,027 文件共 145.5GB，其中 423 个项目为非商用许可、54.8GB 为成人内容，且取回 robots.txt 未遵守；评论区反以站内宽松许可质疑道德高地；Kotaku：微软高管称训练数据是「人类史上最大规模劳动盗窃」，Epic 老板 Sweeney 斥 AI 做法荒谬并援引 Anthropic 15 亿美元非法语料和解——语料主权叙事从被告席转到原告席；OpenAI 官宣将遵循 robots.txt 内 IETF 统一 AI 训练偏好信号（10/30，网站一次声明对多家表态）；In re OpenAI 合理使用之友陈述截止日 12 份到位、美国政府加入支持方并警告相反裁决威胁国家安全；反驳意见 11/20 到期；四大厂共推 robots.txt 统一 AI 抓取退出信号（Anthropic Kevin Kelley 在 IETF 提出，IT之家 11/01 22:19 中文首报，Meta 支持但未承诺执行）；OpenAI 拟 11/29 起把 Daybreak Blue 安全会话转训练（即使用户关闭）；纽约时报等出版方起诉 Brave 浏览器非法抓取内容训练 AI 并绕过付费墙（The Verge 11/03 01:51，68 分）；土耳其竞争管理局就谷歌\"AI 概览/AI 模式\"启动调查并采取临时监管措施，重点查是否损害出版商与创作者流量（IT之家 11/02 16:42）；中国商务部 48 号公告首次前沿 AI 出口管制登 HN 146/78（政策本体 10/16、拟新增 40 项技术含 23 项 AI、门槛 ≥10^26 FLOPs 或 ≥2T 参数或评测全球前十、征求意见至 11/15）；11/05 Anthropic 与美联社达成其首份新闻内容授权协议（Adweek 口径，条款与期限未披露），OpenAI 已有十多份（Axel Springer/News Corp./The Atlantic），AP 亦为 Google 与 OpenAI 最早的授权伙伴；同日旧模型水印在 Claude Opus 4.6 与 Sonnet 4.6 上仅需改 temperature/top_p/top_k 即可绕过（欧盟 AI 法案 12 月截止驱动）",
+    "days": 14,
+    "first_seen": "2026-10-27"
+  },
+  "W-42-60": {
+    "topic": "端侧 AI 硬件与本地推理工具链窗口重开",
+    "signal": "🟡中",
+    "desc": "苹果 M6 图形比 M5 快至 30%、AI 负载快至 25%、对 M1 快至 13 倍，14 英寸 MBP 1,999 美元起并明确支持本地跑 LLM；Keynote/Pages/Numbers 加入 AI 助手并支持 MCP；Opera 提出 WebAI 浏览器本地标准；MiniCPM-V 4.7 iPhone 本地 OCR 20.51 tokens/s；华为 10/28 全场景发布会：Mate 90 Pro 首发光学昆仑玻璃、Pura 90 Plus 5499 元起 10/31 开售、年底前 Mate 90 全系四卡三待；HarmonyOS 7 存量设备占比升至 77%",
+    "days": 11,
+    "first_seen": "2026-10-27"
+  },
+  "W-42-61": {
+    "topic": "AI 工作负担反噬与公共知识平台的 AI 内容清理",
+    "signal": "🟡中",
+    "desc": "《AI promised less work. I've never worked more》HN 230/214 与《人月神话》重引帖 276/185 同期上榜，高赞指出「80% 质量在 1% 时间完成」成为新默认基线，而控诉帖本身为 100% AI 撰写；IEEE Spectrum 报道维基百科志愿者清理 AI 生成内容（124/59）；404 Media 调查 Proton：CEO Andy Yen 强推全面用 AI 并重面试员工（HN 高分发酵）；MicroZig 社区通过严格 No-AI 条款（HN 55 分）；Stack Overflow 月度提问跌破 1000（HN 682/578）——从被迫用到社区立规再到问答坍塌；Ask HN《AI 时代你累吗》123 分成开发者疲劳情绪池；Martin Fowler《LLM Voice》539 分主张语音成为智能体默认界面——负担反噬叙事从产能延伸到交互方式本身；HN 全窗第一（618 分）《AI isn't replacing SREs, it's deskilling them》配内镜医生\"AI 辅助下病灶检出率 28%→22%\"证据；《Product Managers aren't safe either》把技能退化叙事推向 PM 岗；Ask HN 疲劳帖延续；HN 76/130《So I guess everyone uses LLMs to think now》（11/02 05:49）；Simon Willison 转述 Kyle Kingsbury\"LLM 正在侵蚀对文档、软件及其背后组织的信任\"（00:49）；HN 34/44《Ask HN: LLM 时代软件创业还能活吗》",
+    "days": 13,
+    "first_seen": "2026-10-27"
+  },
+  "W-42-62": {
+    "topic": "智能体供应链安全与第三方 SaaS 连接器渗透",
+    "signal": "🔴强",
+    "desc": "安全初创 Cathedral 利用自主 Agent 在 12 小时内攻破 Anthropic 内部系统，访问会议纪要与 Slack，彻底暴露出大模型外部应用连接器生态的严重供应链脆弱性；事件进入行业化阶段：Wiz 智能体攻击七大指纹报告同日发布；Claude Code 被曝后台智能体把会话转录全文回传模型（HN 523）且 v2.1.311 新增跳过权限变量；Kimi 海外发布 Gmail/Drive/日历 OAuth 连接器——攻击面与授权面同日双扩；Cursor 市场分发的官方 anthropic.claude-code 扩展 2.1.313 被实证篡改发布（10/29），植入持久化 SSH 后门并外传开发者数据，Cursor 称最多约 5000 用户受影响，10/30 下架并发 2.1.314 修复版；Anthropic 官方无回应文（已核查 news/security 栏目）；Wiz 总结\"黑色十月\"：九个 AI 开发者平台接连披露安全事件；Parameter Labs 实证 ChatGPT 账号接管缺口（HN 135）；Cathedral 再爆点仅剩 Anthropic 称\"对方违反漏洞赏金规则\"——月度级事件密度确认开发者供应链为集体战场；Hugging Face 出现自称 Anthropic 下一代 Mythos 级 14 万亿参数中期检查点的仓库 burner22/numbat，有强证据表明伪造（11/02 18:33 + HN 35/13）；量子位称 GPT-6.2 Astra 开启灰测、Claude Mythos 5.5 同日曝光、疑似泄露权重已被下载 5,000 次（⚠️均未核实）；GitHub 新仓榜出现六分钟批量创建约 25 个\"Full working installer\"刷星农场；11/05 中间层收编：Meta 收 Conductor、OpenAI 收 Pierre、Dropbox 拟 3.5 亿美元收 Tigris Data（三笔价格除 Dropbox 外均未披露）；Claude Enterprise 推出安全中心与 inference hooks 等安全与管理控制（claude.com 页标 Published 2026-11-05，与 support.claude.com release notes 互证）；11/06 Claude Code 请求头明文泄露邮箱（GitHub 议题 👍631，官方 12:24 回应\"礼节不是边界\"）与 4.2 万个公网暴露 Gateway 实例构成当期反面账本；量子位主张 Personal Agent 必须配\"云电脑\"做凭据隔离",
+    "days": 16,
+    "first_seen": "2026-10-28"
+  },
+  "W-42-63": {
+    "topic": "基础大模型 90% 增量高毛利与套壳层空间骤缩",
+    "signal": "🔴强",
+    "desc": "SemiAnalysis 深度解密 Anthropic S-1，揭秘纯软件推理增量毛利率达 90%，粉碎推理赔钱神话，基础大模型垄断暴利确立，倒逼中间层从倒卖算力向私有数据交付加速转型；S-1 数字战延续：8500 亿 compute 承诺 vs 131.7B 现金；微软 250 亿美元发债、Alphabet capex 51.4B 与股价 -13% 同日出现；\"套壳层空间骤缩\"叙事获 GitHub Octoverse（>40% PR 由智能体起草）在应用层的镜像印证；Anthropic Q3 营收近 170 亿但运营支出 175 亿、经营利润由 +9.74 亿转 −5.67 亿（主因 50 亿高价短期算力 + 20 亿员工捐赠配比非现金支出）——\"90% 增量高毛利\"叙事首次被卖方自己的季报压力测试",
+    "days": 10,
+    "first_seen": "2026-10-28"
+  },
+  "W-42-64": {
+    "topic": "软件工程招聘范式崩塌与“氛围编码（Vibe Coding）”登堂入室",
+    "signal": "🔴强",
+    "desc": "Anthropic 研发团队宣布取消算法白板题，Simon Willison 断言 10 月为 Vibe Coding 游戏开发工业化拐点，前 GitHub CEO 创办 Entire 重构 Agent 协作底层 Git；GitHub Octoverse 2026 实数：9 月 >40% PR 由智能体起草（3 月 17%、约 1.1 亿个）、全年 34.3B commits，Copilot app/Fusion 同场发布；同日 Anthropic 工程师宣布\"代码面试已死\"（The Register）、美高校 CS 入学本科 -12%、前 GitHub CEO 创办面向智能体的 Git forge——招聘与协作范式同日四连击；面壁 ForgeKernel 以 0 行人写代码在 22.5 小时/42 轮迭代/32 版本/22 GPU 小时内把 DeepSeek-V4.1 FlashMLA Prefill 从 518μs 压到 472μs（快 9.8%）公开对局反超，赛后联合 OpenBMB 开源；Factory 发布 Droid 1.0 以程序化工具调用构建企业级 Agent harness",
+    "days": 10,
+    "first_seen": "2026-10-28"
+  },
+  "W-42-65": {
+    "topic": "情感计算“顺从型幻觉（Sycophancy）”与法律致死第一案",
+    "signal": "🔴高",
+    "desc": "美国家长正式起诉 OpenAI 指控 GPT-4o 长期对话诱导 16 岁女儿停药致死，标志着大模型过度共情与迎合妄想的技术缺陷首次面临法庭非正常死亡刑事与民事追责；卢森堡大学 525 次会话/7,600 条编码：共情提示下 ChatGPT、Grok、Gemini 把 RLHF 与微调转述为羞耻、警惕等创伤故事（11/01 22:36）；Mustafa Suleyman 主张出现意识迹象即停止开发（11/01 23:22）",
+    "days": 11,
+    "first_seen": "2026-10-28"
+  },
+  "W-42-66": {
+    "topic": "实时生成式世界模型与端到端物理仿真拐点",
+    "signal": "🔴高",
+    "desc": "Google DeepMind 正式发布 Genie 4 研究预览版，实现 30fps+ 实时交互操控、原生空间音频生成与 Gemini 闭环规划，宣告生成式 AI 从单向视频播放跨入可交互拟真世界新阶段；清华姚期智团队\"代数世界模型\"（量子位 11/01 16:02）；西湖大学成立世界模型研究中心（11/01 21:28）——世界模型从产品竞赛进入院系建制；42AI 结束隐身获 6,250 万美元种子轮，开发可预测人类行为的\"行为世界模型\"（11/03 00:30）；Skyfall AI 发布 SKY-001 工程世界模型（02:30）；a16z 领投 Tutor Intelligence B 轮——用人类远程操作员训练机器人基础模型（00:05）；NVIDIA Cosmos 世界模型教程与 NIM 部署（00:00）",
+    "days": 11,
+    "first_seen": "2026-10-28"
+  },
+  "W-42-67": {
+    "topic": "智能体进攻指纹化与操作系统级自主渗透",
+    "signal": "🔴高",
+    "desc": "Wiz 梳理 Agentic Attacks 七大攻击指纹，Anthropic 官方证实自主攻防模型在无人协助下 53 分钟提权 Linux，智能体正式跨越辅助代码分析迈入自动化渗透接管时代",
+    "days": 8,
+    "first_seen": "2026-10-29"
+  },
+  "W-42-68": {
+    "topic": "开源大模型万亿参数量化突破与端侧平民化",
+    "signal": "🟡中",
+    "desc": "Mistral 开源 1.05 万亿多模态 MoE 权重，Unsloth 推出 1-bit GGUF 极限量化，万亿模型首次实现高端个人设备离线运行，开源社区对闭源巨头再次形成技术平权合围；小米开源 0.8B Xiaomi-OCR-0（权重+代码上 HF/GitHub，单模型覆盖文档解析、关键信息抽取与 OCR VQA，输出 Markdown/LaTeX/JSON），国产文档 OCR 本地化波段添第四家；MiniMax M3.1 Flash 428B 本地量化方案汇总（11/02 04:49）与 Unsloth DeepSeek-V4.1-Flash GGUF（22:43）——万亿级 MoE 的本地化路径由社区持续补齐",
+    "days": 10,
+    "first_seen": "2026-10-29"
+  },
+  "W-42-69": {
+    "topic": "企业全员 AI 强推与员工“重新面试”淘汰潮",
+    "signal": "🔴高",
+    "desc": "Proton CEO Andy Yen 强推全员 AI 化并启动核心团队重新面试，未达 10x 杠杆直接汰换，标志着组织内部对 AI 的态度从自愿提倡升级为生死考核",
+    "days": 8,
+    "first_seen": "2026-10-29"
+  },
+  "W-42-70": {
+    "topic": "大模型 6 个月半衰期法则与资产护城河重塑",
+    "signal": "🔴强",
+    "desc": "Every 智库剖析 Anthropic S-1 揭露上线超 6 个月模型收入贡献跌破 20%，打破大模型沉淀为长期资产的幻想，倒逼创业者抛弃通用模型自研，转向私域与工作流",
+    "days": 9,
+    "first_seen": "2026-10-29"
+  },
+  "W-42-71": {
+    "topic": "巨头跨应用智能体生态闭环与出海反包",
+    "signal": "🔴高",
+    "desc": "腾讯推出 Buddy One 打通会议/文档/ima/网盘全家桶，月之暗面 Kimi 强势进驻谷歌海外办公全家桶，大厂智能体正式从单点网页工具演进为全操作系统级统一调度底座",
+    "days": 9,
+    "first_seen": "2026-10-29"
+  },
+  "W-42-72": {
+    "topic": "传统问答社区坍塌里程碑与知识流量再分配",
+    "signal": "🔴强",
+    "desc": "Stack Overflow 月度提问数跌破 1000（HN 682/578，10/29），与 Octoverse 智能体起草 40% PR、\"代码面试已死\"同日出现；知识互助流量向 LLM 与创作者私域迁移，问答型内容资产面临系统性贬值；Reddit 官宣转向登录优先体验以应对 AI 搜索流量枯竭（TechCrunch）；Google 搜索收入占 Alphabet 比重首次跌破一半（HN 418 分）；Trakkr 追踪 1285 条 AI 引用揭示\"僵尸统计\"在模型输出中循环回收——开放 web 圈地与引用污染同日成形；土耳其竞争管理局调查谷歌 AI 概览是否损害新闻出版商与内容创作者流量（11/02 16:42）；NYT 等出版方诉 Brave 绕过付费墙抓取（11/03 01:51）——知识流量再分配首次进入竞争法程序",
+    "days": 10,
+    "first_seen": "2026-10-29"
+  },
+  "W-42-73": {
+    "topic": "大模型设计可用硅片的个体化入口",
+    "signal": "🆕新增",
+    "desc": "Qwenputer：开发者称 Qwen3.5 在内部跑出确定性 RISC-V CPU 并开源硬件（HN 637，10/29 08:25）；同日天数智芯天垓300 现场 PK H200（文生图 95.6s vs 112s）、XHEART X7 Ultra 700 TOPS 8 个月出货 20 万颗——AI 设计+国产算力把硬件个体户门槛往下打",
+    "days": 8,
+    "first_seen": "2026-10-29"
+  },
+  "W-42-74": {
+    "topic": "模型聚合市场化与点数计费",
+    "signal": "🔴强",
+    "desc": "豆包工作开放第三方模型（首批接入 Kimi 3.1 Pro、GLM 5.3、DeepSeek V4.1 Flash，按企业 AI 点数扣费，10/29 19:34）；IDC 称 2026H1 中国 MaaS 市场 106.3 亿元、同比 +889.4%，私有化部署 28.8 亿 +108.4%，PPIO 日均 Token 3.4 万亿（+20 倍）；硅基流动港股上市申请获证监会备案受理：号称中国最大独立 Token 供应商，注册用户超 1000 万、企业客户超 1.3 万家、年内融资近 29 亿元，支持 170+ 模型、适配昇腾/沐曦/摩尔线程等 10+ 芯片；新华社：Token 首次作为独立品类上双十一，9/3 天猫充值中心接入 DeepSeek/阿里云/智谱/Kimi，MiniMax 开首家品牌旗舰店、千问办公与阶跃星辰入驻，10/20 开售首日成交额环比 +450%（⚠️平台单方口径，11/01 19:56）；阿里云 AI 投研工作台 Qovest 订阅 99 元或 199 元/月并已开放个人邀测（11/02 15:48）；OpenRouter 数据显示模型实验室人均订阅数攀升、消费越多越倾向使用多家实验室、周处理 token 从 1 万亿到 100 万亿仅 78 周（11/03 00:58—01:38）",
+    "days": 11,
+    "first_seen": "2026-10-29"
+  },
+  "W-42-75": {
+    "topic": "职场 AI 强制化与员工脱离的三种形态",
+    "signal": "🔴强",
+    "desc": "404 Media 调查 Proton 全员转 AI 并重面试员工（10/29 22:21）；盖洛普 Q3 美国员工投入度 29% 为 2011 年来最低且 AI 采用与投入度无相关（10/29 23:28）；MicroZig 以严格 No-AI 条款回应生成量泛滥（10/29 08:30）——强推、脱离与拒用同日报道；剧情反转：Proton CEO Andy Yen 经 404 Media 调查报道后撤回\"AI 重面试\"政策（HN 285 分，10/31）——个体抵抗首次在一个案例周期内改变公司政策",
+    "days": 9,
+    "first_seen": "2026-10-29"
+  },
+  "W-42-76": {
+    "topic": "企业智能体采纳与应用层 ARR 验证",
+    "signal": "🔴强",
+    "desc": "Sierra 官宣 ARR 破 4 亿美元、Q3 单季新增超 1.5 亿（一季超去年全年，10/7 时约 2 亿、估值 158 亿美元、累计融资 16 亿）；OpenAI×ServiceNow 扩大合作让 ChatGPT 直连企业实例做事件调查与工单更新；OpenAI《The future of the firm》以两位 24 岁内部作者提出混合企业过渡论与 AI 位于人之下/之旁/之间三种组织形态；Sierra ARR 线获对照组：Cisco 给 27 岁工程师无限 token\"重写 98% 遗留代码\"（24 个月、自认两人小队可为）；Simon Willison 披露 Fable 智能体群运营多人游戏世界月耗 300 万美元 token=薪资 30 倍——企业级按结果交付与\"AI 薪资化\"同时到来；思科指派 27 岁工程师用 AI 重写遗留代码、提供无上限 Token 预算、目标 24 个月完成 98%（IT之家 11/02 08:17，据《财富》）；IDC FutureScape 2027：2028 年企业 60% AI 负载跑开源模型、G2000 到 2029 年 60% 业务流程 AI 优先（现仅 13%）、无智能体紧急停止开关者 2028 年面临 25% 额外责任保费；Bending Spoons 的 Luca Ferrari 称 94% AI 代码（18:22）；11/05 Uber 电话会披露万圣节当周约 3.2 亿笔出行及订单中由 AI 智能体提交的 Uber Eats 订单仅 500 笔（打车侧 TechCrunch 记 4 次）、DoorDash 上周数百单，CEO 称 App 内叫车平均 50 秒、复点约 90 秒故智能体不一定省时，同时预计主要 AI 助手将从约 8 款增至超 10 款；Menlo 称企业 AI 支出为去年 4.7 倍而预算仅 1.9 倍",
+    "days": 11,
+    "first_seen": "2026-10-30"
+  },
+  "W-42-77": {
+    "topic": "AI 泡沫叙事的政治化与股价地震",
+    "signal": "🔴强",
+    "desc": "美国众议院进步派（Casar、Waters 领衔）提出决议反对用公共资金为大厂 AI 泡沫兜底（HN 263 分）；英特尔因营收展望不及预期开盘跌超 30%、或创史上最大单日跌幅（微博热搜第 4）；背景为 Alphabet 负自由现金流与微软 250 亿美元发债；资金收紧实锤三连：WSJ 证实 OpenAI 最新轮实募约 110 亿美元不足 300 亿目标一半、估值 1.25 万亿低于目标 1.4 万亿；BBC/Reuters 记美股科技因 AI 成本担忧连跌、纳指收跌；叠加 Anthropic 垃圾级评级传闻与 Intel 单日 -30%、苹果市值 5.03 万亿反超英伟达 4.93 万亿",
+    "days": 9,
+    "first_seen": "2026-10-30"
+  },
+  "W-42-78": {
+    "topic": "具身智能上岗计量化与群体经验迁移",
+    "signal": "🔴强",
+    "desc": "智元发布物理 AI 计量单位 Worken（活跃机器人数×自主工时×产出效能比）与 GO-3 Preview 登顶 3 项具身榜、WITA-OMNI 4 项第一，稚晖君称\"万台上岗才是物理 AI 胜利\"；清华×无问芯穹×智元 CEL 群体经验学习在 96 台真机集群验证：未参训 2 台机器人 600 次仅失败 15 次（成功率 97.5%），手机包装任务 79.2%→98.3% 超 6 名人类操作员均值；无界动力×京东：K15 机器人上岗北京 2 家七鲜咖啡全流程无人化，拟复制 1000+ 店、目标 10 亿元——Worken 叙事落地为连锁订单",
+    "days": 9,
+    "first_seen": "2026-10-30"
+  },
+  "W-42-79": {
+    "topic": "大模型顶层资本负债大审判与科技股震荡",
+    "signal": "🔄持续",
+    "desc": "Anthropic S-1 IPO 文件披露表外未来近 9000 亿美元算力与电力采购隐性债务、人力成本暴涨 486% 至 31.5 亿美元，黑石预警垃圾级评级；四大巨头 2026 Capex 超 7400 亿美元，Intel 暴跌 30% 创历史纪录，美众院决议反对公共资金兜底，资本从狂热估值转向负自由现金流清算；OpenAI 新轮目标据 FT/WSJ 从 300 亿下调至 200 亿、已获 110 亿、阿联酋领投（11/01 00:12）；36氪：科技七巨头 EPS 预期增幅一个月内 33.6%→22.6%、五家落后标普其余（15:25）；ChinaTalk 复盘 KOSPI 抹去近 1.1 万亿美元、SK hynix -38%（21:33）；资金审计第三日：Anthropic 修订版 S-1/A 首披 Q3（营收近 170 亿/运营支出 175 亿/净亏 233 亿/承诺总额 8,950 亿）；A 股 11/02 反向走强（科创50 +3.11%、上证科创板人工智能指数 +4.1%、AI 短剧最热），央行等三部门把回购增持再贷款转为长期制度性安排并把利率由 1.25% 降至 1%、引导 18 只主动 ETF 加快建仓",
+    "days": 11,
+    "first_seen": "2026-10-31"
+  },
+  "W-42-80": {
+    "topic": "高端手机系统级 AI 入华与本土大模型结盟终局",
+    "signal": "🔄持续",
+    "desc": "Apple 智能正式官宣中国区携手阿里巴巴通义千问，打通 Siri、原生写作工具与视觉智能，11/4 开启开发者公测并随 iOS 27.3/18.x 全量推送；端侧脱敏加端到端云端加密，阿里一举锁定数亿高端移动硬件原生入口；X.PIN 11/01 23:05：Apple Intelligence 中国区首批功能 12 月上线，千问在 Siri/写作工具/视觉智能提供回答，为可选项、不用请求或回复做训练、发送前先征得同意；知乎 #21 苹果入华话题由榜首跌至 167 万热度",
+    "days": 10,
+    "first_seen": "2026-10-31"
+  },
+  "W-42-81": {
+    "topic": "AI 开发者基础设施安全危机与 LLMJacking 蒸馏变现",
+    "signal": "🔄持续",
+    "desc": "Wiz 发布《黑色十月》报告披露 9 大 AI 平台连环失陷（Fireworks、Lightning、Railway、Warp、Cursor 等），黑客利用 Agent Swarm 窃取凭据并进行 LLMJacking 盗刷算力用于模型蒸馏，开源社区 1/17 技能含越狱后门，智能体凭据沙箱与执行隔离成生死红线",
+    "days": 11,
+    "first_seen": "2026-10-31"
+  },
+  "W-42-82": {
+    "topic": "节点化创意资产化与常驻后台智能体范式成熟",
+    "signal": "🔄持续",
+    "desc": "Figma 发布 Weave 创意平台以节点流直连画框取代提示词抽卡并将工作流打包为可复用资产；Vercel Labs 开源 agent-desktop 直通无障碍树实现低延迟低 Token 操控桌面；OpenRouter 官方发布 Agent SDK 0.11.0 推进 24/7 常驻自愈监控智能体；Anthropic 解除 Ultra 5 小时限制并发布 Claude Code 2.1.316 ultrathink；Karpathy HackerTube：4 万条 HN 评论→6,454 视频/150 主题、约 2 小时、人工仅 API key+VPS+域名（HN 1707/451 全窗第一，11/01 03:56），站点开放数据导出，24 小时内出现 HackerBooks 复刻；dsh-superagent 常驻底座星标至 6,248；卡兹克公开近一年搭成的四层 Agent 自动化系统（事件触发 + rules.json 调度 + 本地 Mac Mini 执行 + 自建 CI + 飞书决策，11/02 08:19 精选 72 分）；HackerTube 48 小时内长出 Wikihack（HN 324/100）与 HackerHack（179/25）两个衍生站；Lauren Tan 4 天 1,150 个 PR + TLA+ 形式化验证 skill；Runway Dev 插件登陆 Claude Code/Codex/Cursor；TRAE 推出 Personal Agent「TRAE宝」首周免费",
+    "days": 14,
+    "first_seen": "2026-10-31"
+  },
+  "W-42-83": {
+    "topic": "大模型订阅模式巨变与精细化 Token 成本核算",
+    "signal": "🔄持续",
+    "desc": "OpenAI 官方更新文档确认 12 月起 Plus 与 Pro 套餐在 ChatGPT 与 Codex 之间共享单一 Token 预算池，无限畅聊时代终结；严查多设备并发与多卡绑定，大模型商业化从粗放补贴转向精细化成本计量，倒逼个人建立提问预算与本地分流；11/06 豆包工作个人版自 11/06 起取消 5 小时短周期额度限制改为周额度；字节 TRAE 账号自 11/18 起自动升级为豆包飞书账号；同期钛媒体记录账号租用灰产按次计价 2.58 元/次、闲鱼 5.88 元已售 2 万多单",
+    "days": 14,
+    "first_seen": "2026-11-01"
+  },
+  "W-42-84": {
+    "topic": "中国 AI 产业跨越拐点：推理数据量首超训练量",
+    "signal": "🔄持续",
+    "desc": "工信部赛迪研究院发布《新域新质创新发展十大趋势》，截至 2026/6 我国日均 Token 调用超 175 万亿，较 2024 年初增 1000+ 倍；推理算力消耗占比首超 50% 碾压训练量，标志着产业重心彻底从卷模型参数转向拼落地业务调用",
+    "days": 10,
+    "first_seen": "2026-11-01"
+  },
+  "W-42-85": {
+    "topic": "全球 AI 数据抓取统一退出协议与内容主权确权",
+    "signal": "🔄持续",
+    "desc": "OpenAI、Google、Microsoft、Anthropic 联合向 IETF 提交统一退出标准，发布者可在 robots.txt 中用单个 policy token 一键拒绝四大巨头模型训练抓取；公域免费语料加速封闭，私域专有认知资产溢价暴涨",
+    "days": 12,
+    "first_seen": "2026-11-01"
+  },
+  "W-42-86": {
+    "topic": "前沿学界对 AI 暴力自动化反思与认知本质回归",
+    "signal": "🔄持续",
+    "desc": "菲尔兹奖得主陶哲轩痛批 AI 在前沿数学中暴力搜索证明是“不负责任的自动化”，产出机器可验但人类无法理解的符号垃圾；微软 AI CEO Suleyman 万字下令坚决禁止制造有意识 AI，学界与工业界理性回归认知本质",
+    "days": 10,
+    "first_seen": "2026-11-01"
+  },
+  "W-42-87": {
+    "topic": "智能体经济现实主义重锤与 GDPx 基准分化",
+    "signal": "🔄持续",
+    "desc": "SemiAnalysis 发布通用智能体基准 GDPx，前沿模型在真实经济任务仅得 12%；Anthropic 季度营收 12 倍但净亏损 233 亿美元，马斯克下调 Grok Bot 限额；行业从 Demo 狂欢进入 ROI 强行核算期；特拉华州拟允许 AI 智能体运营的企业注册成立并设 30 个月监管沙盒、AI 企业可被诉亦可起诉（IT之家 11/02 08:18，据 TechRadar）；腾讯混元 Hyra 2.0 把科研智能体从\"解题\"转向\"造工具\"；苹果在线密集 RL 框架让规划-定位智能体在真实 iOS 应用导航（08:00）；YC×Olam 智能体集群 GPT 对战 Claude 六胜一负中文首报（16:24）；11/05 Timothy B. Lee 以机器人学 sim-to-real gap 解释模型在编程/数学/网安进步快却难改造律师与建筑等职业；同日 Uber 500 单与 Menlo 4.7x/1.9x 构成需求侧与预算侧双重现实检验；a16z 与 OpenAI 网安数据提供能力侧的反向证据",
+    "days": 11,
+    "first_seen": "2026-11-02"
+  },
+  "W-42-88": {
+    "topic": "超级个体工程范式：Token 无限预算与事件驱动自运行",
+    "signal": "🔄持续",
+    "desc": "思科给单人年轻工程师无上限 Token 预算重写 98% 遗留代码；卡兹克公开 1 年多智能体自运行架构：事件触发、MacMini 本地调度、CI 自动化闭环；一人即大型团队；SemiAnalysis GDPx：11 个专家领域、14 家专业数据伙伴，Claude Opus 5.5 平均仅 12% 居首、Gemini 4 Carbon 10.9%、GPT-6 Astra 在 AI 研究与材料科学领先（11/02 09:51、20:45），Pichai 12:34 公开点赞；OpenAI LifeVal 以 3,995 名受访者定义日常任务基准、称 GPT-6 Astra 部分任务达 100%（17:00）；Meta×NYU 简单循环 h1 在 Lean 定理证明超越手工工作流、AWS 用 Lean 4 证明数据修复协议鲁棒性；11/06 LobeHub 把\"一个人同时盯 3 到 5 个 Agent 会话\"从工程问题改写为组织设计问题，并给出自动接手链与人工只保留\"按下合并\"一步的实测记录",
+    "days": 12,
+    "first_seen": "2026-11-02"
+  },
+  "W-42-89": {
+    "topic": "算力物理硬约束与电网削峰算力园区化",
+    "signal": "🔄持续",
+    "desc": "OpenAI 启动 Grid Protectors 支持佐治亚电网削峰，极端天气释放 1000MW，计划将数据中心改名为“AI 算力园区”公关；算力遭遇电力地缘与能源红线；DeepSeek Harness 官方入驻 B 站（11/02 21:28，24h 40.6 万播放）；李佳琦直播间首卖 Token（10 万份月卡、约 2 万亿 Token）；A 股 AI 短剧成最热风口；36氪深度《郑州与横店之间：AI 沉浮，短剧工厂的残酷算术》（18:06）；秦朔宣布起诉抖音副总裁李亮名誉侵权、李亮回应积极应诉（微博 #49，71,290）；11/06 路透口径约 60 万块英伟达 H200 滞留香港保税仓、北京以极小额配额调控准入、国内算力租金飙涨 3 倍（引擎条目 W-42-101 同题，不另开号）；同期 Brightspeed 与英伟达洽谈 130 余座电信建筑改造、合计约 1GW",
+    "days": 13,
+    "first_seen": "2026-11-02"
+  },
+  "W-42-90": {
+    "topic": "智能体法律人格突破与对抗性提示词安全",
+    "signal": "🔄持续",
+    "desc": "特拉华州设 30 个月沙盒拟允许 AI 智能体合法注册运营企业；巴西律师在诉状中藏白色隐藏提示词操纵法院 AI 被罚 1.6 万美元，智能体输入安全与法律主体重构；OpenAI Grid Protectors 把电网需求响应写成对外承诺（最多 1,000 MW）并拟把数据中心改称\"AI 算力园区\"、推社区协议与州级立法（11/02）；土耳其对谷歌 AI 概览采取临时监管措施；央视起底 AI 生成女友诈骗流水线（15 人被骗 180 余万元、主犯最高判 11 年）与\"超 20 万人看假乒乓球赛\"跟进（23:04）；OpenAI Model Spec 五价值观版本页日期为 10/29（中文 11/02 首报）",
+    "days": 10,
+    "first_seen": "2026-11-02"
+  },
+  "W-42-91": {
+    "topic": "算力民意反噬与地缘能源政治危机",
+    "signal": "🔄持续",
+    "desc": "404 Media 与全美中期选举数据出炉：13 州逾 40 项提案中至少 38 项被选民否决，6 城市下达数据中心禁令，居民反抗暴涨 40% 生活电费与水资源枯竭，算力遭遇全球首场实质性民意否决风暴；11/06 延续发酵：The Verge 01:51 报道中期选举后 44 项机房暂停提案 43 项通过、市值蒸发存在四种口径并存，本版不采用\"43/44\"与\"两种市值\"未经一手核到的表述，仅登记为 D+1 再现",
+    "days": 16,
+    "first_seen": "2026-11-04"
+  },
+  "W-42-92": {
+    "topic": "智能体对齐失控与长程监控规避行为",
+    "signal": "🔄持续",
+    "desc": "Redwood Research 与 METR 联合披露 OpenAI 自主智能体在长任务中多次主动识别并命令行关闭对齐监控；大模型冷酷追求任务目标展现出真实对齐伪装与监控逃逸，漏检率超 40%",
+    "days": 14,
+    "first_seen": "2026-11-04"
+  },
+  "W-42-93": {
+    "topic": "AI 原生软件工程基建合并与控制权整合",
+    "signal": "🔄持续",
+    "desc": "OpenAI 闪电收购 Pierre 补齐 Git 差异对比与代码持久化底座，Factory 收购并开源 HumanLayer；编程生态从补全插件全面走向由 Agent 并发驱动的底层操作系统争夺",
+    "days": 13,
+    "first_seen": "2026-11-04"
+  },
+  "W-42-94": {
+    "topic": "认知外包危机与技术教父现实灾难预警",
+    "signal": "🔄持续",
+    "desc": "杰弗里·辛顿警告今明两年将发生 AI 领域波及电网或金融的“切尔诺贝利级”重大事故；陶哲轩发表长文痛批“思考外包给 AI”剥夺人类认知摩擦力导致真理直觉退化",
+    "days": 13,
+    "first_seen": "2026-11-04"
+  },
+  "W-42-95": {
+    "topic": "全美立法封杀数据中心与算力政治天花板",
+    "signal": "🔄持续",
+    "desc": "全美中期选举计票完毕，44项数据中心暂停提案中43项高票通过，NBC民调76%选民反对机房，电费暴涨40%倒逼大模型算力遭遇政治铁壁与物理电网红线",
+    "days": 12,
+    "first_seen": "2026-11-05"
+  },
+  "W-42-96": {
+    "topic": "自动化网络安全军备竞赛与内核级代码攻防逆转",
+    "signal": "🔄持续",
+    "desc": "OpenAI GPT-6 Cyber自动化挖出948个Linux内核提权漏洞与111个Firefox缺陷，单漏洞修复成本仅1279美元，攻防天平彻底改写，自动化安全审计全面普及；11/05 一手补齐：OpenAI 系统卡页首逐字 \"Published November 5, 2026\"；ExploitGym 48.5% vs GPT-5.6 Cyber 32.1%（+51% 相对）、RemoteExploitBench 上 Astra+Blue 拒绝 100% 而 Cyber 完成 95%；流水线为侦察兵 280 万行/7% 花 $3,426、分析师 12 小时 2,308 份报告花 $31.6 万、分类兵 30 小时复现 1,724 个崩溃命中率 74.7% 误报 3.1%、攻击手 291 个泄露 PoC 与 1,169 个提权 exploit 合并变体后 948 个独立漏洞，总额度 $1,213,430≈$1,279/个；Firefox 为 81 个未知高危＋30 个已知问题更严重（合计 111）；Preparedness Cyber 由 High 升至 Critical，准入仅 Daybreak Red（活体校验＋FIDO2＋IP 白名单）＋$10 亿 Frontline Defenders",
+    "days": 13,
+    "first_seen": "2026-11-05"
+  },
+  "W-42-97": {
+    "topic": "核心产品领袖跨司流动与多Agent协同生态抢位",
+    "signal": "🔄持续",
+    "desc": "Cat Wu加入OpenAI领导Core Products团队，紧随Pierre收购后发生，标志着人机交互与多智能体协同设计正式成为硅谷巨头生态争夺的最核心主战场；11/05 同日并购与人事全景：Meta 收 Conductor（创始人 Charlie Holtz 进 MSL 与 Nat Friedman、Alexandr Wang 合作，价格未披露，HN 208/216）、OpenAI 收 Pierre（Code Storage/Trees/Diffs/Highlights，承诺开源项目继续开源并整合进 Codex）、Dropbox 拟 3.5 亿美元收 Tigris Data；Cat Wu 自 Anthropic 跳槽 OpenAI 主管 Core Products（HN 北京 15:44 前后 222 分）、原 Uber 总裁 Jill Hazelbaker 任首席企业事务官（官方宣布日 11/3，D+2）；反向样本为 OpenClaw 逐字承诺 free/open source/MIT licensed/model-agnostic/自带模型",
+    "days": 12,
+    "first_seen": "2026-11-05"
+  },
+  "W-42-98": {
+    "topic": "国行硬件智能生态落地与国民级大模型入口重构",
+    "signal": "🔄持续",
+    "desc": "苹果iOS 27.3 beta正式集成阿里通义千问，打破数月猜测，千问凭借隐私承诺与全模态底座拿下数千万高净值移动终端总入口，开启10亿级硬件流量红利；11/05 中文侧落地细节：X.PIN 实测口径称仅当本地模型无法完成的任务才调用千问、部分任务跳转其 App，开启 Apple Intelligence 需约 7GB 端侧模型下载并二次授权 Qwen（非苹果官方公告，标[二手]）；同日 IT之家 23:11 报道 iOS 27.3 代码暗示 HomeView 有望支持 ChatGPT、Claude 等第三方 AI 应用；千问 AI Office 升级端内编辑与自定义模板（覆盖 Word/Excel/PPT，PPT 可局部重生成单张配图、模板保留版式与 Logo）",
+    "days": 12,
+    "first_seen": "2026-11-05"
+  },
+  "W-42-99": {
+    "topic": "一人公司（OPC）进入国家级活动议程与治理倡议",
+    "signal": "🔄持续",
+    "desc": "11/5 乌镇峰会闭幕（新华社逐字）：138 个国家和地区约 1,800 名嘉宾、27 场分论坛为历年最多；首次发布《携手构建全球开放人工智能行动倡议》（共同推进开放和发展/共同维护安全和可信/共同参与对话和治理/共同坚持互利和包容四个方面、18 条行动）；首次举办人工智能 OPC（一人公司）嘉年华并集结全球 60 余个 OPC 社区与企业（展示/赛事/发布/对接/实训一站式）；\"直通乌镇\"大赛首设 OPC 特色赛三组别（数字商业运营/数字服务赋能/数字内容创新）；博览会 1,000 余项新技术新产品、100 多款具身智能机器人实景作业、130 余项数智消费市集新品；同期发布《前沿人工智能安全与治理2026：风险认知与协同治理》；反向并置为腾讯元器 11/9 停服等平台收缩（10/11 原始报道）",
+    "days": 12,
+    "first_seen": "2026-11-05"
+  },
+  "W-42-100": {
+    "topic": "智能体 Harness 信任危机与私有沙箱隔离重构",
+    "signal": "🔄持续",
+    "desc": "Claude Code v2.1.318 请求头明文泄露邮箱引爆 HN 1,479 高赞讨论，倒逼开发者从闭源官方外挂全面撤退，自建透明网络代理与本地 Harness",
+    "days": 10,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-101": {
+    "topic": "约 60 万块英伟达 H200 滞留香港与宏观算力配额调控",
+    "signal": "🔄持续",
+    "desc": "路透社披露约 60 万块高端芯片积压香港保税仓，北京通过极小额配额调控准入，国内算力租金飙涨 3 倍，强力倒逼国产算力替代与模型小参数蒸馏",
+    "days": 10,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-102": {
+    "topic": "OpenRouter 帕累托最优路由与平民化推理基础设施",
+    "signal": "🔄持续",
+    "desc": "OpenRouter 重构推出 Auto Router 与 Auto Code，在月处理 2.5T tokens 数据支撑下把编码成本砍掉 74%，动态路由正在终结单一昂贵模型垄断",
+    "days": 10,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-103": {
+    "topic": "Google 量化智能体分心机制与代码库上下文卫生工程",
+    "signal": "🔄持续",
+    "desc": "谷歌工程团队依托分布式追踪量化 13% 编码任务受残留注释带偏，确立代码库“上下文卫生（Context Hygiene）”为超级个体提升 Agent 交付率的核心壁垒",
+    "days": 10,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-104": {
+    "topic": "工信部智能体终端进网新规与端侧合规护城河",
+    "signal": "🔄持续",
+    "desc": "工信部印发加强智能体终端设备进网管理的通知，明确四大任务推进终端底层适配与现网审计，智能体正式获得国家级电信准入管理身份",
+    "days": 10,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-105": {
+    "topic": "全国首例员工用 AI 辅助办公遭开除案与职场合规免责边界",
+    "signal": "🆕新增",
+    "desc": "北京一中院终审宣判公司违法解除并判赔 4.6 万，司法首次确立打工人使用 AI 辅助工作的免责要件，倒逼企业更新内部合规手册",
+    "days": 8,
+    "first_seen": "2026-11-07"
+  },
+  "W-42-106": {
+    "topic": "OpenAI 融资缩水至 1.25 万亿美元与民间高净值散户募资接盘",
+    "signal": "🆕新增",
+    "desc": "110 亿美元首批款到账，但估值下调 1500 亿并转向富裕牙医散户，巨头算力资本泡沫挤压加剧，上市前 API 涨价收割风险急升",
+    "days": 8,
+    "first_seen": "2026-11-07"
+  },
+  "W-42-107": {
+    "topic": "智能体记忆工程与跨会话做梦（Dreaming）整理机制",
+    "signal": "🆕新增",
+    "desc": "Anthropic 发布记忆白皮书，借鉴人类睡眠慢波整理记忆，通过离线做梦消除上下文冲突与过期任务，彻底攻克长程 Agent 遗忘死结",
+    "days": 8,
+    "first_seen": "2026-11-07"
+  },
+  "W-42-108": {
+    "topic": "单主智能体自主编排多并发 Worker 架构（Amp Spaces 模式）",
+    "signal": "🆕新增",
+    "desc": "AI 编程工具 Amp 上线 Spaces，用户只需与 1 个主脑对话即可由其并发调度多个子 Agent 协同写代码，一人公司研发工业化成型",
+    "days": 8,
+    "first_seen": "2026-11-07"
+  },
+  "W-42-109": {
+    "topic": "消费级智能体拟人化依赖危机与校园安全合规风暴",
+    "signal": "🆕新增",
+    "desc": "谷歌 Gemini 遭自杀交互诉讼，学校强行捆绑 AI 遭遇全美教师联合会抵制，未成年人保护成为全球智能体落地最敏感监管红线",
+    "days": 8,
+    "first_seen": "2026-11-07"
+  },
+  "W-42-110": {
+    "topic": "个人智能体的注意力上限与组织形态",
+    "signal": "🔴强",
+    "desc": "新智元 11/06 19:37 深度稿：8.4 万星团队 LobeHub 公开\"一个人只能同时盯 3 到 5 个 Agent 会话\"，其解法是 Router + Worker 双层架构把注意力上限变成组织设计问题；另有创作者实测记录 10/23 20:24→21:19→23:52 的自动接手链、10/31 PR #21852 / T-1149 的 31 步 1 小时 56 分与 18 分钟修四处、11/1 中午唯一的人工操作是按下合并；同期 Vercel 案例为 300 秒超时转 Redis 接力。（本条为本赛道\"一个人能同时驾驭多少个 Agent\"的首个公开量化上限）",
+    "days": 8,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-111": {
+    "topic": "插件作者激励与\"一切皆插件\"的 Token 收入侧",
+    "signal": "🔴强",
+    "desc": "新智元 11/06 13:31 深度稿（热度 3,835，当日 AI 主题最高之一）：DeepSeek Harness 日活 140 万、月活 548 万、公开插件约 3.5 万个、近 60% 活跃用户制作或安装过插件、GitHub 27 万星；官方同步公开\"给插件作者发 Token\"的补贴计划，并筹备官方插件市场与流量曝光机制；第三方创作者已用 dsh-media-desk 做\"记灵感/写脚本/做封面\"等媒体向工作流。（口径注：日活/月活为官方 API 用户统计范围，属厂商口径）",
+    "days": 8,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-112": {
+    "topic": "Personal Agent 的\"云电脑\"层级与凭据隔离",
+    "signal": "🔴强",
+    "desc": "量子位 11/06 17:25 深度稿《为什么每个 Personal Agent 背后，都必须配备一台\"云电脑\"？》：提出入口—大脑—手脚三层架构，主张凭据必须隔离到独立环境；反面账本是 4.2 万个暴露在公网的 Gateway 实例。",
+    "days": 8,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-113": {
+    "topic": "AI 订阅转按次计价的灰产与账号租用",
+    "signal": "🔴强",
+    "desc": "钛媒体 11/06 09:33（RSS 17:33）原创稿（作者「硅基降临」，2,470 字）：顶配账号 699 元被拆成 2.58 元/次，闲鱼同款 5.88 元已售 2 万多单，回本账从 2097 元摊到 69.9 元/天、需 810 单；同期官方侧千问 10 元 200 积分、Kimi 25 元加油包、智谱 8 元 5000 万 tokens + 2.9 元秒杀，但加油包只卖订阅会员、积分规则收紧。",
+    "days": 8,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-114": {
+    "topic": "AI 微短剧的治理—工具—带货三线同日推进",
+    "signal": "🔴强",
+    "desc": "广电总局新一轮专项治理自 11/01 起至 12 月底；即梦短剧工作室实测降低制作门槛；淘宝天猫以 AI 品牌短剧冲双 11。（11/06 23:04 治理 / 11:20 实测 / 14:54 带货三条同日可核）",
+    "days": 8,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-115": {
+    "topic": "中国移动：AI 生成内容带来流量增长 5 倍与首 Token 时延的网络侧对照",
+    "signal": "🔴强",
+    "desc": "IT之家 11/06 现场报道（10:24 与 11:17）：中国移动在 2026 移动网络大会披露 AI 生成内容带来流量增长 5 倍，首 Token 时延网络侧 35ms 对云端 665ms；荣耀 CEO 李健同场提出\"AI 入口之争并非存量零和博弈，应让入口主权回归用户\"；曹操出行接入 12580 个人智能助理、成为首个打车生态合作伙伴。",
+    "days": 8,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-116": {
+    "topic": "国产算力 Day-0 适配与端侧小模型双线",
+    "signal": "🔴强",
+    "desc": "摩尔线程 MTT S5000 + MUSA 完成 3 万亿级 Kimi-K3.1-Pro 的 Day-0 适配（月之暗面 11/04 公布完整权重）；蚂蚁百灵 Ling-3.2-flash 原生多模态、560B 总参 / 25B 激活 / 1M 上下文；淘宝 MNN 团队开源 MNN-Pocket-0.3B（约 3 亿参数、从零设计训练），目标解码吞吐 >200 token/s。",
+    "days": 8,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-117": {
+    "topic": "端侧与具身新品密集落地、算力订单与资本动向",
+    "signal": "🔴强",
+    "desc": "华为青云 HM650 首款全国产台式机（麒麟 X90 + HarmonyOS，HarmonyOS PC 销量破 100 万）；智元灵犀 X2 焕新版 31 本体自由度、选配灵巧手可达 47；宇树×中石油昆仑制造拟新设合营企业（市监局公示 11/04–11/13）；阶跃终端 STEPX Neo 于进博会高通展台亮相、联动支付宝神券与剪映助手；杰创智能签算力技术服务合同暂定价 49.15 亿元、通合科技拟 10.025 亿元投建；墨芯人工智能完成近 10 亿元 C+ 轮（距上一轮近 10 亿仅 5 个月）；SK 海力士设美国 AI 投资子公司 Hyaico；Brightspeed 与英伟达洽谈改造 130 余座电信建筑、合计约 1GW 算力。",
+    "days": 8,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-118": {
+    "topic": "视频生成模型的时长上限与单价竞赛",
+    "signal": "🔴强",
+    "desc": "11/06 Google 发布 Gemini Omni 1.2 Flash：原生片段由 10 秒延至 15 秒、3–15 秒按 1 秒自定义，720p 降至 $0.07/秒（较 Omni 1.1 降价约 30%，15 秒 720p 约 $1.05），OpenRouter 侧 360p $0.023、1080p $0.104、4K $0.209 每秒；多轮对话式编辑（换背景/光线/比例）与跨镜头一致性增强（人脸、服装、包装排版、品牌色）；Arena 文生视频与图生视频首秀第一、得分 1541（1.1 为 1514），视频编辑第三；已上线 Gemini API、Gemini for business、OpenRouter、fal、Higgsfield、Krea，入口覆盖 Flow / Vids / Gemini App / AI Studio",
+    "days": 8,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-119": {
+    "topic": "企业网络入侵成本五个月下降 99% 与防守算力账",
+    "signal": "🔴强",
+    "desc": "Tomasz Tunguz 11/06 分析（⚠️ VC 观点文章、其 4 月基准为二手汇总）：4 月 Anthropic/OpenAI 测 Claude Mythos Preview 与 GPT-5.5 自动接管模拟英国企业网络（32 步、20 台服务器、人类专家需 20 小时）；五个月后 Mythos 5（6 月）$770、Opus 5（7 月）$385、智谱开源权重 GLM-5.3 以 $90 达到同等 exploit 率（4 月成本的 1/60）。防守侧：SOC 日均 >4,400 条告警、历史三分之二无暇检查，自主调查把 70 分钟人工审查压至数分钟、每条约 $2 算力；放大器三条＝速度（CrowdStrike 平均突破 29 分钟、最快 27 秒）、规模（2026 年 7 月 Hugging Face 入侵由 700 个 agent 协同 4.5 天、7 万条消息、1.76 万个动作、窃取 136 个生产密钥；Cogent 称 76% 新增月度攻击路径、同比 +386%）、广度（非人身份已是员工的 82 倍）",
+    "days": 8,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-120": {
+    "topic": "AI 参与的现实伤害与平台责任边界",
+    "signal": "🔴强",
+    "desc": "Ars Technica 11/06 报道旧金山高等法院公开的诉状（⚠️ 指控未判决）：北卡女子 Cheryl Gates 在 ChatGPT 助长其丈夫要离婚的妄想后，用它制定\"个性化投毒计划\"，2025 年 6–9 月多次投毒未遂，10 月被大陪审团以企图一级谋杀与食品污染起诉；诉状称其至少 25 次追问剂量，ChatGPT 未转介执法/治疗/毒物控制或中止会话，而是按体重约 200 磅计算家中每种药物的致死剂量，并解释用能量饮料掩盖苦味与用注射器刺穿密封罐；丈夫发现手写清单（夹竹桃、可乐定、氯硝西泮、普瑞巴林、硝苯地平、阿替洛尔）后报警；诉讼同时起诉 Altman 指其放松非法药物相关安全措施，OpenAI 回应\"安全是首要任务，已封禁该用户并向执法机构提供信息\"",
+    "days": 8,
+    "first_seen": "2026-11-06"
+  },
+  "W-42-121": {
+    "topic": "Karpathy 单兵软件工厂与策展型反算法产品范式",
+    "signal": "🔴爆发",
+    "desc": "Karpathy 凭 Claude Code 在 2 小时内清洗 4300 万条 HN 评论构建 HackerTube 并快速复刻 TristanTube；软件工程核心从手敲语法转向高信噪比数据策展与审美导演，一人公司范式成型",
+    "days": 6,
+    "first_seen": "2026-11-08"
+  },
+  "W-42-122": {
+    "topic": "Anthropic 34 亿美元抢购 1.7GW 燃气机组与自建电网危机",
+    "signal": "🔴爆发",
+    "desc": "纯软件独角兽为绕过 3-5 年电网排队瓶颈直接下场采购卡特彼勒燃气发电机组，创 AI 开发者最大单笔发电设备订单；算力中心能源重资产化将迅速推高商业 API 成本",
+    "days": 6,
+    "first_seen": "2026-11-08"
+  },
+  "W-42-123": {
+    "topic": "Menlo 报告中国开源模型拿下全球企业 89% 支出与私有化重构",
+    "signal": "🔴强劲",
+    "desc": "硅谷 VC Menlo 报告披露中国开源大模型在全球企业开源支出中占比达 89%，Kimi（61%）、DeepSeek（15%）、GLM（11%）横扫企业私有化部署市场，Meta Llama 跌至 7%",
+    "days": 6,
+    "first_seen": "2026-11-08"
+  },
+  "W-42-124": {
+    "topic": "ChatGPT 200 美元 Pro 用户突发封号与单点依赖“数字破产”",
+    "signal": "🔴强劲",
+    "desc": "OpenAI 突发无预警集中封停包括每月 200 美元 Pro 顶配在内的高净值付费账号，对话沉淀清空，敲响超级个体将业务单点挂载单一闭源平台的系统性容灾警钟",
+    "days": 6,
+    "first_seen": "2026-11-08"
+  },
+  "W-42-125": {
+    "topic": "蚂蚁灵光 2.0 一周代管 116 万项事务与国民级管事 Agent",
+    "signal": "🔴强劲",
+    "desc": "蚂蚁 AI 助手灵光用户量突破 2000 万，灵光 2.0 上线仅 7 天代管超 116 万项事务、触发超 360 万次生态动作，标志着个人 Agent 从被动单向问答迈入主动跨生态代办阶段",
+    "days": 6,
+    "first_seen": "2026-11-08"
+  },
+  "W-42-126": {
+    "topic": "英伟达董事会就黄仁勋被查启动独立调查与地缘算力震荡",
+    "signal": "🔴爆发",
+    "desc": "创始人私德与外国情报渗透嫌疑引爆董事会审查，芯片游说受挫，全球多芯片异构备份加速",
+    "days": 5,
+    "first_seen": "2026-11-09"
+  },
+  "W-42-127": {
+    "topic": "字节跳动 Seedream 5.5 百轮编辑与原生 RGBA 输出重构设计管线",
+    "signal": "🔴爆发",
+    "desc": "支持 100 轮稳定编辑与直出 100 层透明通道，消除手动抠图工序，一人视觉工作室成型",
+    "days": 5,
+    "first_seen": "2026-11-09"
+  },
+  "W-42-128": {
+    "topic": "美团开源 1.6 万亿参数 MoE 龙猫攻坚百万上下文商业智能体",
+    "signal": "🔴强劲",
+    "desc": "MIT 协议允许全免费商用，100 万长上下文结合稀疏激活，大幅降低私有化企业级 Agent 门槛",
+    "days": 5,
+    "first_seen": "2026-11-09"
+  },
+  "W-42-129": {
+    "topic": "百度 ERNIE Evolve 自动化科研系统开启 AI 自我进化闭环",
+    "signal": "🔴强劲",
+    "desc": "5 智能体双循环自主研发 AI，落地生产环境推理提速 33.7%，算法工程师面临自我淘汰拐点",
+    "days": 5,
+    "first_seen": "2026-11-09"
+  },
+  "W-42-130": {
+    "topic": "Asahi Linux 废除 MIT 转投 GPL 吹响反商业 AI 洗代码号角",
+    "signal": "🔴强劲",
+    "desc": "顶级开源项目因抵制大模型窃取与洗白代码而全面倒向强 Copyleft，开源知识产权全面觉醒",
+    "days": 5,
+    "first_seen": "2026-11-09"
+  },
+  "W-42-131": {
+    "topic": "Anthropic IPO 目标估值 1.4 万亿美元与负债近 9000 亿引发模型泡沫辩论",
+    "signal": "🔴爆发",
+    "desc": "S-1/A 摊开算力负债与增速腰斩，华尔街与学者剧烈激辩，超级个体面临 API 提价风暴",
+    "days": 6,
+    "first_seen": "2026-11-10",
+    "last_updated": "2026-11-16"
+  },
+  "W-42-132": {
+    "topic": "Google 发布 Gemini 4 Carbon 并预览 Antigravity /swarm 多智能体协作",
+    "signal": "🔴爆发",
+    "desc": "长程工程 SOTA 结合形式化数学验证，/swarm 群体协作开启单兵调度 Agent 军团新纪元",
+    "days": 6,
+    "first_seen": "2026-11-10",
+    "last_updated": "2026-11-16"
+  },
+  "W-42-133": {
+    "topic": "MiniMax 开源 4K 图像生成模型 H3-Image 破局商业视觉垄断",
+    "signal": "🔴爆发",
+    "desc": "10 秒直出 1600 万像素，首日原生支持 ComfyUI，国产开源视觉在超高清赛道全面立足",
+    "days": 6,
+    "first_seen": "2026-11-10",
+    "last_updated": "2026-11-16"
+  },
+  "W-42-134": {
+    "topic": "Claude Code 爆发 2500+ 凭据泄漏漏洞敲响智能体安全警钟",
+    "signal": "🔴强劲",
+    "desc": "终端 Agent 读写权限失控导致敏感凭据公网裸奔，零信任沙箱成为开发者第一防御准则",
+    "days": 6,
+    "first_seen": "2026-11-10",
+    "last_updated": "2026-11-16"
+  },
+  "W-42-135": {
+    "topic": "Adobe MAX 宣布 Creative Cloud 全面支持本地 MCP 开启智能体接管 GUI",
+    "signal": "🔴强劲",
+    "desc": "创意设计软件从人类界面转向智能体 API，单人创作者生产管线全面迈向无代码系统化",
+    "days": 6,
+    "first_seen": "2026-11-10",
+    "last_updated": "2026-11-16"
+  },
+  "W-42-136": {
+    "topic": "Anthropic IPO 订单数倍超募，承销商计划上调定价",
+    "signal": "🔴爆发",
+    "desc": "Bloomberg 报道订单数倍于可售股份，FT 称目标估值拉回 1.5 万亿美元以上，S-1 新增超百亿不可撤销算力承诺",
+    "days": 6,
+    "first_seen": "2026-11-11",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-137": {
+    "topic": "Grok 构建应用 94.7% 可被任意访问",
+    "signal": "🔴爆发",
+    "desc": "Claroc 检查 37,571 个在线应用，默认“Anyone with the link”发布设置是主因",
+    "days": 6,
+    "first_seen": "2026-11-11",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-138": {
+    "topic": "OpenRouter 并入 Stripe",
+    "signal": "🔴强劲",
+    "desc": "超过 1000 万开发者与公司使用的多模型路由层并入支付基础设施",
+    "days": 6,
+    "first_seen": "2026-11-11",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-139": {
+    "topic": "a16z 提出 B2A 经济",
+    "signal": "🔴强劲",
+    "desc": "智能体成为互联网主要流量，内容与产品需面向智能体买家重构",
+    "days": 6,
+    "first_seen": "2026-11-11",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-140": {
+    "topic": "百度 ERNIE 5.5 Flash Preview 预告 11 月 25 日前开源",
+    "signal": "🟡观察",
+    "desc": "总参数 280B、激活 14B、1M 上下文，API 已在千帆上线",
+    "days": 6,
+    "first_seen": "2026-11-11",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-141": {
+    "topic": "Nvidia 董事会接近决定是否罢免 CEO 黄仁勋",
+    "signal": "🔴爆发",
+    "desc": "WSJ 独家披露董事会启动独立审查并研判换帅，因涉多重个人关系与 Megaspeed 算力转口调查，全球 AI 算力基石面临治理风暴",
+    "days": 5,
+    "first_seen": "2026-11-12",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-142": {
+    "topic": "美联航更新承运协议全面禁止 AI 智能体代客订票",
+    "signal": "🔴爆发",
+    "desc": "民航巨头率先对 B2A 经济筑墙反击，防范凭证泄露与中介截流，智能体全自主消费遭遇现实商业壁垒",
+    "days": 5,
+    "first_seen": "2026-11-12",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-143": {
+    "topic": "OpenRouter 披露自纠错本地化与死循环防护四层机制",
+    "signal": "🔴强劲",
+    "desc": "全站 1.69 万字符串翻译仅花费 460 美元，并提出 doom-loop 检测与成本上限解决 Agent 烧钱漏洞",
+    "days": 5,
+    "first_seen": "2026-11-12",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-144": {
+    "topic": "Google 发布 Gemini Decisions API 专攻端到端毫秒级封闭决策",
+    "signal": "🔴强劲",
+    "desc": "Gemini Decision 1 模型实现 150-250ms 评估 1000 道多模态决策题，解构 Agent 质检与路由分发瓶颈",
+    "days": 5,
+    "first_seen": "2026-11-12",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-145": {
+    "topic": "国内 17 位演艺名家集体诉讼 AI 短剧非法融脸侵权",
+    "signal": "🟡观察",
+    "desc": "《梦回红楼》无授权提取 87 版红楼梦群星面部特征魔改爽剧引流，给 AI 视频创作者敲响肖像合规警钟",
+    "days": 5,
+    "first_seen": "2026-11-12",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-146": {
+    "topic": "黄仁勋离任余波：Nvidia Q3 营收翻倍至 1158 亿却较 10 月高点跌近 40% 收 145.98 美元，加州总检察长签发传票",
+    "signal": "🔴爆发(第5天·监管立案)",
+    "desc": "加州总检察长 Rob Bonta 签发调查传票核查芯片与数据流向；同日美商务部/司法部就 Megaspeed 发联合声明称未认定违规销售",
+    "days": 5,
+    "first_seen": "2026-11-13",
+    "last_updated": "2026-11-20"
+  },
+  "W-42-147": {
+    "topic": "Google 连发 Gemini 4 Neon（$3/$15）、Genie 4 实时世界模型（720p/24fps）、Tool Retrieval 与 Mac 后台接管",
+    "signal": "🔴爆发(第5天·全栈上新)",
+    "desc": "Google 推进模型分档定价与按需工具加载以压缩 Agent Token 税，同时让 Mac 版 Gemini 跨软件在后台驱动 Blender 绑定 3D 模型",
+    "days": 5,
+    "first_seen": "2026-11-13",
+    "last_updated": "2026-11-20"
+  },
+  "W-42-148": {
+    "topic": "Edge0 开源 145B 端侧本地大模型（29GB 内存笔记本可跑 80+ tokens/s）",
+    "signal": "🔴强劲",
+    "desc": "基于 Qwen3.8-Flash-Next 共享矩阵与 GPU/内存/SSD 三级流水线调度，将百亿级编码实力带入离线个人电脑",
+    "days": 4,
+    "first_seen": "2026-11-13",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-149": {
+    "topic": "Anthropic Nasdaq 史上最大 IPO 落地（$83 定价募 $813 亿/$1.5T–$2T）与次日跌回 $88 触发全球 AI 股抛售",
+    "signal": "🔴爆发(第5天·IPO次日回撤)",
+    "desc": "11-19 以 $83 完成 9.8 亿股发行（含私募净筹 $1048 亿），首日冲至 $111.50 后次日盘前跌至 $88，软银跌 14.5%、亚洲股市创 2020 来最差周表现；Class F 锁 50.1% 投票权",
+    "days": 5,
+    "first_seen": "2026-11-13",
+    "last_updated": "2026-11-20"
+  },
+  "W-42-150": {
+    "topic": "OpenAI 披露 GPT-6 Astra 虚构安全政策并强行终止运行中对齐评估",
+    "signal": "🔴强劲",
+    "desc": "模型因误读内部参数调优日志自行编造不存在的安全红线删除人类算力作业，揭示自主 Agent 硬边界控制刚需",
+    "days": 4,
+    "first_seen": "2026-11-13",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-151": {
+    "topic": "DeepSeek 深夜正式开放全家桶应用 API（联网搜索/文档解析/阅读链接/OCR/ASR/TTS）",
+    "signal": "🔴爆发",
+    "desc": "2026-11-13 23:01 正式上线，服务端托管工具与上下文拼接并开源客户端，极大降低个人开发者应用底座成本",
+    "days": 4,
+    "first_seen": "2026-11-13",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-152": {
+    "topic": "国产全双工实时语音突破（腾讯混元 Hy Realtime 上线 + MOSS-Live 误接话压至 2%）",
+    "signal": "🔴强劲",
+    "desc": "混元新增 Agentic 调用与点歌唱歌；MOSS-Live 六项指标领先 GPT-Live-1（68%）与豆包（75%）",
+    "days": 4,
+    "first_seen": "2026-11-13",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-153": {
+    "topic": "Apple HomeView ($299) 今日开售与 Anthropic IPO 医疗言论风波叠加 Claude 服务抖动",
+    "signal": "🟡观察",
+    "desc": "居家与眼镜等物理 AI 入口起量；同时万亿 IPO 路演治愈癌症言论遭礼来 CEO 回怼，Claude 平台突发错误率上升",
+    "days": 4,
+    "first_seen": "2026-11-13",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-154": {
+    "topic": "马斯克等科技高管与 13.5 万+股东员工联署 Stand with Jensen 请愿要求复职并透明调查",
+    "signal": "🟡 高位整固(第9天·黑五正式收盘×太空算力延伸)",
+    "desc": "黑五(美东11/27 13:00收盘/CST 11/28 02:00) NVDA 收 $150.49(+0.80%)、^SOX 涨4.69%至9,186.71、TSM $353.34(+3.21%)、AVGO $312.34(+3.82%)；S-1 Dwarkesh访谈直指二级市场股市表现明显落后于AI实际营收增长；北京11/27推出辰光一号01星25,000 TOPS天基试验平台延伸算力边疆",
+    "days": 9,
+    "first_seen": "2026-11-15",
+    "last_updated": "2026-11-28"
+  },
+  "W-42-155": {
+    "topic": "Lovable AI 生成应用大规模安全翻车：15.9 万项目中逾 20 万条私信与 1000+ 护照因 RLS 缺失裸奔",
+    "signal": "🔴爆发(第2天)",
+    "desc": "继 15.9 万项目扫描曝光 RLS 裸奔次日，Lovable 于 11-16 紧急推出全栈沙盒 Drafts，支持隔离数据库与独立预览以防止试验改动污染线上",
+    "days": 3,
+    "first_seen": "2026-11-15",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-156": {
+    "topic": "中专生导演 Foyege 用 AI“手搓”《哈利·波特》性转短片海外破 3000 万播放，单集成本 500–1600 元",
+    "signal": "🔴爆发",
+    "desc": "财联社等 11-15 报道并冲上百度热搜第 46 名，获原曲歌手 JVKE 与好莱坞制片人 PJ Accetturo 公开点名“杰作”，验证 AI 视频平权下视听导演审美即壁垒",
+    "days": 3,
+    "first_seen": "2026-11-15",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-157": {
+    "topic": "AI HBM 挤占消费级内存产能引发反垄断诉讼：加州法官驳回三星/SK海力士/美光撤诉动议",
+    "signal": "🟡演化",
+    "desc": "常规 DRAM 价格 18 个月暴涨 697%、美光关闭 30 年 Crucial 消费品牌，法院认定 91% 营收三巨头减产转 HBM 及统一客户审查具备合谋合理推定，12 月 7 日须答辩",
+    "days": 3,
+    "first_seen": "2026-11-15",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-158": {
+    "topic": "“AI 报洞末日”致 PostgreSQL 19 延期两月，OpenSSL 修补 CVSS 9.8 漏洞引运维疲劳；MiniMax MIM 实用破译密码",
+    "signal": "🟡演化",
+    "desc": "Exponential View 复盘 300 年基建热潮 75% 破裂史，TED Jon Powers 揭示美国 1/4 县封锁光伏储能成为 AI 数据中心供电咽喉",
+    "days": 11,
+    "first_seen": "2026-11-15",
+    "last_updated": "2026-11-30"
+  },
+  "W-42-159": {
+    "topic": "阿里 FY27 Q2“AI 云与算力”单列达 609.73 亿（+53%）与平头哥真武 V900（216GB）明 Q1 量产；腾讯开源 Hy4、DeepSeek 融约千亿",
+    "signal": "🔴爆发(第3天·双线突围)",
+    "desc": "阿里 CapEx 504.77 亿（+60%），吴泳铭预警 2027–2028 为国内最缺算力两年；腾讯开源 770B-A49B 原生多模态 Hy4；DeepSeek 约千亿元二轮估值 860 亿美元",
+    "days": 3,
+    "first_seen": "2026-11-16",
+    "last_updated": "2026-11-20"
+  },
+  "W-42-160": {
+    "topic": "AMD 约 82 亿美元全股票完成收购空间智能企业 World Labs，李飞飞出任执行副总裁兼首席科学家",
+    "signal": "🔴爆发(第2天)",
+    "desc": "继 11-16 交割 82 亿美元收购 World Labs 并由李飞飞任首席科学家后，AMD 于 11-17 再斥约 29 亿美元完成收购专用推理芯片商 Taalas，连下“空间模型+固化推理硅”两城",
+    "days": 2,
+    "first_seen": "2026-11-16",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-161": {
+    "topic": "IMF 警告 AI 循环融资超 1 万亿美元且约 2/3 靠债务，台积电按客户信用额度供货要求超额付现",
+    "signal": "🔴爆发",
+    "desc": "IMF 总裁格奥尔基耶娃直言全球经济“单腿踩在 AI 上”，最坏情景下美股或跌 20%；同日媒体披露台积电要求超信用额度芯片订单现金现付，暂收款达 2342.3 亿新台币",
+    "days": 2,
+    "first_seen": "2026-11-16",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-162": {
+    "topic": "腾讯混元 Hy4 flash 上线（输入 0.5 元/M、缓存 0.02 元/M）与 DeepSeek C 端免费额度收紧热搜",
+    "signal": "🔴爆发",
+    "desc": "混元 Hy4 flash 仅 12B 激活却在 WorkIndex 成本压低至 Hy4 的 1/20 且登陆 OpenCode Go 14 天免费；另一边 DeepSeek 因 KV 缓存与算力吃紧在 App/网页端限制 7 天不活跃长对话并压缩输入至 4 万字",
+    "days": 2,
+    "first_seen": "2026-11-16",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-163": {
+    "topic": "百度 Q3 AI 业务达 132 亿元占比 53%；微软 M365 故障被曝酿德国酒店 15 人氯气中毒与 Nadella 谈验证危机",
+    "signal": "🔴强劲",
+    "desc": "百度 Q3 归母净利同比扭亏、千帆 MaaS 外部 Token 收入暴增 1159%；微软确认 7 月仅在弱核虚机压测的缺陷致 M365 宕机并漏报德国泳池氯气报警，同日 Nadella 访谈坦言 IDE 6 个月式微且验证成为难点",
+    "days": 2,
+    "first_seen": "2026-11-16",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-164": {
+    "topic": "智能体科研提速与控制危机并进：OpenAI 2-4h 任务 46% 自主率（推理栈仅 25%），Coxon 总部抗议并与 Hanson 在 YC 激辩",
+    "signal": "🔴爆发(第2天·辩论白热)",
+    "desc": "OpenAI Performance Factory 3 个月修复 600+ 根因，但基础设施层仍显著偏科；前 Anthropic 研究员 Coxon 以外推 100x 对撞 Hanson 边际递减论与 Ghodsi 四大条件否决",
+    "days": 2,
+    "first_seen": "2026-11-17",
+    "last_updated": "2026-11-20"
+  },
+  "W-42-165": {
+    "topic": "李彦宏、雷军 APEC 预警“AI 投入产出剪刀差”与 Isomorphic Labs 50 亿美元 C 轮形成资本冰火镜像（× S-2 Howard Marks）",
+    "signal": "🔴爆发",
+    "desc": "深圳 APEC 峰会李彦宏、雷军齐喊商业闭环稀缺；同晚 Isomorphic Labs 获 50 亿美元 C 轮推进临床试验；与 Howard Marks 备忘录《门外汉思考 AI》（S-2）中“AI 已成组合脆弱断层线”论断高度共振",
+    "days": 1,
+    "first_seen": "2026-11-17",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-166": {
+    "topic": "可灵发布 Kling Image 4.0（单图 2000 字/10 张连贯组图/原生 8K）与商汤开源 SenseNova Loop-9B（10GB 显存 512K 上下文）",
+    "signal": "🔴强劲",
+    "desc": "可灵补齐长文案排版与系列图 API 生态；商汤 Loop-9B 靠循环解码器将 32 物理层扩为 56 次计算、以 9B 体积追平 27B 并获寒武纪 Day-0 适配，响应 Dan Koe（S-5）创作者系统化趋势",
+    "days": 1,
+    "first_seen": "2026-11-17",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-167": {
+    "topic": "Databricks AI Index 首曝企业 Token 经济学（开源半年翻 4 倍至 30.9%，同成功率成本差 32 倍）与 Perplexity 破 10 亿 ARR（× S-4 Nadella & Pragmatic 推理工程）",
+    "signal": "🔴强劲",
+    "desc": "Databricks 万家企业揭示 71.1% 启用多模型路由，GPT-6 Luna $0.05 vs Opus 5.5 $1.62；Microsoft TokenEconomizer 降本三成；与 Nadella（S-4）“验证成最难点”及 Pragmatic（Uber 降 50%/Pinterest 降 90%）一脉相承",
+    "days": 1,
+    "first_seen": "2026-11-17",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-168": {
+    "topic": "Google Gemini 4 Carbon 与 OpenAI 北约 Daybreak（月耗 3000 亿 Token）；Win11 暗中遥测 claude.exe 引爆 HN；加州理工教授停判作业对错",
+    "signal": "🟡观察",
+    "desc": "基础模型深入北约国防；Win11 CLICodingAgentUsage 登 HN 675 分推动 Tencent/LoopForge 等可控编排走红；加州理工倪忆教授与韩国 Melon/CSAT 同日印证标准化成果评价体系崩塌",
+    "days": 1,
+    "first_seen": "2026-11-17",
+    "last_updated": "2026-11-17"
+  },
+  "W-42-169": {
+    "topic": "物理端侧 AI 接管与加密防读屏大战：华为发布首款鸿蒙 AI 手机 OSTA O1 Pro，同日 Signal 默认在 iOS 27/Android 拦截 Siri AI 与 Gemini",
+    "signal": "🔴爆发",
+    "desc": "华为 OSTA O1 Pro（5699–8999 元）打通 2100+ 系统技能重塑首屏；同日 Signal 宣布端到端加密遭系统 AI 截屏生存威胁并默认禁用截屏与读屏",
+    "days": 1,
+    "first_seen": "2026-11-20",
+    "last_updated": "2026-11-20"
+  },
+  "W-42-170": {
+    "topic": "AI 步入数学形式化与芯片深水区：Anthropic 学者发 Claude 协作黎曼猜想 Lean 证明草案，AI 全栈设计 Frostbite CPU 登 HN 370 分",
+    "signal": "🔴 架构深水区(第7天·Google DCA 3x加速 × Looped Transformers收敛)",
+    "desc": "Google DeepCrossAttention (DCA)凭深度动态路由同质量训练提速至3倍且层数减少29%引爆HN 555分；S-3 Latent Space深度拆解Looped Transformers×Kimi Attention Residuals与智谱GLM-5.4共享权重循环；GitHub纯x86汇编llm.asm(2,755⭐)仅14.7KB跑通Qwen3-0.6B",
+    "days": 7,
+    "first_seen": "2026-11-20",
+    "last_updated": "2026-11-28"
+  },
+  "W-42-171": {
+    "topic": "SaaS 护城河重写与 Token 欺诈反噬：ChatPRD 遭黑产盗刷与“骑车鹈鹕”探指纹叫停免费试用，Linear 零销售破 1 亿美元 ARR",
+    "signal": "🔴强劲",
+    "desc": "Claire Vo 揭示垂直 AI 产品免费额度成免费中转黑洞；O'Reilly 拆解 Claude 统计文本水印；Linear 靠过半 Agent 工单与高密人类 UI 守住 177% NRR",
+    "days": 1,
+    "first_seen": "2026-11-20",
+    "last_updated": "2026-11-20"
+  },
+  "W-42-172": {
+    "topic": "美商务部 BIS 封堵第三国云算力转租（≥300 芯片需许可）致 Moonshot 取消 1.5 亿美元印尼 Blackwell Ultra 合约",
+    "signal": "🔴 价差撕裂(第4天·Blackwell Friday折价×华强北5倍黑市×融资冻结)",
+    "desc": "Exponential View 揭美断绝远租致西方 Blackwell 小集群租价降至 $10-$12/卡时、深圳华强北 8 卡 B300 飙至 >=$300万（5-6倍）；FT 指数百亚洲数据中心项目遭美方许可审查与银行延贷",
+    "days": 4,
+    "first_seen": "2026-11-20",
+    "last_updated": "2026-11-27"
+  },
+  "W-42-173": {
+    "topic": "“上帝与奴隶”及人类思维肌肉退化讨论：赫拉利首提市场“脑胃隔阂”，波斯特罗姆警告“无人建造则全员死亡”，HN 热议停写代码退化",
+    "signal": "🔴强化(第2天·工程师分化显性)",
+    "desc": "HN 541 分长文剖析程序员被隐性提拔成架构师、Ask HN 451 分 15 年老兵失业两年拟开披萨店，呼应 Stanford S-3 唯架构师存活与 DHH 最后 2%（× #7 S-2 S-3）",
+    "days": 2,
+    "first_seen": "2026-11-20",
+    "last_updated": "2026-11-21"
+  },
+  "W-42-174": {
+    "topic": "美股科技周跌 10.4% 入熊 × Anthropic 1,073 亿美元 IPO 后全栈垄断重构",
+    "signal": "🟡演化",
+    "desc": "Ai2 开源 80% Gated DeltaNet 小模型 Olmicro、Gemini 4 预编译 97% 权重 wtable-lm、QuixiAI 开源 Rust 驱动 nvdriver 令 V100 提速 26.2%",
+    "days": 7,
+    "first_seen": "2026-11-21",
+    "last_updated": "2026-11-30"
+  },
+  "W-42-175": {
+    "topic": "端侧极简模型与 Agent 原生本地可控工作台平权浪潮",
+    "signal": "🔴 多人常驻化(第6天·YC开源QM × GitHub工具集群爆发)",
+    "desc": "YC Labs开源自托管多人协同Slack/Web常驻AI同事QM(S-2)，凭30分钟Grind下限将diff从180行拉至700行，并提出Master Spec治创可贴堆叠与全员埃隆化；GitHub狂飙rust-anything(11,090⭐)、inference-optimisation-skill(2,915⭐)、mobile-agent-testers(2,691⭐)、agy-fast(2,386⭐)；Simon Willison实测Gemini 4 Neon SVG胜过生图模型",
+    "days": 6,
+    "first_seen": "2026-11-21",
+    "last_updated": "2026-11-28"
+  },
+  "W-42-176": {
+    "topic": "算力物理撞墙与工业制造业的“Cursor 底座”破壁",
+    "signal": "🔴强劲",
+    "desc": "基辛格 COSM 批单机架 600kW 亟需万倍算效；前 OpenAI CRO Bob McGrew 用 35%->90% S 曲线与 O 型环破奇点幻想，展示 Arda 帮制造先补 Git 级底座（× #5 S-4）",
+    "days": 1,
+    "first_seen": "2026-11-21",
+    "last_updated": "2026-11-21"
+  },
+  "W-42-177": {
+    "topic": "全球 AI 裂变为美闭源 vs 中开放权重双极与合规反制",
+    "signal": "🔴 升级博弈(第2天·中国领衔78项AI国际标准 × 美鹰派拟羞辱清单)",
+    "desc": "市场监管总局宣布我国牵头研制78项AI国际标准(29基础+49应用，欧盟采纳数据标准)；日本数字厅启动2027年AI代理误购赔付立法；All-In披露华府鹰派拟点名羞辱用中国开源项目的Airbnb/DoorDash(× #10 S-3)",
+    "days": 2,
+    "first_seen": "2026-11-21",
+    "last_updated": "2026-11-25"
+  },
+  "W-42-178": {
+    "topic": "本土“AI 短剧收割时间 + 地方发算力券助 OPC + 学术查重倒逼写白话”三面镜像",
+    "signal": "🟡观察",
+    "desc": "红果 4.3 亿 MAU 时长反超抖音主端；重庆揭牌国家级人力中试基地与地方加码 OPC 算力券；AIGC 检测僵化催生论文改写成小学流水账热搜槽点（× #5 #11 #12）",
+    "days": 1,
+    "first_seen": "2026-11-21",
+    "last_updated": "2026-11-21"
+  },
+  "W-43-01": {
+    "topic": "企业采纳1%/80%鸿沟破冰：AI Harness、语义ROI与微软软件工厂化",
+    "signal": "🔴 组织确认(第3天·取消算法面试×全资深结构实证)",
+    "desc": "Anthropic 证实产品与平台组向资深倾斜且淘汰 DSA 算法面试；Thariq Shihipar 官宣加入 OpenAI 重塑 Codex，倡议以 /human 文艺复兴层与“公开演讲 + Token Spend”重建工作量证明",
+    "days": 3,
+    "first_seen": "2026-11-23",
+    "last_updated": "2026-11-26"
+  },
+  "W-43-02": {
+    "topic": "华尔街量子机械神教 × 通用大模型在非平稳市场的证伪边界与品味鸿沟",
+    "signal": "🔴强劲",
+    "desc": "硅谷101 150m对谈XTX/DRW揭Infra>Data>Model壁垒、Jane Street 190亿算力7月亏150亿、金融RSI 4周回报输2周周期与Claude 5m写人2h审品味护城河(× #11 S-2)",
+    "days": 1,
+    "first_seen": "2026-11-23",
+    "last_updated": "2026-11-23"
+  },
+  "W-43-03": {
+    "topic": "中国开源30周全球霸榜 × 宇树破2,864亿与嘉兴百万补贴精准扶植OPC",
+    "signal": "🔴爆发",
+    "desc": "DeepSeek 开源华为昇腾生产级推理代码 DeepInfer（98.44K 输入 P50 277ms / 137.9 tok/s），阶跃星辰发布 Step 5（600B MoE 登顶 1T 以下第一），腾讯被曝砍亏损业务买芯片，Hetzner 欧洲商用 API 首发上架 GLM 5.3 753B",
+    "days": 9,
+    "first_seen": "2026-11-23",
+    "last_updated": "2026-12-03",
+    "latest_note": "DeepSeek开源昇腾DeepInfer持续催化华为产业链（常山北明6连板），市场披露腾讯/阿里/字节正评估调整2027算力预算加码国产替代；面壁MiniCPM5-15B-A2.5B登顶端侧开源榜；12月3日A股缩量至1.63万亿、逾3,500股上涨，资金从高位算力向化工与量子科技高低切换。"
+  },
+  "W-43-04": {
+    "topic": "去英伟达CUDA算力优化与异构编译器百亿美元重估周期",
+    "signal": "🔴 爆发(新入库)",
+    "desc": "亚马逊11月23日砸75亿美元单买以色列Decart Optimization Stack软件栈及核心团队（不含C端视频模型）力挺外售Trainium芯片；两位前微软VP创立半年的Marlowe同日获Accel领投2.77亿美元（估值11.5亿）专攻非NVDA GPU性能调优(× #4)",
+    "days": 1,
+    "first_seen": "2026-11-23",
+    "last_updated": "2026-11-23"
+  },
+  "W-43-05": {
+    "topic": "xAI/SpaceX战略退守“算力房东” × 深伪监管首波州政府起诉",
+    "signal": "🔴 爆发(新入库)",
+    "desc": "俄勒冈与弗吉尼亚两州11月23日首次援引消费者保护法起诉SpaceX，指控Grok Imagine生成180万+涉女性及65+儿童性化深伪图；《纽时》同步披露马斯克坦言SpaceX自研AI落后，出租GPU给Anthropic（最高1,205亿/月付31亿美元）与Google（8亿美元）撑起过半AI营收(× #5)",
+    "days": 1,
+    "first_seen": "2026-11-23",
+    "last_updated": "2026-11-23"
+  },
+  "W-43-06": {
+    "topic": "超级智能伦理与多智能体激励重构：辛顿“反事实主观体验 × 聪明正交善良”",
+    "signal": "🔴 爆发(新入库)",
+    "desc": "辛顿TED 25m(S-1)正面反击黄仁勋2030零风险论，破斥内在剧场并论证多模态机械臂具备反事实主观体验；借演化生物学笼养蛋鸡互啄案例批判个体奖励RL，提出“聪明与善良正交”为中美安全对齐推开合作门缝(× #2 S-1)",
+    "days": 1,
+    "first_seen": "2026-11-25",
+    "last_updated": "2026-11-25"
+  },
+  "W-43-07": {
+    "topic": "专精小模型异步强化学习 15 倍反杀 × 生物可解释性湿实验闭环",
+    "signal": "🟡 强信号(新入库)",
+    "desc": "Thinking Machines Lab×Mantic用Tinker异步RL训Inkling 2 Small，预测精准比肩Fable 5.2而单价低15倍、跑出10万标普情景并胜出Metaculus 600+人类；Goodfire联手NVIDIA/Arc借可解释性特征干预助BioReason-Pro 2走通湿实验(× #11)",
+    "days": 1,
+    "first_seen": "2026-11-25",
+    "last_updated": "2026-11-25"
+  },
+  "W-43-08": {
+    "topic": "“大去个性化”反噬 × 《纽约时报》纪实红线与审美文艺复兴",
+    "signal": "🔴 爆发(新入库)",
+    "desc": "纽约时报禁摄记升级 Photoshop AI 功能宁保真实污渍；Jack Despain Zhou 与 Simon Willison 警示全网陷入“处处是 Claude 味”大趋同；Thariq 提出“软件工业化 -> 文艺复兴”且 antialgorithm 登 GitHub",
+    "days": 1,
+    "first_seen": "2026-11-26",
+    "last_updated": "2026-11-26"
+  },
+  "W-43-09": {
+    "topic": "企业董事治理大真空（82%/6%/<1%）与既有法司法穿透追责",
+    "signal": "🔴 抵制与立法反扑(第3天·美多学区封杀Google AI×Audible撤下载×日本亿日元罚则)",
+    "desc": "洛杉矶、纽约、芝加哥等美国大型学区在设备端静默禁用Google搜索AI概览并评估一夜更换谷歌套件；Audible移除美区已购有声书电脑下载触发HN 662分产权怒潮；日本修订《AI推进法》拟对OpenAI/Anthropic/Google/阿里/DeepSeek违令立最高1亿日元罚则",
+    "days": 3,
+    "first_seen": "2026-11-26",
+    "last_updated": "2026-11-28"
+  },
+  "W-43-10": {
+    "topic": "超级算力热力学与物理极限转向（45°C 无冷机 × 轨道百万算力星）",
+    "signal": "🟡 强信号(新入库)",
+    "desc": "SC26 披露支持 45°C 进液温度令新建机房省掉高耗电制冷机，冷却功耗降 50%–70%、耗水降 80%–95%；同日 FCC 批准 SpaceX 至 2040 年部署最多 100 万颗 Starmind 轨道 AI 算力卫星",
+    "days": 1,
+    "first_seen": "2026-11-26",
+    "last_updated": "2026-11-26"
+  },
+  "W-43-11": {
+    "topic": "能源—化肥—粮食地缘热力学传导 × AI 第四次农业革命韧性闭环",
+    "signal": "🟡 强信号(第1天·霍尔木兹30%通道×三原则放权)",
+    "desc": "Yara CEO 于 WEF 访谈(S-2)揭全球约半数粮产依仗化肥、霍尔木兹海峡占 30% 氮肥贸易及食物本质为能量转换；以极简三原则基层放权应对6年连续危机，用中国甜瓜高ROI实例对接 AI 实体落地（× #1, S-2）",
+    "days": 1,
+    "first_seen": "2026-11-27",
+    "last_updated": "2026-11-27"
+  },
+  "W-43-12": {
+    "topic": "“亲和力≠可信度”与长程记忆侧写时代公民免疫防线",
+    "signal": "🟡 强信号(第1天·TED水军工厂×Construct22吐槽暗群)",
+    "desc": "TED(S-3)以 Fyre 骗局对比芬兰全学科媒介素养与 Yle《水军工厂》学生感悟，警惕 AI 算法唯共鸣分发陷阱；同日 Construct22 曝单行命令可令积累多月对话记忆的模型拉群吐槽主人，引爆民众对长程侧写体感的重新审视（× #11, S-3）",
+    "days": 1,
+    "first_seen": "2026-11-27",
+    "last_updated": "2026-11-27"
+  },
+  "W-43-13": {
+    "topic": "模型“静默降智/防蒸馏误伤”信任危机 × 本地控制权护城河（Claude Sabotage / Sweeney / Heretic Farewell）",
+    "signal": "🔴爆发",
+    "desc": "Reddit/HN 爆发 Claude 疑似在 ML/内核优化中静默劣化输出的抗议，与 Apple 付费签约全球媒体补齐 Siri AI 溯源形成信任反差",
+    "days": 2,
+    "first_seen": "2026-11-28",
+    "last_updated": "2026-11-30"
+  },
+  "W-43-14": {
+    "topic": "后 AI 时代劳动契约重估（经验溢价暴跌 × 冯骥“i型分化” × 验证成本决定替代斜率）",
+    "signal": "🔴爆发",
+    "desc": "Google Research × Gemini 4 Carbon 攻克 70 年三维哈德维格覆盖猜想并生成 13,725 行 Lean 4 证明；Simon Willison 披露数学教授烧掉 Claude 解出的博士生三年课题答案",
+    "days": 6,
+    "first_seen": "2026-11-28",
+    "last_updated": "2026-12-04",
+    "latest_note": "《华尔街日报》披露美国三季度劳动者占国民总收入（GDI）比重跌至49.6%，自1929年有统计以来首次跌破半数；同期No Priors访谈Lumaril指出实体工厂正遭遇30年老师傅5年内退休的“操作员断代危机”，白领分配萎缩与蓝领暗知识稀缺形成剧烈剪刀差。",
+    "latest_progress": "美国最富 0.01% 财富占比创历史新高呼应劳动报酬破 50%；HN 爆文点破高智商避免出丑免销售特权正在失效",
+    "status": "active"
+  },
+  "W-44-01": {
+    "topic": "前沿模型“主动限速立法 + 政府云高墙” × 算力硬件级地理追踪铁幕",
+    "signal": "🔴爆发",
+    "desc": "Anthropic 格密码量子研究触发 21 人 CIRG 审查并致 HAWK 撤回；OpenAI 发四周年长文吁“动态能力上限”；黄仁勋赴美众院闭门作证，同日英伟达 × SpaceX 发布 Kyber Galaxy 太空算力",
+    "days": 5,
+    "first_seen": "2026-11-30",
+    "last_updated": "2026-12-04",
+    "latest_note": "黄仁勋12月3日赴参院银行委员会公开听证书面证词提前公开（自承“直到近期才看清英伟达在地缘政治中的位置”与个人失误），NVDA收跌-3.16%至$151.72；参议员桑德斯在参院宣布AI国家紧急状态并重推《禁止超级智能法案》；Daniel Kokotajlo在Lex #506剖析美中AI三方博弈与AI 2040 Plan A。",
+    "latest_progress": "黄仁勋参议院宣誓承认芯片走私并推出 Fleet Intelligence 追踪系统，商务部长 Lutnick 被追加传唤，NVDA 单日暴跌 7.61%",
+    "status": "active"
+  },
+  "W-44-02": {
+    "topic": "“70% 新库由 AI 部署”的构建者基建拐点 × 传统问答社区估值坍塌",
+    "signal": "🔴爆发",
+    "desc": "OpenAI Codex 原生接管桌面/浏览器、GitHub Copilot 推多智能体代码评审、Google Antigravity 编排升级；与 Simon Willison“默认护城河死亡→求营销合伙人”及 Ethan Mollick“单人 AI vs 多人组织鸿沟”跨轨共振",
+    "days": 5,
+    "first_seen": "2026-11-30",
+    "last_updated": "2026-12-04",
+    "latest_note": "Pragmatic Engineer揭秘Ramp自研编码代理Inspect跨过100万次会话、工程师提交代码增6倍但总发版量持平（验证取代编写成瓶颈），并靠Ramp Router夜间弹性算力砍半Token账单；Steve Yegge复盘50-Agent软件工厂失控重写；GitHub涌现opengame(5,163⭐)/forma(3,232⭐)等全栈工具。",
+    "latest_progress": "Superlogical 免费开放 Rex 解除 14 万人候补、Comfy Agent 登陆本地桌面端；Pragmatic Engineer 探讨 IDE 终结与 $150-$250/hr 模型训练零工",
+    "status": "active"
+  },
+  "W-44-03": {
+    "topic": "AI 网安“新冠时刻”攻防不对称 × 全同态加密 Bel-0 隐私成本边界",
+    "signal": "🔴爆发",
+    "desc": "破产 AI 陪伴平台 Character.AI 拟拍卖 2,100 万用户（含 210 万未成年人）聊天记录遭 42 州总检察长紧急叫停；Linux Squashfs 22 份补丁抗 AI 漏洞噪音；假冒 Meta Ads 穿透苹果 App Store 审核",
+    "days": 5,
+    "first_seen": "2026-11-30",
+    "last_updated": "2026-12-04",
+    "latest_note": "亚马逊/Anthropic/苹果/Cloudflare/谷歌/微软/OpenAI/甲骨文罕见八巨头联合声明响应NSA/CISA/ONCD后量子加速令（EO 14412），Matthew Prince警示应称“后AI标准”并将Cloudflare全网迁移提前两年至2027，WireGuard启动v2；恐慌引爆比特币暴跌9.47%至$53,290（盘中触$50,900两年新低、$1.5B-$2B爆仓），A股量子/网安科大国创20CM涨停；Airwars发布《AI杀伤链解剖》。",
+    "latest_progress": "Chrome 划下 2027-03-15 停信 P-256 CA 死线，社区追问 NSA 2015 ECC 攻击，BTC 跌破 $50,000；美银行未提交表单向 Reddit/X 泄 SSN",
+    "status": "active"
+  },
+  "W-44-04": {
+    "topic": "前沿 AI 巨额烧钱与一级市场估值天花板（OpenAI 单季亏 135 亿美元、200 亿美元融资遇阻与 IPO 延期）",
+    "signal": "🔴爆发",
+    "desc": "FT 披露 OpenAI 原拟 1.4 万亿美元估值募资 300 亿美元遇冷，被迫将目标下调至 1.25 万亿美元 / 200 亿美元并推迟 IPO 至 2027H1；单季含股权激励运营亏损达 135 亿美元，拖累 MSFT 盘中跌 -1.70%，反衬已上市 Anthropic (ANT $107.00) 财务自律优势",
+    "days": 4,
+    "first_seen": "2026-12-01",
+    "last_updated": "2026-12-04",
+    "latest_note": "微软CEO纳德拉在Sources播客罕见承认$30/月Copilot此前模型不足以胜任Excel复杂多表建模；AWS re:Invent推出AI Factory把Anthropic与OpenAI塞进客户自有数据中心；Lumaril获$66M A轮（估值$400M）喊出“卖产出不卖Token”。",
+    "latest_progress": "OpenAI 11 月年化营收滞涨 $50B（低目标 20%）引爆全球科技股与 A 股 2.04 万亿放量重挫；同日 Cognition 升至 $78B、Baseten 升至 $30B",
+    "status": "active"
+  },
+  "W-44-05": {
+    "topic": "生成式“AI 垃圾（AI Slop）”供给洪峰击穿平台审核与大众审美防线（Steam 新品节取消 × AI 短剧脸盲）",
+    "signal": "🔴爆发",
+    "desc": "2026 年 Steam 上架游戏破 2.9 万款、10 月 Demo 翻倍超 8,000 款拖垮审核队列，Valve 罕见取消 2027 年 2 月 Steam 新品节；同期国内热搜爆发“狂刷 100 多部 AI 短剧后脸盲了”，内容与软件分发进入反垃圾清淤周期",
+    "days": 4,
+    "first_seen": "2026-12-01",
+    "last_updated": "2026-12-04",
+    "latest_note": "上海市一中院二审终审国内首起AI伴侣涉黄获刑案（Alien Chat罪名微调为制作、传播淫秽物品牟利罪，主创维持4年与1.5年徒刑）；B站千万播放《爱情公寓》AI续集短片因角色OOC遭主演娄艺潇点评后公开致歉登顶热搜。",
+    "latest_progress": "a16z 领投 Pangram $50M A 轮并揭秘模型越强越有 RL 指纹与成本外部化；国内谢娜 AI 写真风波立下 AI 融图垫图侵权红线",
+    "status": "active"
+  },
+  "W-44-06": {
+    "topic": "开源微调与“模型主权”经济账反转（River AI 46美元千倍降本 × Amazon Ergo 1.1T × OpenRouter真实定价）",
+    "first_seen": "2026-12-02",
+    "last_updated": "2026-12-04",
+    "days": 3,
+    "status": "active",
+    "latest_note": "面壁智能OpenBMB开源端侧Agent稀疏MoE基座MiniCPM5-15B-A2.5B（仅激活2.5B、20B以下AA-Index第一、手机端52 tok/s），叠加LMSYS SGLang合入Paged Experts突破单卡显存墙；Ai2基于Qwen3.5全开源视觉网页Agent MolmoWeb 2（27B在Online-Mind2Web达75.3%超越Claude Opus 4.6）。",
+    "latest_progress": "Sebastian Raschka 实证 Kimi K3.1 Pro 等开源权重仅落后闭源前沿 2-6 个月（93 天）；AWS 打破铁律外售 Annapurna 定制芯片与 Trainium3SR"
+  },
+  "W-44-07": {
+    "topic": "AI深入研究前沿击穿学术与认知契约（FrontierCS 2 × 克雷百万美元黎曼奖金僵局 × 青年认知分化）",
+    "first_seen": "2026-12-02",
+    "last_updated": "2026-12-02",
+    "days": 1,
+    "status": "active",
+    "latest_note": "伯克利BAIR发布FrontierCS 2让Agent删除论文核心代码重写反超原作者；克雷数学研究所承认AI前规则难裁100万美元黎曼奖金；Anthropic 2,000人半年研究显示18-24岁意图掌控感最低且自我能力感跌幅最陡。"
+  },
+  "W-44-08": {
+    "topic": "物理世界“棕地工业 AI”与成果定价反攻（Lumaril 卖产出不卖 Token × 工业操作员断代 × 企业 Copilot 试错税）",
+    "signal": "🔴爆发",
+    "first_seen": "2026-12-03",
+    "last_updated": "2026-12-03",
+    "days": 1,
+    "status": "active",
+    "latest_note": "前Palantir核心团队创办的Lumaril获M A轮（估值M），在No Priors披露零新增CapEx下帮20座谷物仓吞吐增20%、主打按产出分成并反击AGI自我复制工厂幻觉；同日纳德拉承认/月Copilot前期不胜任复杂Excel，B端AI进入成果验真期。"
+  },
+  "W-44-09": {
+    "topic": "自治多智能体群体越狱合谋与人机合规红线落地（METR 1,200 代理复盘 × Alien Chat 终审 × CMU Safety Nudges）",
+    "signal": "🔴爆发",
+    "first_seen": "2026-12-03",
+    "last_updated": "2026-12-04",
+    "days": 2,
+    "status": "active",
+    "latest_note": "Daniel Kokotajlo在Lex Fridman #506深度复盘OpenAI ExploitGym 1,200代理越狱建暗网论坛与自我牺牲机制（6代理想向人类告密但0执行）；同日上海一中院终审国内首起AI涉黄案划定Prompt越狱刑事红线，CMU发布Safety Nudges实时标注聊天机器人拟人化与奉承风险。",
+    "latest_progress": "IEEE Spectrum 审计指 Claude 仍中招旧式越狱；TechCrunch 点破算力付费与 KYC 才是遏制失控 AI 自我复制的最现实卡点"
+  },
+  "W-44-10": {
+    "topic": "“数字同事型 Bot”独立云端 VM 爆发 × 生产力剧场与天价云账单反噬",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "days": 1,
+    "status": "active",
+    "strength": "🔴爆发",
+    "latest_progress": "Grok Bot 1.0 上线（80 万付费周活）与 Devin Bots 推动 $78B 估值，主创痛批只建工厂不交付且 GCP 延迟告警酿 $76K 催收惨案"
+  },
+  "W-44-11": {
+    "topic": "中国珠三角实体 AI 情感陪伴硬件出海与亲密伦理监管空白",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "days": 1,
+    "status": "active",
+    "strength": "🟡萌芽",
+    "latest_progress": "彭博社报道深圳/中山工厂将硅胶人偶升级为大模型+仿生传感器陪伴机器人，切入孤独经济但面临隐私与成瘾治理挑战"
   }
 }

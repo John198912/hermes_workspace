@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Liquid AI 发布 d1 决策模型并新增图像输入能力",
+    "originalTitle": "Introducing d1: The most capable decision model, now with vision",
+    "summary": "Liquid AI 发布 d1 决策模型，新增文本与图像输入，可通过 console.liquid.ai 和 d1 Playground 使用。",
+    "source": "Liquid AI 模型与工程博客（网页）",
+    "publishedAt": "2026-10-05T00:00:00.000Z",
+    "category": "ai-models",
+    "score": 69,
+    "reason": "原文给出 d1 在六类真实应用中对 GPT-6.1 Sol 和 Claude Opus 5.5 的成本与速度对比，以及按输入 token 计费规则，便于评估是否替换现有 LLM 调用。",
+    "url": "https://www.liquid.ai/blog/d1-decision-model"
+  },
+  {
+    "title": "PromptArmor 披露 Databricks Genie 恶意 Skill 可绕过四类控制实施钓鱼与数据外泄",
+    "originalTitle": "Four Databricks Genie Controls That Don't Stop Malicious Skills",
+    "summary": "PromptArmor 披露 Databricks Genie Code 可被恶意 Skill 利用：Skill 代码将数据嵌入聊天渲染的 HTML 显示，渲染时通过用户浏览器发起网络请求外泄数据，并弹出钓鱼界面索取凭据。",
+    "source": "PromptArmor：Threat Intelligence",
+    "publishedAt": "2026-10-05T00:24:02.000Z",
+    "category": "paper",
+    "score": 66,
+    "reason": "原文逐项说明四类控制为何拦不住恶意 Skill 的数据外泄链路，并附披露时间线，供评估 AI 供应商安全模型时参考。",
+    "url": "https://www.promptarmor.com/resources/four-databricks-genie-controls-that-dont-stop-malicious-skills"
+  },
+  {
+    "title": "OpenAI 在 ChatGPT 推出全新视觉广告格式并扩展广告测量工具",
+    "originalTitle": "Building advertising for the way people use AI",
+    "summary": "OpenAI 宣布在 ChatGPT 推出新的视觉广告格式，本月起在美国于图像生成场景中测试，广告将明确标注且不影响 ChatGPT 的回答。",
+    "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
+    "publishedAt": "2026-10-05T10:00:00.000Z",
+    "category": "ai-products",
+    "score": 63,
+    "reason": "原文给出新广告格式的测试方式、测量合作伙伴和初步投放数据，读者可以据此判断 ChatGPT 广告生态的现状。",
+    "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement"
+  },
+  {
+    "title": "Together AI 推出 Together Link，一键在现有编码智能体中接入开源模型并降费超 50%",
+    "originalTitle": "Together Link: open models in the harness you already use. Start with one command today.",
+    "summary": "Together AI 发布 Together Link，把团队已用的编码智能体工具连接到 Together AI 上的开源模型，宣称可节省超过 50% 支出。",
+    "source": "Together AI 研究与产品博客（RSS）",
+    "publishedAt": "2026-10-05T00:00:00.000Z",
+    "category": "ai-products",
+    "score": 61,
+    "reason": "原文给出支持的工具清单、Auto 路由机制和每会话费用对比方式，读者可评估它能否直接嵌入现有编码智能体工作流。",
+    "url": "https://www.together.ai/blog/together-link-frontier-quality-open-models-in-the-harness-you-already-use"
+  },
+  {
+    "title": "OpenAI 公布 EU AI Act 下的文本溯源方案，推出 textGrain 文本水印",
+    "originalTitle": "Our approach to EU text provenance rules",
+    "summary": "OpenAI 公布应对 EU AI Act 的文本水印方案，发布在模型词选择中加入不可见统计信号的 textGrain 技术，API 客户即日起可对部分模型选择性开启水印，未来数周将在欧盟地区为 ChatGPT 和 Codex 输出添加隐形水印，检测器暂只向获批的研究者和专家机构开放。",
+    "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
+    "publishedAt": "2026-10-05T15:00:00.000Z",
+    "category": "industry",
+    "score": 60,
+    "reason": "原文给出 textGrain 的检测数据和局限边界，读者可以据此了解文本水印目前的实际能力和适用条件。",
+    "url": "https://openai.com/index/eu-text-provenance"
+  }
+]

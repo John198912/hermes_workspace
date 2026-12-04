@@ -1,0 +1,22 @@
+{
+  "policyVersion": "writing-shape-v3",
+  "generatedAt": "2026-11-13T17:11:58.099Z",
+  "status": "pass",
+  "checkedFiles": 1,
+  "failureCount": 0,
+  "warningCount": 0,
+  "scannedFiles": 1,
+  "reusedFiles": 0,
+  "failures": [],
+  "warnings": [],
+  "files": [
+    {
+      "file": "manuscript.md",
+      "status": "pass",
+      "failures": [],
+      "warnings": [],
+      "sha256": "fd6a6f75aafeff069d632a940574a544ffc549997bcdb0dd47265887e39421e0",
+      "reused": false
+    }
+  ]
+}

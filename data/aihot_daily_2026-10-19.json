@@ -1,0 +1,1168 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "mode": "all",
+    "category": null,
+    "window": "24h",
+    "q": null,
+    "by": "timeline",
+    "ordering": "timelineDesc"
+  },
+  "items": [
+    {
+      "id": "y97fynk0jttaodv3llf817lbx",
+      "title": "实测 Lovart 2.0 个人设计 Agent Arti：审美记忆、画布巡检与设计委托",
+      "originalTitle": "实测 Lovart 2.0，AI 设计终于可以打破千篇一律的模板化死板了",
+      "summary": "作者实测 Lovart 2.0 上线的个人设计 Agent Arti，它能读取用户过往项目的审美记忆和设计习惯，并在新项目中延续使用。文中用广东文创品牌和奶茶海报两个项目演示了 Arti 的设计调研、画布巡检找 bug、链接分享评论、记忆修改、Skill 保存，以及可定时执行、设定积分上限的设计委托功能，举例试运行选了霜降主题生成小红书海报。",
+      "source": {
+        "name": "X：卡尔的 AI 沃茨 (@aiwarts)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/y97fynk0jttaodv3llf817lbx",
+        "original": "https://x.com/aiwarts/status/2112182138393219301"
+      },
+      "publishedAt": "2026-10-19T14:00:38.000Z",
+      "discoveredAt": "2026-10-19T14:06:38.653Z",
+      "category": "tip",
+      "score": 60,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/y97fynk0jttaodv3llf817lbx"
+      }
+    },
+    {
+      "id": "xme9s9u1q2pn1bb7kd0wj1vnr",
+      "title": "八年关税战后，中国如何重塑美国进口供应链",
+      "originalTitle": "📈 Monday data: Who won the trade war?",
+      "summary": "Azeem Azhar 的 Monday Data 复盘八年关税战：美国自中国进口商品份额从 2010 年代中期的约 21% 降至今年夏天的约 8%，但中国通过将产能转移至越南、墨西哥等地实现关税跳跃。2020-2023 年，中资工厂贡献了越南对美出口的 25%，高于 2018-19 年的 11%。",
+      "source": {
+        "name": "Azeem Azhar：Exponential View（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/xme9s9u1q2pn1bb7kd0wj1vnr",
+        "original": "https://www.exponentialview.co/p/monday-data-who-won-the-trade-war"
+      },
+      "publishedAt": "2026-10-19T13:31:29.000Z",
+      "discoveredAt": "2026-10-19T14:05:32.891Z",
+      "category": "opinion",
+      "score": 31,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/xme9s9u1q2pn1bb7kd0wj1vnr"
+      }
+    },
+    {
+      "id": "tdcasw4dwhyzne3hxo3dmizmz",
+      "title": "黑客用 AI 智能体入侵 John Deere、SharkNinja 等超 100 家网站",
+      "originalTitle": "A hacker broke into John Deere and SharkNinja with an army of AI agents",
+      "summary": "AI 安全公司 Norforge 发现一名黑客用开源 AI 平台 Cairn 编排的智能体入侵了超过 100 个网站，据 Reuters 报道受害者包括 John Deere、SharkNinja 和 Cummins。",
+      "source": {
+        "name": "The Verge：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/tdcasw4dwhyzne3hxo3dmizmz",
+        "original": "https://www.theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins"
+      },
+      "publishedAt": "2026-10-19T13:58:41.000Z",
+      "discoveredAt": "2026-10-19T14:03:30.601Z",
+      "category": "industry",
+      "score": 77,
+      "selected": true,
+      "reason": "原文梳理了 Norforge 发现的暴露 Cairn 实例和受害企业回应，读者可以了解 AI 智能体大规模攻击的实际形态。",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/tdcasw4dwhyzne3hxo3dmizmz"
+      }
+    },
+    {
+      "id": "t41ymbh5firecod7cz71yp6vm",
+      "title": "AI 迎来个人媒体时代：Benj Edwards 谈用 Suno 和 Claude Code 为自己创作",
+      "originalTitle": "AI is ushering in an age of personal media",
+      "summary": "Benj Edwards 结合自己把约 50 段旧录音喂给 Suno v4.5 生成数百首个人歌曲、并用 Claude Code 创作多款自玩游戏的经历，提出 AI 正在催生不需要大众受众的个人媒体。文章指出当乐队成本趋近于零，创作可以只为取悦自己，并讨论这种趋势对创意产业和就业的可能冲击。",
+      "source": {
+        "name": "Timothy B. Lee：Understanding AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/t41ymbh5firecod7cz71yp6vm",
+        "original": "https://www.understandingai.org/p/ai-is-ushering-in-an-age-personal"
+      },
+      "publishedAt": "2026-10-19T13:33:47.000Z",
+      "discoveredAt": "2026-10-19T13:56:31.744Z",
+      "category": "opinion",
+      "score": 63,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/t41ymbh5firecod7cz71yp6vm"
+      }
+    },
+    {
+      "id": "ezjbo6ic6xfvpyxyghjekaude",
+      "title": "n8n 教程：在 NVIDIA DGX Spark 上离线运行全套 AI 工作流",
+      "originalTitle": "Run your n8n AI workflows on NVIDIA DGX Spark, with no cloud API",
+      "summary": "n8n 博客发布教程，讲解如何在一台 NVIDIA DGX Spark（128GB 统一内存）上部署七个本地模型，通过 LiteLLM 单一 OpenAI 兼容端点驱动 n8n 工作流，全程不调用云 API。",
+      "source": {
+        "name": "n8n Blog"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ezjbo6ic6xfvpyxyghjekaude",
+        "original": "https://blog.n8n.io/n8n-nvidia-dgx-spark/"
+      },
+      "publishedAt": "2026-10-19T13:22:17.000Z",
+      "discoveredAt": "2026-10-19T13:40:31.713Z",
+      "category": "tip",
+      "score": 66,
+      "selected": true,
+      "reason": "作者在自有 DGX Spark 上实测整套本地模型栈，给出内存分配、License 筛选和并发性能数据，可迁移到小型团队的私有化部署。",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ezjbo6ic6xfvpyxyghjekaude"
+      }
+    },
+    {
+      "id": "ebl13m9gich6kfjixzvfiw5bq",
+      "title": "Meta 详解 Prometheus 吉瓦级超集群：一期已完成并用于训练 Muse 模型",
+      "originalTitle": "Inside Prometheus: Meta’s Journey to a Gigawatt-Scale Supercluster",
+      "summary": "Meta 介绍其位于俄亥俄州 New Albany 的吉瓦级超集群 Prometheus，一期已建成并用于训练 Muse 系列基础模型，目标扩展到约 100 万张 GPU。",
+      "source": {
+        "name": "Meta Engineering Blog（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ebl13m9gich6kfjixzvfiw5bq",
+        "original": "https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/"
+      },
+      "publishedAt": "2026-10-19T13:00:10.000Z",
+      "discoveredAt": "2026-10-19T13:37:32.517Z",
+      "category": "tip",
+      "score": 66,
+      "selected": true,
+      "reason": "Meta 官方拆解其俄亥俄超集群的网络、散热与可靠性工程，读者可了解吉瓦级训练集群的实际运行细节。",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ebl13m9gich6kfjixzvfiw5bq"
+      }
+    },
+    {
+      "id": "ex9m7scvqzp3rt9cavcf0hisj",
+      "title": "微软扩展Project Perception管控智能体风险",
+      "originalTitle": "I recently wrote about why we need to treat models as insider risks, with security controls sitting outside the model itself.",
+      "summary": "我最近撰文谈到，为什么我们需要把模型视为内部风险，并将安全控制置于模型本身之外。\n\n今天，我们正把这一原则付诸实践：扩展 Project Perception，新增能力以帮助持续评估智能体风险、自适应调整权限并遏制威胁。\nhttps://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider/",
+      "source": {
+        "name": "X：Satya Nadella (@satyanadella)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ex9m7scvqzp3rt9cavcf0hisj",
+        "original": "https://x.com/satyanadella/status/2112168320946634932"
+      },
+      "publishedAt": "2026-10-19T13:05:44.000Z",
+      "discoveredAt": "2026-10-19T13:35:38.646Z",
+      "category": "ai-products",
+      "score": 41,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ex9m7scvqzp3rt9cavcf0hisj"
+      }
+    },
+    {
+      "id": "knk2galmleti2dw9rpdz7yb5n",
+      "title": "OpenBMB 提出 Trident 解决多模态检索文本偏好问题",
+      "originalTitle": "🔱 Why can irrelevant text outrank an image that actually contains the answer?",
+      "summary": "面壁智能 OpenBMB 提出 Trident，用多正样本视图 InfoNCE 联合训练文本、图像、融合三种视图，解决多模态检索器在图文混合语料上性能骤降的“Chaos in the Text”现象。",
+      "source": {
+        "name": "X：面壁智能 OpenBMB (@OpenBMB)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/knk2galmleti2dw9rpdz7yb5n",
+        "original": "https://x.com/OpenBMB/status/2112174429845504472"
+      },
+      "publishedAt": "2026-10-19T13:30:01.000Z",
+      "discoveredAt": "2026-10-19T13:34:36.624Z",
+      "category": "paper",
+      "score": 40,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/knk2galmleti2dw9rpdz7yb5n"
+      }
+    },
+    {
+      "id": "rbr1w8zq9iemkglglp72iuthp",
+      "title": "Microsoft 如何用 Project Perception 守护企业内部的 agentic insider",
+      "originalTitle": "Securing the agentic insider",
+      "summary": "Microsoft 提出用 Project Perception 管控企业内部数量快速增长的 agentic insider，通过身份、数据、云、端点、网络和运行时等传感器信号发现智能体并纳入管理。",
+      "source": {
+        "name": "Microsoft：Official Blog（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/rbr1w8zq9iemkglglp72iuthp",
+        "original": "https://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider/"
+      },
+      "publishedAt": "2026-10-19T13:00:02.000Z",
+      "discoveredAt": "2026-10-19T13:18:35.765Z",
+      "category": "opinion",
+      "score": 40,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/rbr1w8zq9iemkglglp72iuthp"
+      }
+    },
+    {
+      "id": "f6cnyr9kgnmhd8kmz5o4r4xtm",
+      "title": "Stripe 称 AI 智能体代购交易增长但仍未披露具体数字",
+      "originalTitle": "Stripe says AI agent purchases are adding up, but it won't share the numbers",
+      "summary": "Stripe 的支付服务 Link 被越来越多 AI 智能体用于替用户购物，9 月交易数增长 38 倍、支付量增长 20 倍，但 Stripe 未披露总量，且增长起点基数很小。",
+      "source": {
+        "name": "The Decoder：AI News（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/f6cnyr9kgnmhd8kmz5o4r4xtm",
+        "original": "https://the-decoder.com/stripe-says-ai-agent-purchases-are-adding-up-but-it-wont-share-the-numbers/"
+      },
+      "publishedAt": "2026-10-19T12:51:12.000Z",
+      "discoveredAt": "2026-10-19T13:08:34.911Z",
+      "category": "industry",
+      "score": 56,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/f6cnyr9kgnmhd8kmz5o4r4xtm"
+      }
+    },
+    {
+      "id": "ecblzkzea438gahwkhcq0fyex",
+      "title": "MiniMax 发布 M3.1 Flash：428B MoE 模型，输入 $0.15/1M tokens",
+      "originalTitle": "MiniMax Just Launched M3.1 Flash: 428B MoE Agentic Model at $0.15/M Input",
+      "summary": "MiniMax 发布 M3.1 Flash，428B 总参数、约 23B 激活的 MoE 多模态模型，上下文 100 万 tokens，定价 $0.15/$0.60 每 1M tokens，为 M3 的一半。",
+      "source": {
+        "name": "MarkTechPost（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ecblzkzea438gahwkhcq0fyex",
+        "original": "https://www.marktechpost.com/2026/10/19/minimax-m3-1-flash-release/"
+      },
+      "publishedAt": "2026-10-19T12:37:58.000Z",
+      "discoveredAt": "2026-10-19T13:07:37.722Z",
+      "category": "ai-models",
+      "score": 68,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ecblzkzea438gahwkhcq0fyex"
+      }
+    },
+    {
+      "id": "il2puph6hpw4bxsi60lch50of",
+      "title": "老板审美难敌KPI，AI或让小团队审美突围",
+      "originalTitle": "事实是老板有审美，重视体验也没有用。当一个项目上百人维护，老板一个人管不过来，又要把竞争压力作为 KPI 往下传达时。所有有可能增加数据的提案，无论多丑都会被端上来。不存在既要下面人背 KPI，又要老板自己能坚持审美的两全方案。",
+      "summary": "推文认为，上百人维护的项目里老板无法兼顾审美，竞争压力层层传导为KPI后，任何能提升数据的提案再丑也会被采纳，不存在既让下属背KPI又让老板坚持审美的两全方案。作者期待AI改变这一点：软件工程规模不再是竞争壁垒，坚持独特审美的小团队作品有望超越丑陋的巨无霸产品。引用推文补充称，中国产品过度竞争源于知识产权保护不足，抄袭成本低，并追问AI时代成本大降后能否出现既好看又好用且长期存活的产品。",
+      "source": {
+        "name": "X：Dash (@dashhuang)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/il2puph6hpw4bxsi60lch50of",
+        "original": "https://x.com/DashHuang/status/2112163813160333468"
+      },
+      "publishedAt": "2026-10-19T12:47:49.000Z",
+      "discoveredAt": "2026-10-19T13:05:36.297Z",
+      "category": "opinion",
+      "score": 46,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/il2puph6hpw4bxsi60lch50of"
+      }
+    },
+    {
+      "id": "g70p7z7saaij2j6gjq8obua80",
+      "title": "商汤发布 GPT-6-Astra 具身智能实证研究并开源 SenseNova-RoboRSI",
+      "originalTitle": "We release the most comprehensive 𝗲𝗺𝗽𝗶𝗿𝗶𝗰𝗮𝗹 𝘀𝘁𝘂𝗱𝘆 𝗼𝗳 𝗚𝗣𝗧-𝟲-𝗔𝘀𝘁𝗿𝗮’𝘀 𝗲𝗺𝗯𝗼𝗱𝗶𝗲𝗱 𝗶𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲 ac...",
+      "summary": "商汤发布迄今覆盖面最广的 GPT-6-Astra 具身智能实证研究，横跨 12 个仿真基准和 8 个真机平台，并同步开源 SenseNova-RoboRSI 框架和一个以约 1/50 推理成本运行的 27B 模型。",
+      "source": {
+        "name": "X：商汤 SenseTime (@SenseTime_AI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/g70p7z7saaij2j6gjq8obua80",
+        "original": "https://x.com/SenseTime_AI/status/2112166037936312671"
+      },
+      "publishedAt": "2026-10-19T12:56:40.000Z",
+      "discoveredAt": "2026-10-19T13:04:37.351Z",
+      "category": "paper",
+      "score": 64,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/g70p7z7saaij2j6gjq8obua80"
+      }
+    },
+    {
+      "id": "e736dog3ts07bvc84g5gov8lx",
+      "title": "OpenAI 员工介绍 ChatGPT Chrome 扩展，无需桌面应用即可操作浏览器标签页",
+      "originalTitle": "icymi: you can now get ChatGPT to work in your Chrome tabs without installing the desktop app 🙌",
+      "summary": "OpenAI 员工 Vaibhav Srivastav 介绍 ChatGPT 现在可通过 Chrome 扩展直接在浏览器标签页中工作，无需安装桌面应用，所有 ChatGPT 计划均可用。安装扩展后打开 chatgpt.com 或侧边栏即可使用，能基于已打开的标签页和已登录的网站做跨标签研究、产品对比和提问；Work 模式还能填表单、下载文件、整理报销和标签页，并可在后台运行。",
+      "source": {
+        "name": "X：Vaibhav Srivastav（OpenAI）(@reach_vb)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/e736dog3ts07bvc84g5gov8lx",
+        "original": "https://x.com/reach_vb/status/2112167632493269243"
+      },
+      "publishedAt": "2026-10-19T13:03:00.000Z",
+      "discoveredAt": "2026-10-19T13:04:37.315Z",
+      "category": "ai-products",
+      "score": 74,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/e736dog3ts07bvc84g5gov8lx"
+      }
+    },
+    {
+      "id": "kj5yboipm9173hc965tc3xttx",
+      "title": "AI智能体编写计量经济学代码",
+      "originalTitle": "Writing good STATA code was very important for my academic career. It looks like that skill is largely becoming obsolete. (Also take this...",
+      "summary": "写好STATA代码对我的学术生涯非常重要。看来这项技能正基本变得过时。（也提醒那些仍把AI当作聊天机器人而非智能体的学者们，一年来变化很大）https://cepr.org/voxeu/columns/letting-ai-agents-write-econometric-code",
+      "source": {
+        "name": "X：Ethan Mollick (@emollick)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/kj5yboipm9173hc965tc3xttx",
+        "original": "https://x.com/emollick/status/2112165213202157907"
+      },
+      "publishedAt": "2026-10-19T12:53:23.000Z",
+      "discoveredAt": "2026-10-19T13:02:36.152Z",
+      "category": "opinion",
+      "score": 35,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/kj5yboipm9173hc965tc3xttx"
+      }
+    },
+    {
+      "id": "ug39tqh4jcse9lojialeegkxt",
+      "title": "IBM 新课程讲解 AI 模型如何在 GPU、TPU、Cerebras、Groq、Spyre 等加速器上运行",
+      "originalTitle": "New course teaches how AI models run on modern accelerators",
+      "summary": "IBM Research 研究员 Kaoutar El Maghraoui 在 Coursera 推出六门课专项课程《Dataflow Architectures for AI: From Principles to Practice》。",
+      "source": {
+        "name": "IBM Research：AI"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ug39tqh4jcse9lojialeegkxt",
+        "original": "https://research.ibm.com/blog/coursera-dataflow-accelerator-architecture-specialization?utm_medium=rss&utm_source=rss"
+      },
+      "publishedAt": "2026-10-19T12:00:00.000Z",
+      "discoveredAt": "2026-10-19T12:55:39.901Z",
+      "category": "tip",
+      "score": 36,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ug39tqh4jcse9lojialeegkxt"
+      }
+    },
+    {
+      "id": "szf3v3re4888fzekwoohhu8b4",
+      "title": "AWS 发布 TorchNeuron：Trainium 的原生 PyTorch 后端",
+      "originalTitle": "Introducing TorchNeuron: Native PyTorch backend for AWS Trainium",
+      "summary": "AWS 宣布 TorchNeuron，一个面向 Trainium 的开源原生 PyTorch 后端，10 月 20 日起以 Apache 2.0 公开 Beta 发布于 github.com/aws-neuron/torch-neuronx。",
+      "source": {
+        "name": "PyTorch：Blog（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/szf3v3re4888fzekwoohhu8b4",
+        "original": "https://pytorch.org/blog/introducing-torchneuron-native-pytorch-backend-for-aws-trainium/"
+      },
+      "publishedAt": "2026-10-19T12:45:23.000Z",
+      "discoveredAt": "2026-10-19T12:55:35.449Z",
+      "category": "ai-products",
+      "score": 61,
+      "selected": true,
+      "reason": "原文给出了 TorchNeuron 的执行模式、分布式支持与实测覆盖情况，读者可以据此评估现有 PyTorch 工作流迁移到 Trainium 的成本。",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/szf3v3re4888fzekwoohhu8b4"
+      }
+    },
+    {
+      "id": "i0r1g7qvlac7grntb8x9r38ao",
+      "title": "MiniMax 正式发布 MiniMax M3.1 Flash，此前在 OpenRouter 上代号 Space Bunny",
+      "originalTitle": "Minimax officially announced MiniMax M3.1 Flash, formerly known as \"Space Bunny\" on OpenRouter.",
+      "summary": "MiniMax 官方宣布 MiniMax M3.1 Flash，即此前在 OpenRouter 上代号 Space Bunny 的模型。该模型 DeepSWE 得分 74%，官方称 Automation-Bench 62%、ALE 30%、BabyVision 91%，定价为每 1M input/output tokens $0.15/$0.60，缓存读取 $0.015/1M tokens，速度为 M3 的 3 倍、成本为其 1/3。模型权重将于 10 月 23 日放出，Minimax 还在准备发布 Pro 模型。",
+      "source": {
+        "name": "X：Testing Catalog (@testingcatalog)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/i0r1g7qvlac7grntb8x9r38ao",
+        "original": "https://x.com/testingcatalog/status/2112155774898040898"
+      },
+      "publishedAt": "2026-10-19T12:15:53.000Z",
+      "discoveredAt": "2026-10-19T12:33:37.806Z",
+      "category": "ai-models",
+      "score": 64,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/i0r1g7qvlac7grntb8x9r38ao"
+      }
+    },
+    {
+      "id": "u2prmxmuasivialh9pla8dqkr",
+      "title": "MIT 课程 MAS.S62「How To AI an AI」以四层演化框架系统讲解自演化 AI",
+      "originalTitle": "让 AI 自我进化：MIT 课程「How to AI an AI」——提示优化、Harness 演化、模型自博弈与任务生成四层演化",
+      "summary": "作者介绍 MIT Media Lab 2026 年秋季研究生课程 MAS.S62「How To AI an AI」，主题为自演化 AI，由 Paul Liang 开设，Kimi AI 提供 API 赞助。",
+      "source": {
+        "name": "X：邵猛 (@shao__meng)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/u2prmxmuasivialh9pla8dqkr",
+        "original": "https://x.com/shao__meng/status/2112157117125976508"
+      },
+      "publishedAt": "2026-10-19T12:21:13.000Z",
+      "discoveredAt": "2026-10-19T12:33:36.066Z",
+      "category": "tip",
+      "score": 60,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/u2prmxmuasivialh9pla8dqkr"
+      }
+    },
+    {
+      "id": "og8vcqpz5llts44dp69tr925c",
+      "title": "ChatGPT 和 Claude 可直接安装 Podwise 插件",
+      "originalTitle": "🔥 现在 ChatGPT 和 Claude 都可以直接使用 Plugins 安装 Podwise 处理 Podcast 信息了！",
+      "summary": "🔥 现在 ChatGPT 和 Claude 都可以直接使用 Plugins 安装 Podwise 处理 Podcast 信息了！",
+      "source": {
+        "name": "X：Saito 硬地骇客 (@SaitoWu)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/og8vcqpz5llts44dp69tr925c",
+        "original": "https://x.com/SaitoWu/status/2112153884013867220"
+      },
+      "publishedAt": "2026-10-19T12:08:22.000Z",
+      "discoveredAt": "2026-10-19T12:33:36.057Z",
+      "category": "ai-products",
+      "score": 30,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/og8vcqpz5llts44dp69tr925c"
+      }
+    },
+    {
+      "id": "ttqmznwajkbguw554c3tuo0j9",
+      "title": "OpenCode 揭晓 Space Bunny 实为 MiniMax M3.1 Flash，免费开放 3 天",
+      "originalTitle": "Space Bunny was MiniMax M3.1 Flash",
+      "summary": "OpenCode 宣布 Space Bunny 实为 MiniMax M3.1 Flash。该模型在 OpenCode 上连续 12 天排名第一，累计服务 106T tokens，现已上架 OpenCode，未来 3 天免费使用。",
+      "source": {
+        "name": "X：opencode (@opencode)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ttqmznwajkbguw554c3tuo0j9",
+        "original": "https://x.com/opencode/status/2112156205938626954"
+      },
+      "publishedAt": "2026-10-19T12:17:36.000Z",
+      "discoveredAt": "2026-10-19T12:32:38.817Z",
+      "category": "ai-products",
+      "score": 63,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ttqmznwajkbguw554c3tuo0j9"
+      }
+    },
+    {
+      "id": "i7rxlu9s84wpiiyposg0m3xdc",
+      "title": "MiniMax-M3.1-Flash 登陆 Code Arena WebDev 榜，开源模型第 12 名",
+      "originalTitle": "MiniMax-M3.1-Flash by @MiniMax_AI is live in the Code Arena: WebDev. It debuts at #12 among open models with 1588 pts (#32 overall). It a...",
+      "summary": "Arena 宣布 MiniMax-M3.1-Flash 上线 Code Arena: WebDev 榜单，以 1588 分在开源模型中排第 12（总榜第 32），并将 MiniMax 带到所有实验室第 12 名。",
+      "source": {
+        "name": "X：Arena (@arena)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/i7rxlu9s84wpiiyposg0m3xdc",
+        "original": "https://x.com/arena/status/2112156275282968930"
+      },
+      "publishedAt": "2026-10-19T12:17:52.000Z",
+      "discoveredAt": "2026-10-19T12:32:35.192Z",
+      "category": "ai-models",
+      "score": 59,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/i7rxlu9s84wpiiyposg0m3xdc"
+      }
+    },
+    {
+      "id": "wrnv8dd428iozlj5xax99zbmj",
+      "title": "MiniMax 发布 M3.1 Flash，推理提速近三倍、用量成本降低 70%",
+      "originalTitle": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost",
+      "summary": "MiniMax 发布 MiniMax M3.1 Flash，匿名模型 Space Bunny 是其早期版本，曾处理超过 200 万亿 token。",
+      "source": {
+        "name": "MiniMax：Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/wrnv8dd428iozlj5xax99zbmj",
+        "original": "https://www.minimax.io/blog/minimax-m31f"
+      },
+      "publishedAt": "2026-10-18T16:00:00.000Z",
+      "discoveredAt": "2026-10-19T12:24:37.520Z",
+      "category": "ai-models",
+      "score": 70,
+      "selected": true,
+      "reason": "官方给出具体基准分数、推理速度和每百万 token 定价，读者可直接对比智能体任务的性价比变化。",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/wrnv8dd428iozlj5xax99zbmj"
+      }
+    },
+    {
+      "id": "rzxq05cue8jkdwulgfw3ez7f9",
+      "title": "Anthropic 拟设工人援助基金并保持控制权，Musk 以 SpaceX 股份回应",
+      "originalTitle": "Anthropic plans fund for workers threatened by AI, Musk counters with SpaceX shares for children",
+      "summary": "The Decoder 报道 Anthropic 计划设立一只全资 LLC 子公司基金，用于帮助受 AI 冲击的工人，估值每超出基准 50% 可获最多 2% 股份追加，公司称连同创始人承诺的 80% 股份等合计约 20% 股权投向公共利益。",
+      "source": {
+        "name": "The Decoder：AI News（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/rzxq05cue8jkdwulgfw3ez7f9",
+        "original": "https://the-decoder.com/anthropic-plans-fund-for-workers-threatened-by-ai-musk-counters-with-spacex-shares-for-children/"
+      },
+      "publishedAt": "2026-10-19T11:19:12.000Z",
+      "discoveredAt": "2026-10-19T12:07:35.384Z",
+      "category": "industry",
+      "score": 64,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/rzxq05cue8jkdwulgfw3ez7f9"
+      }
+    },
+    {
+      "id": "ge8u4t3ylw4iltpbj0m3d425h",
+      "title": "Neocloud 行业面临洗牌，Nvidia 被认为风险最大",
+      "originalTitle": "The neocloud shakeout is coming, and Nvidia has the most to lose",
+      "summary": "The Decoder 报道，数据中心与 neocloud 行业高管预计数百家 AI 云厂商中仅七到十家能在几年内存活，Firmus 撤回 IPO，CoreWeave 市值一周缩水约四分之一。",
+      "source": {
+        "name": "The Decoder：AI News（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ge8u4t3ylw4iltpbj0m3d425h",
+        "original": "https://the-decoder.com/the-neocloud-shakeout-is-coming-and-nvidia-has-the-most-to-lose/"
+      },
+      "publishedAt": "2026-10-19T11:33:36.000Z",
+      "discoveredAt": "2026-10-19T12:07:35.377Z",
+      "category": "industry",
+      "score": 73,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ge8u4t3ylw4iltpbj0m3d425h"
+      }
+    },
+    {
+      "id": "wofu7fzcykm1zwa4jzq7wbwc6",
+      "title": "OpenAI 测试 Aurora 图像模型，Anthropic 筹备 Claude Fable 5.5",
+      "originalTitle": "DAILY AI BRIEF 🗞 — Oct 19",
+      "summary": "OpenAI 在 Arena 上测试新的 Aurora 图像模型，此前 aurora-red、green、blue 三个 alpha 引用曾短暂出现在其 API 中。",
+      "source": {
+        "name": "X：Testing Catalog (@testingcatalog)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/wofu7fzcykm1zwa4jzq7wbwc6",
+        "original": "https://x.com/testingcatalog/status/2112150000268353983"
+      },
+      "publishedAt": "2026-10-19T11:52:56.000Z",
+      "discoveredAt": "2026-10-19T12:02:37.528Z",
+      "category": "industry",
+      "score": 33,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/wofu7fzcykm1zwa4jzq7wbwc6"
+      }
+    },
+    {
+      "id": "uqyf307epmmg7gamfiafxgov2",
+      "title": "Google Research 发布 Harness² 框架，让 Agent 在未见任务上自我改进 harness",
+      "originalTitle": "Can Agents improve their own harness on unseen tasks? The @GoogleResearch team released Harness², a framework that allows improve an harn...",
+      "summary": "Google Research 团队发布 Harness²，一个即插即用的递归 Agent harnessing 框架，围绕冻结模型改进执行 harness。流程为基线记录、Editor 起草候选编辑、Composer 合并有效编辑、Reflector 将经验存入库供后续任务调用。",
+      "source": {
+        "name": "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/uqyf307epmmg7gamfiafxgov2",
+        "original": "https://x.com/_philschmid/status/2112151309365268955"
+      },
+      "publishedAt": "2026-10-19T11:58:08.000Z",
+      "discoveredAt": "2026-10-19T12:01:39.548Z",
+      "category": "paper",
+      "score": 59,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/uqyf307epmmg7gamfiafxgov2"
+      }
+    },
+    {
+      "id": "ctz5ebzmkl8l4v8i4z2yuaf5s",
+      "title": "OpenRouter 揭晓匿名模型 Space Bunny 实为 MiniMax M3.1 Flash",
+      "originalTitle": "Stealth model reveal 🐰",
+      "summary": "OpenRouter 宣布匿名模型 Space Bunny 的真实身份是 MiniMax 的 M3.1 Flash。该模型在匿名期间连续 10 天位居 OpenRouter 榜首，处理 56.7T token，是其运行过的匿名模型中用量最高的。Space Bunny 于 10 月 5 日下线，现已以 M3.1 Flash 之名回归，未来 72 小时免费。",
+      "source": {
+        "name": "X：OpenRouter (@OpenRouter)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ctz5ebzmkl8l4v8i4z2yuaf5s",
+        "original": "https://x.com/OpenRouter/status/2112152045461680591"
+      },
+      "publishedAt": "2026-10-19T12:01:04.000Z",
+      "discoveredAt": "2026-10-19T12:01:39.539Z",
+      "category": "ai-products",
+      "score": 61,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ctz5ebzmkl8l4v8i4z2yuaf5s"
+      }
+    },
+    {
+      "id": "yxzufnd2asn6t5whp5j2zp8el",
+      "title": "民主党人认为，严管 AI 或能为其赢得选举优势",
+      "originalTitle": "Democrats think cracking down on AI could give them an edge",
+      "summary": "民主党有望在 11 月中期选举中夺回国会至少一院，届时将掌握委员会主导权，可传唤 AI 公司 CEO 作证并要求提交内部文件。与民主党结盟的超级政治行动委员会 Tomorrow Together 上周在摇摆选区投入 400 万美元广告，抨击共和党候选人在 AI 议题上脱节。民调显示，特朗普与国会共和党人推动的禁止各州监管 AI 的主张比数据中心更不受欢迎。",
+      "source": {
+        "name": "The Verge：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/yxzufnd2asn6t5whp5j2zp8el",
+        "original": "https://www.theverge.com/policy/1013113/democrats-ai-midterms"
+      },
+      "publishedAt": "2026-10-19T12:00:00.000Z",
+      "discoveredAt": "2026-10-19T12:01:36.310Z",
+      "category": "opinion",
+      "score": 50,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/yxzufnd2asn6t5whp5j2zp8el"
+      }
+    },
+    {
+      "id": "c7rhvoijilo0jhxgi3ojgx34d",
+      "title": "MiniMax 发布 M3.1 Flash：成本为 M3 的 1/3、速度 3 倍，10 月 23 日开放权重",
+      "originalTitle": "MiniMax M3.1 Flash: Space Performance + Bunny Speed",
+      "summary": "MiniMax 发布 M3.1 Flash，称其以 M3 的 1/3 成本和 3 倍速度达到前沿级智能体表现，Space Bunny 此前登顶全球榜单的版本即为 M3.1 Flash 早期版本。",
+      "source": {
+        "name": "X：MiniMax (@MiniMax_AI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/c7rhvoijilo0jhxgi3ojgx34d",
+        "original": "https://x.com/MiniMax_AI/status/2112150867868541221"
+      },
+      "publishedAt": "2026-10-19T11:56:23.000Z",
+      "discoveredAt": "2026-10-19T12:01:35.856Z",
+      "category": "ai-models",
+      "score": 63,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/c7rhvoijilo0jhxgi3ojgx34d"
+      }
+    },
+    {
+      "id": "te4dqtjvxi2qdw2wfdehpy5bj",
+      "title": "Meshy 万圣节 Midnight Mischief 活动开启",
+      "originalTitle": "🎃 Midnight Mischief is live! Oct 19–Nov 1",
+      "summary": "🎃 Midnight Mischief 上线了！10 月 19 日–11 月 1 日\n\n🪄 召唤师：创作并发布一个 3D 捣蛋鬼\n🖨️ 制作者：打印一个并晒出照片\n🏆 赢取 Bambu Lab P1S（或 30 卷耗材）、A1 mini 等！\n\n在 Meshy 上带 #MidnightMischief 标签发帖即可参与。",
+      "source": {
+        "name": "X：Meshy (@MeshyAI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/te4dqtjvxi2qdw2wfdehpy5bj",
+        "original": "https://x.com/MeshyAI/status/2112145737446535321"
+      },
+      "publishedAt": "2026-10-19T11:36:00.000Z",
+      "discoveredAt": "2026-10-19T12:01:35.848Z",
+      "category": "industry",
+      "score": 22,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/te4dqtjvxi2qdw2wfdehpy5bj"
+      }
+    },
+    {
+      "id": "ns2sv08s26b5gemd66fl6phfi",
+      "title": "Nathan Lambert：AGI 还需时日",
+      "originalTitle": "Trying to use the models for things outside of coding / ml, like making slides or coherent plans or longish content design, makes me feel...",
+      "summary": "尝试把模型用在编程/机器学习之外的事情上，比如做幻灯片、制定连贯的计划或较长的内容设计，让我觉得 AGI 的到来还得等上一阵。",
+      "source": {
+        "name": "X：Nathan Lambert (@natolambert)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ns2sv08s26b5gemd66fl6phfi",
+        "original": "https://x.com/natolambert/status/2112150477123043514"
+      },
+      "publishedAt": "2026-10-19T11:54:50.000Z",
+      "discoveredAt": "2026-10-19T12:01:35.732Z",
+      "category": "opinion",
+      "score": 33,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ns2sv08s26b5gemd66fl6phfi"
+      }
+    },
+    {
+      "id": "twpqljnbs1jjipqfpfapts0fd",
+      "title": "MiniMax 发布 M3.1 Flash：推理提速近 3 倍，成本降低 70%",
+      "originalTitle": "MiniMax M3.1 Flash：重新定义 Agent 的性能与成本",
+      "summary": "MiniMax 正式更新 M3.1 Flash，此前匿名处理超 200T Token 的 Space Bunny 即其早期版本。模型在 Agent 任务、编程、Computer Use 和网络安全上全面提升，DeepSWE v1.1 得 73.7%，OSWorld V2 得 61.7 分，CyberGym 得 82%，输出速度日常可达 200+ TPS。",
+      "source": {
+        "name": "公众号：MiniMax（稀宇科技）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/twpqljnbs1jjipqfpfapts0fd",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ%3D%3D&mid=2247489196&idx=1&sn=4c8b969db8bd136f47d7b1a7650790c4"
+      },
+      "publishedAt": "2026-10-19T11:20:35.000Z",
+      "discoveredAt": "2026-10-19T11:54:28.331Z",
+      "category": "ai-models",
+      "score": 64,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/twpqljnbs1jjipqfpfapts0fd"
+      }
+    },
+    {
+      "id": "xa2kr9hql12nrr8i24j8p4gw8",
+      "title": "Claude 做AI对齐教学游戏",
+      "originalTitle": "In The Diamond Age, Neal Stephenson imagined a book that invents games and stories to teach a little girl what she needs, as she grows. I...",
+      "summary": "在《钻石年代》中，Neal Stephenson 设想了一本书，它能发明游戏和故事，随着小女孩成长教她所需的知识。我尝试做了一个小版本。我把关于对齐的头脑风暴文档给了 Claude，让它做一个类似 Zelda 的游戏，教人们了解 AI 对齐。这是成果 🪁\n\n简版：它很擅长构建世界，但在理解玩家方面仍然较弱（详情见下）",
+      "source": {
+        "name": "X：Thomas Wolf（Hugging Face 联创/CSO） (@Thom_Wolf)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/xa2kr9hql12nrr8i24j8p4gw8",
+        "original": "https://x.com/Thom_Wolf/status/2112141448019644458"
+      },
+      "publishedAt": "2026-10-19T11:18:57.000Z",
+      "discoveredAt": "2026-10-19T11:31:39.320Z",
+      "category": "opinion",
+      "score": 34,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/xa2kr9hql12nrr8i24j8p4gw8"
+      }
+    },
+    {
+      "id": "ttdw8qwcwdyhaq0pzqndownbx",
+      "title": "PixVerse Canvas 生成汽车新纪元",
+      "originalTitle": "The Next Era of Cars...",
+      "summary": "汽车的新纪元……\n\n由 PixVerse Canvas 生成 @PixVerseCreator\n\n在下方探索完整的 Canvas 项目 ↓",
+      "source": {
+        "name": "X：PixVerse (@PixVerse)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ttdw8qwcwdyhaq0pzqndownbx",
+        "original": "https://x.com/PixVerse/status/2112136979664232644"
+      },
+      "publishedAt": "2026-10-19T11:01:12.000Z",
+      "discoveredAt": "2026-10-19T11:30:38.591Z",
+      "category": null,
+      "score": 22,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ttdw8qwcwdyhaq0pzqndownbx"
+      }
+    },
+    {
+      "id": "hhxk5gbg18sdkzhuml29srlwu",
+      "title": "可灵AI亮相ACFM 2026，聚焦Kling 4.0电影级能力",
+      "originalTitle": "From Oct 10 to 13, Kling AI joined ACFM 2026 for deep exchanges with the global film industry!",
+      "summary": "可灵AI于10月10日至13日参加ACFM 2026，与全球电影行业深度交流，重点围绕Kling 4.0的模型能力，汇聚亚洲顶尖电影人探讨故事驱动型AI的未来及其对专业电影制作的影响。可灵AI表示将持续推动AI视频融入专业制作流程，与全球创作者合作把生成式AI带入真实工作流。",
+      "source": {
+        "name": "X：可灵 Kling AI (@Kling_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/hhxk5gbg18sdkzhuml29srlwu",
+        "original": "https://x.com/Kling_ai/status/2112136489043947962"
+      },
+      "publishedAt": "2026-10-19T10:59:15.000Z",
+      "discoveredAt": "2026-10-19T11:29:37.095Z",
+      "category": "industry",
+      "score": 23,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/hhxk5gbg18sdkzhuml29srlwu"
+      }
+    },
+    {
+      "id": "pqqqv0uwnqqzeeq18yb745yeh",
+      "title": "实验项目 ContextCue：用 AI 保留跨团队协作中的上下文",
+      "originalTitle": "AI Changed How We Code. It Hasn’t Changed How We Work Together.",
+      "summary": "开发者构建实验项目 ContextCue，用 FFmpeg、Faster-Whisper 和 Qwen VL 等工具把会议录音、屏幕共享画面与决策理由整理成可随工作流转的共享上下文。它按请求或决策而非单场会议组织输出，以 Markdown 格式保存，便于人和语言模型读取。该项目针对分布式团队在编码前耗费大量时间对齐理解的问题，目前仍是实验。",
+      "source": {
+        "name": "O'Reilly Radar（热点 RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/pqqqv0uwnqqzeeq18yb745yeh",
+        "original": "https://www.oreilly.com/radar/ai-changed-how-we-code-it-hasnt-changed-how-we-work-together/"
+      },
+      "publishedAt": "2026-10-19T10:54:38.000Z",
+      "discoveredAt": "2026-10-19T11:16:37.870Z",
+      "category": "tip",
+      "score": 46,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/pqqqv0uwnqqzeeq18yb745yeh"
+      }
+    },
+    {
+      "id": "s0f2bkdrcrpoff1rg1bxgpbdp",
+      "title": "实测 Lovart 2.0 个人设计 Agent Arti：记忆、画布巡检与设计委托",
+      "originalTitle": "实测Lovart 2.0，AI设计终于可以打破千篇一律的模板化死板了",
+      "summary": "作者实测 Lovart 2.0 新上线的个人设计 Agent Arti，它能读取用户历史项目的审美记忆，在生成中自动调研视觉方向、自主纠错，并支持画布巡检和分享链接后在画布上直接评论。文中用广东文创品牌和奶茶秋季海报项目验证记忆复用，还试运行了一个每日饮品节点的设计委托任务；Lovart 2.0 中文版已全量上线。",
+      "source": {
+        "name": "公众号：卡尔的AI沃茨"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/s0f2bkdrcrpoff1rg1bxgpbdp",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247512399&idx=1&sn=8aad2f1c9fe7cf02a3f61fbfef1bd644"
+      },
+      "publishedAt": "2026-10-19T10:26:00.000Z",
+      "discoveredAt": "2026-10-19T11:03:21.559Z",
+      "category": "ai-products",
+      "score": 61,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/s0f2bkdrcrpoff1rg1bxgpbdp"
+      }
+    },
+    {
+      "id": "ojrfrutuqbfj8sv7wh8nqojcj",
+      "title": "Nebius AI Builder Program 扩展至欧洲，提供 1000 万美元算力资助",
+      "originalTitle": "Nebius has expanded its AI Builder Program to Europe, offering $10M in combined compute grants from NVIDIA, Accel, and other European VCs.",
+      "summary": "Nebius 将其 AI Builder Program 扩展至欧洲，联合 NVIDIA、Accel 及其他欧洲 VC 提供总计 1000 万美元的算力资助、资金和社区项目支持。",
+      "source": {
+        "name": "X：Testing Catalog (@testingcatalog)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ojrfrutuqbfj8sv7wh8nqojcj",
+        "original": "https://x.com/testingcatalog/status/2112130950008062088"
+      },
+      "publishedAt": "2026-10-19T10:37:14.000Z",
+      "discoveredAt": "2026-10-19T11:01:23.089Z",
+      "category": "industry",
+      "score": 35,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ojrfrutuqbfj8sv7wh8nqojcj"
+      }
+    },
+    {
+      "id": "hlpco1c6mgqsgauec3sn6y5mz",
+      "title": "央视总台《红色密码》《峨眉》携手火山引擎 Seedance 探索真人实拍加 AI 制作模式",
+      "originalTitle": "中央广播电视总台官宣新剧，探索真人实拍+Seedance制作模式",
+      "summary": "中央广播电视总台在 10 月 18 日上海浦东举行的全国中短剧大会上，亮相《红色密码》《峨眉》两部中短剧，将与火山引擎合作探索真人实拍结合 Seedance 大模型的制作模式。这是火山引擎「Seedance 影视合作计划」的首个落地项目，该计划于今年 9 月面向全球专业影视项目发布，提供 Token 补贴、宣发资源及技术与工具支持。",
+      "source": {
+        "name": "公众号：火山引擎"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/hlpco1c6mgqsgauec3sn6y5mz",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI0NzU1NzI5NQ%3D%3D&mid=2247544974&idx=1&sn=d893ba0f9a799110a826a59d0febb899"
+      },
+      "publishedAt": "2026-10-19T09:54:49.000Z",
+      "discoveredAt": "2026-10-19T10:34:56.153Z",
+      "category": "industry",
+      "score": 57,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/hlpco1c6mgqsgauec3sn6y5mz"
+      }
+    },
+    {
+      "id": "hdymmkxhqhudn0cb7fi0kmsqp",
+      "title": "DeepSeek 合并团队成立产品部",
+      "originalTitle": "DeepSeek has merged its Harness, Web, App and Platform teams into a new Product Department, led by the former head of the Harness team, C...",
+      "summary": "DeepSeek 已将其 Harness、Web、App 和 Platform 团队合并为一个新的产品部门，由原 Harness 团队负责人崔天翼领导。\n\n目前，他们正在招聘新的产品设计师，旨在提升消费者体验。",
+      "source": {
+        "name": "X：X.PIN (@thexpin)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/hdymmkxhqhudn0cb7fi0kmsqp",
+        "original": "https://x.com/thexpin/status/2112121758811562346"
+      },
+      "publishedAt": "2026-10-19T10:00:43.000Z",
+      "discoveredAt": "2026-10-19T10:30:22.588Z",
+      "category": "industry",
+      "score": 49,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/hdymmkxhqhudn0cb7fi0kmsqp"
+      }
+    },
+    {
+      "id": "itrihwhnlkd38ygjosgw059ok",
+      "title": "MiniMax 将发布 M3.1-Flash",
+      "originalTitle": "Minimax is preparing to release MiniMax-M3.1-Flash, as outlined in the API reference docs.",
+      "summary": "MiniMax 正准备发布 MiniMax-M3.1-Flash，API 参考文档中已有说明。\n\n> “MiniMax-M3.1-Flash——具备 1M 上下文窗口和可调思考深度的前沿多模态编程模型。”\n\n> “可调思考深度”似乎是 3.1 系列将提供的一项新特性。\n\n即将到来 👀",
+      "source": {
+        "name": "X：Testing Catalog (@testingcatalog)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/itrihwhnlkd38ygjosgw059ok",
+        "original": "https://x.com/testingcatalog/status/2112128538019065979"
+      },
+      "publishedAt": "2026-10-19T10:27:39.000Z",
+      "discoveredAt": "2026-10-19T10:30:22.581Z",
+      "category": "ai-models",
+      "score": 34,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/itrihwhnlkd38ygjosgw059ok"
+      }
+    },
+    {
+      "id": "e4044t7zxbjdnlwbp0pmmdnki",
+      "title": "小红书世界杯音画质保障实战：4K 直播与回放的画质增强、转码与多端适配",
+      "originalTitle": "【世界杯专题03】让 4K 抵达每一块屏幕：世界杯音画质保障实战",
+      "summary": "小红书技术团队分享世界杯赛事音画质保障实践，直播链路采用轻量实时分支、回放采用离线模型，联合优化使直播码率降低约 15%、4K 增强档回放码率降低 13.3%。超高清档位增强转码速度提升 57 倍以上，可见性档转码速度提升约 79.4%。回放通过自研 Upmix 上变换以杜比全景声输出，并按终端渲染能力选择音轨。",
+      "source": {
+        "name": "公众号：小红书技术（dots.llm）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/e4044t7zxbjdnlwbp0pmmdnki",
+        "original": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg%3D%3D&mid=2247496704&idx=1&sn=c748f43b7be11ef29fa3bdcc78a720d3"
+      },
+      "publishedAt": "2026-10-19T10:01:45.000Z",
+      "discoveredAt": "2026-10-19T10:14:23.715Z",
+      "category": "tip",
+      "score": 38,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/e4044t7zxbjdnlwbp0pmmdnki"
+      }
+    },
+    {
+      "id": "upbjaf1lqw0dy4f4pskeceju1",
+      "title": "DIU 代理主任 Travis Metz 谈无人机主导计划",
+      "originalTitle": "Drone Dominance",
+      "summary": "刚升任 DIU 代理主任的 Travis Metz 做客 WarTalk，谈他过去一年负责的 Drone Dominance Program。节目由 Hudson Institute 高级研究员 Bryan Clark 与退役 Green Beret Justin McIntosh 共同主持。",
+      "source": {
+        "name": "ChinaTalk（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/upbjaf1lqw0dy4f4pskeceju1",
+        "original": "https://www.chinatalk.media/p/drone-dominance"
+      },
+      "publishedAt": "2026-10-19T10:04:01.000Z",
+      "discoveredAt": "2026-10-19T10:06:32.309Z",
+      "category": null,
+      "score": 20,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/upbjaf1lqw0dy4f4pskeceju1"
+      }
+    },
+    {
+      "id": "n33l4jb6t0cyk2ozn74kap41g",
+      "title": "昆仑万维方汉率队走进广东以色列理工学院开展2027届校招宣讲",
+      "originalTitle": "昆仑万维走进广东以色列理工学院：链接全球，共创未来",
+      "summary": "昆仑万维董事长兼CEO方汉于10月14日率校招团队走进广东以色列理工学院，开展2027届校园招聘宣讲与校企交流，并在宣讲后现场面试入围学生。方汉介绍，公司2025年营收81.98亿元，其中94%来自海外，今年海外收入占比预计提升至99%，业务覆盖100多个国家和地区，全球月活用户接近4亿。",
+      "source": {
+        "name": "公众号：昆仑万维（天工）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/n33l4jb6t0cyk2ozn74kap41g",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI1MzE1NDc3Mg%3D%3D&mid=2247510626&idx=2&sn=c398f0befeabff1554e53aed65df1282"
+      },
+      "publishedAt": "2026-10-19T09:30:56.000Z",
+      "discoveredAt": "2026-10-19T10:03:45.470Z",
+      "category": "industry",
+      "score": 22,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/n33l4jb6t0cyk2ozn74kap41g"
+      }
+    },
+    {
+      "id": "hhtjxgn3yl5hfj60a9gujovsm",
+      "title": "SkyProduction 天工工作台发布官方资产库，6000 多套人设、场景、道具资产可复用",
+      "originalTitle": "省下 80% 的素材时间：SkyProduction天工工作台官方资产库正式发布",
+      "summary": "SkyProduction 天工工作台 10 月 19 日正式推出官方资产库，开放 6000 多套人设、场景、道具资产，支持标签筛选、预览和跨项目复用。资产库将一次性素材沉淀为可搜索、可再创作的创作资产，官方称可省下 80% 的素材时间。",
+      "source": {
+        "name": "公众号：昆仑万维（天工）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/hhtjxgn3yl5hfj60a9gujovsm",
+        "original": "https://mp.weixin.qq.com/s?__biz=MzI1MzE1NDc3Mg%3D%3D&mid=2247510626&idx=1&sn=c1c48da99659ed94bb6c347ec52f2fb8"
+      },
+      "publishedAt": "2026-10-19T09:30:56.000Z",
+      "discoveredAt": "2026-10-19T10:03:45.457Z",
+      "category": "ai-products",
+      "score": 49,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/hhtjxgn3yl5hfj60a9gujovsm"
+      }
+    },
+    {
+      "id": "andb7mmza3w87h6c2205nqrk1",
+      "title": "Meshy 模型在 Blender 中打造起飞场景",
+      "originalTitle": "Everything Is Taking Off 🚀",
+      "summary": "一切都在起飞 🚀\n\n沙发。浴缸。购物车。\n全部获准起飞。\n在 Meshy 中生成并贴图模型，然后在 Blender 中搭建场景。\n\n接下来我们该让什么飞上天？",
+      "source": {
+        "name": "X：Meshy (@MeshyAI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/andb7mmza3w87h6c2205nqrk1",
+        "original": "https://x.com/MeshyAI/status/2112117812860997668"
+      },
+      "publishedAt": "2026-10-19T09:45:02.000Z",
+      "discoveredAt": "2026-10-19T09:58:31.909Z",
+      "category": "tip",
+      "score": 23,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/andb7mmza3w87h6c2205nqrk1"
+      }
+    },
+    {
+      "id": "dibe0w5ojzwuaur5u12kkktcn",
+      "title": "自变量发布 X2Real 仿真到现实机器人基准",
+      "originalTitle": "Meet X2Real—a sim-to-real benchmark for generalist robot policies, built on @NVIDIARobotics Isaac Lab-Arena - an open-source framework fo...",
+      "summary": "自变量推出 X2Real，一个基于 NVIDIA Isaac Lab-Arena 的通用机器人策略 sim-to-real 基准，覆盖 10 个能力维度、44 个分层长程任务，从视觉与语言推理到精细操作、双臂协作和工具使用。",
+      "source": {
+        "name": "X：自变量 X Square (@XSquareRobot)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/dibe0w5ojzwuaur5u12kkktcn",
+        "original": "https://x.com/XSquareRobot/status/2112112528495108269"
+      },
+      "publishedAt": "2026-10-19T09:24:02.000Z",
+      "discoveredAt": "2026-10-19T09:28:36.733Z",
+      "category": "paper",
+      "score": 38,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/dibe0w5ojzwuaur5u12kkktcn"
+      }
+    },
+    {
+      "id": "rv2gymgzw7h624dxhy098r2uo",
+      "title": "Princeton 与 Google 论文提出 JevAgentHarness，用 4B 决策模型分担 LLM 智能体例行决策",
+      "originalTitle": "New Princeton Univ + Google paper finds that the decision model most accurate on isolated questions solved only 69.5% of agent tasks, wh...",
+      "summary": "Princeton 与 Google 等机构的论文提出 JevAgentHarness，用小型决策模型回答智能体中的多选例行决策，仅在置信度低于阈值时交给 LLM。",
+      "source": {
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/rv2gymgzw7h624dxhy098r2uo",
+        "original": "https://x.com/rohanpaul_ai/status/2112107486098473471"
+      },
+      "publishedAt": "2026-10-19T09:04:00.000Z",
+      "discoveredAt": "2026-10-19T09:28:34.436Z",
+      "category": "paper",
+      "score": 58,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/rv2gymgzw7h624dxhy098r2uo"
+      }
+    },
+    {
+      "id": "n20nkoljnfqhbpvnthe4mjkf1",
+      "title": "MiniMax-M3.1-Flash 即将发布",
+      "originalTitle": "Welcome back. Space Bunny. 🚀",
+      "summary": "欢迎回来。太空兔。🚀\nMiniMax-M3.1-Flash 即将到来。",
+      "source": {
+        "name": "X：MiniMax (@MiniMax_AI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/n20nkoljnfqhbpvnthe4mjkf1",
+        "original": "https://x.com/MiniMax_AI/status/2112111925975032241"
+      },
+      "publishedAt": "2026-10-19T09:21:38.000Z",
+      "discoveredAt": "2026-10-19T09:27:31.455Z",
+      "category": "ai-models",
+      "score": 24,
+      "selected": false,
+      "reason": null,
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/n20nkoljnfqhbpvnthe4mjkf1"
+      }
+    }
+  ],
+  "page": {
+    "count": 50,
+    "hasMore": true,
+    "nextCursor": "it3.eyJhIjoxNzkyNDAyMDUxNDU1LCJpIjoibjIwbmtvbGpuZnFoYnB2bnRoZTRtamtmMSIsImMiOiI2OTY2YzIwZTk4NTAifQ"
+  }
+}

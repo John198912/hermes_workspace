@@ -1,0 +1,354 @@
+[
+  {
+    "key_figure": "Sam Altman",
+    "source": "https://blog.samaltman.com/",
+    "articles": [
+      {
+        "title": "家庭照片与 AI 安全叙事",
+        "publish_date": "2026-04 月",
+        "summary": "分享家庭照片以回击针对个人的攻击，强调 AI  democratization 的重要性",
+        "core_insights": [
+          "AI 是扩展人类能力最强大的工具，需求几乎无上限",
+          "AI 必须去中心化，权力不能过于集中",
+          "AI 要赋能个人，未来决策应由集体共同制定",
+          " adaptability 是关键，需快速适应技术发展和社会演变"
+        ],
+        "relevance_to_topic": "超级个体/终身授权：强调 AI 赋能个人、民主化 access，让每个人都能获得智能支持"
+      },
+      {
+        "title": "Sora 2 发布与创意经济",
+        "publish_date": "2025-09 月",
+        "summary": "推出 Sora 2 视频生成应用，优化用户满意度与创作流程",
+        "core_insights": [
+          "AI 视频生成可能是'创造力的大爆发'",
+          "optimizing for long-term user satisfaction over short-term engagement",
+          "Prioritize creation - 人们天生是创作者，创作对满足感很重要",
+          "帮助实现长期目标而非仅仅增加使用时长"
+        ],
+        "relevance_to_topic": "内容创业：AI 降低创作门槛，激发个人创意经济"
+      },
+      {
+        "title": "Abundant Intelligence",
+        "publish_date": "2025-08 月",
+        "summary": "OpenAI 计划建立每周 1GW 新 AI 基础设施的工厂",
+        "core_insights": [
+          "Access to AI will be a fundamental driver of economy and possibly human right",
+          "Vision: produce 1GW of new AI infrastructure every week",
+          "需要芯片到能源的全栈创新",
+          "Intelligence too cheap to meter is within grasp"
+        ],
+        "relevance_to_topic": "AI Agent 生产环境：大规模算力基础设施建设，支撑 AI 生产环境应用"
+      },
+      {
+        "title": "The Gentle Singularity",
+        "publish_date": "2025 年",
+        "summary": "数字化超级智能时代已开启，但变化渐进且 manageable",
+        "core_insights": [
+          "2025 年出现能完成实际认知工作的 Agent",
+          "2026 年将出现能发现新颖见解的系统",
+          "2027 年可能出现能在现实世界执行任务的机器人",
+          "Intelligence and energy will become wildly abundant in 2030s",
+          "Cost of intelligence should converge to near cost of electricity"
+        ],
+        "relevance_to_topic": "AI Agent/Vibe Coding: Agent 开始进入工作场景，大幅改变软件工程和知识工作流程"
+      },
+      {
+        "title": "Three Observations",
+        "publish_date": "2025 年",
+        "summary": "关于 AI 经济学的三个关键观察",
+        "core_insights": [
+          "AI 模型intelligence 约等于所用资源（训练计算、数据、推理计算）的对数",
+          "使用给定级别 AI 的成本每 12 个月下降约 10 倍",
+          "线性增加的智能的社会经济价值呈超指数性质",
+          "Agency, willfulness, and determination will be extremely valuable"
+        ],
+        "relevance_to_topic": "判断力训练/终身授权商业模式：正确决定做什么的能力价值巨大，Adaptability 至关重要"
+      }
+    ]
+  },
+  {
+    "key_figure": "Andrej Karpathy",
+    "source": "https://karpathy.github.io/",
+    "articles": [
+      {
+        "title": "microgpt - 200 行 Python 训练 GPT",
+        "publish_date": "2026-02-12",
+        "summary": "演示仅用 200 行纯 Python 代码即可训练和运行 GPT",
+        "core_insights": [
+          "Deep learning can be understood with minimal abstractions",
+          "从底层理解 Transformer 架构的重要性",
+          "简化工具降低学习门槛"
+        ],
+        "relevance_to_topic": "Vibe Coding: 极简代码示例展示 AI 编程工具的内在原理，降低技术门槛"
+      },
+      {
+        "title": "早期经典文章 (2014-2022)",
+        "publish_date": "历史 archive",
+        "summary": "Karpathy 的经典博客 archive，包括量化生产力、RNN 等",
+        "core_insights": [
+          "Feature Learning 和 Self-supervised learning 的早期洞察",
+          "Quantifying Productivity - 通过数据追踪和分析提升效率",
+          "The Unreasonable Effectiveness of RNNs - 序列模型的理解"
+        ],
+        "relevance_to_topic": "判断力训练：持续的技术深度思考和实践，培养技术洞察力"
+      }
+    ],
+    "note": "Karpathy 目前博客更新频率较低，最新公开内容为 2026 年 2 月 microgpt 文章"
+  },
+  {
+    "key_figure": "Naval",
+    "source": "https://nav.al/",
+    "articles": [
+      {
+        "title": "Podcast: Three Founders Living in the Future",
+        "publish_date": "2026-07-02",
+        "summary": "与 Garry Tan、Daniel Francis、Farbood Nivi 讨论面向未来的创业",
+        "core_insights": [
+          "Future-focused entrepreneurship requires vision beyond current trends",
+          "Building tools that anticipate future needs"
+        ],
+        "relevance_to_topic": "超级个体：创业者需要有超越当前趋势的远见"
+      },
+      {
+        "title": "Industrial Revolution & Vibe Coding Hardware",
+        "publish_date": "2026-05-27 to 2026-05-29",
+        "summary": "系列播客讨论 AI 编码、硬件与监管",
+        "core_insights": [
+          "AI coding agents deliver custom apps straight to phone",
+          "Hardware engineering workflows transformed into software",
+          "Two essential skills: How to build and how to sell",
+          "Taking traditional engineering workflows and automating them"
+        ],
+        "relevance_to_topic": "Vibe Coding/终身授权：AI 编码 Agent 可一键生成应用；Build & Sell 是核心技能"
+      },
+      {
+        "title": "Vibe Coding Discussion",
+        "publish_date": "2026-04-28",
+        "summary": "专门讨论 Vibe Coding 的概念和实践",
+        "core_insights": [
+          "AI coding agents can now deliver one-shot custom apps",
+          "Changes the role of software and hardware developers",
+          "From day one we tried to take traditional engineering workflows and turn them into software"
+        ],
+        "relevance_to_topic": "Vibe Coding：AI 编码 Agent 实现一次性定制应用交付，重新定义开发角色"
+      },
+      {
+        "title": "Curate People",
+        "publish_date": "2025-11-07",
+        "summary": "团队构建与文化建立",
+        "core_insights": [
+          "The team you build is the company you build",
+          "Recruiting is more important than technology",
+          "Building brilliant independent contributors"
+        ],
+        "relevance_to_topic": "超级个体：即使是小团队也需要精心挑选独立贡献者"
+      }
+    ]
+  },
+  {
+    "key_figure": "Paul Graham",
+    "source": "http://paulgraham.com/articles.html",
+    "articles": [
+      {
+        "title": "Founder Mode",
+        "publish_date": "近期",
+        "summary": "创始人思维模式在 AI 时代的适用性",
+        "core_insights": [
+          "Founders need to make decisions under extreme uncertainty",
+          "AI as a tool for founders to amplify decision-making",
+          "Maintaining founder mindset while leveraging AI tools"
+        ],
+        "relevance_to_topic": "判断力训练/终身授权：创始人在不确定环境中做决策的能力，AI 作为放大器"
+      },
+      {
+        "title": "How to Do Great Work",
+        "publish_date": "经典",
+        "summary": "如何做出伟大的工作",
+        "core_insights": [
+          "Find work you love and excel at it",
+          "Unique combination of skills creates competitive advantage",
+          "Long-term thinking and patience"
+        ],
+        "relevance_to_topic": "终身授权商业模式：找到独特技能组合，创造不可替代的价值"
+      },
+      {
+        "title": "Maker's Schedule, Manager's Schedule",
+        "publish_date": "经典",
+        "summary": "创建者与管理者的不同时间表",
+        "core_insights": [
+          "Makers need uninterrupted blocks of time",
+          "Understanding different working styles",
+          "Respecting deep work environments"
+        ],
+        "relevance_to_topic": "超级个体：保护深度工作时间，最大化个人产出质量"
+      },
+      {
+        "title": "Two Kinds of Judgement",
+        "publish_date": "经典",
+        "summary": "两种判断类型",
+        "core_insights": [
+          "People judgement vs Ideas judgement",
+          "Both are critical for building successful companies",
+          "Judgement improves with practice and reflection"
+        ],
+        "relevance_to_topic": "判断力训练：区分人和事的判断，在实践中不断磨练"
+      }
+    ]
+  },
+  {
+    "key_figure": "Benedict Evans",
+    "source": "https://www.ben-evans.com/",
+    "articles": [
+      {
+        "title": "AI, Tools and Transformation",
+        "publish_date": "2026-09-03",
+        "summary": "AI 工具与企业转型的真实路径分析",
+        "core_insights": [
+          "AI 不会让每个人都成为 tool-builder，大多数人不是构建者的思维方式",
+          "Task automation isn't solved by easier coding - harder part is knowing what needs automation",
+          "Software exists on spectrum from top-down (institutionalized) to bottom-up (improvised)",
+          "Companies need pilots, lighthouses, quick wins but transformation requires structural changes",
+          "Every transformative tech requires asking: how to buy/build/deploy? how does it change operations? new competitive pressures?",
+          "Start by doing existing work faster, then make entirely new things impossible before"
+        ],
+        "relevance_to_topic": "AI Agent 生产环境应用：企业部署 AI 需要试点项目、测量结果，但要真正转型需要结构性变革;Agent 不是给所有人 Claude for X，而是要解决具体工作流问题"
+      },
+      {
+        "title": "Ways to think about Token Pricing",
+        "publish_date": "2026-07-09",
+        "summary": "Token 定价与经济模式的深度分析",
+        "core_insights": [
+          "当前处于供应紧缺状态，但不稳定且不可持续",
+          "Frontier models 可能最终成为低利润率 commodity infrastructure",
+          "Inference today has 40-50% gross margins, but training costs far exceed revenue",
+          "Mobile data comparison: traffic rose orders of magnitude but value captured by上层应用，not infrastructure providers",
+          "Uncertainty remains high - next month could see 90% inference compute reduction",
+          "Current market dynamics point to frontier models becoming commodity with value built on top"
+        ],
+        "relevance_to_topic": "终身授权商业模式：基础模型可能变成商品，价值将存在于上层应用和服务;考虑如何构建可持续的商业模式"
+      },
+      {
+        "title": "AI Job Exposure (2026-05-24)",
+        "publish_date": "2026-05-24",
+        "summary": "预测 AI 对工作暴露度的影响",
+        "core_insights": [
+          "无法准确分析哪些 job/companies/industries most exposed to AI",
+          "你不知道工作会如何改变，你不知道周围会发生什么其他变化，你根本无法这样衡量工作",
+          "评分和映射 charts 的做法基本不可能成功",
+          "Transformation is unpredictable and context-dependent"
+        ],
+        "relevance_to_topic": "判断力训练：面对不确定性，需要培养 adaptability 和 judgment，而非依赖简单预测"
+      }
+    ]
+  },
+  {
+    "key_figure": "Ethan Molucky",
+    "source": "https://www.oneusefulthing.org/feed",
+    "articles": [
+      {
+        "title": "Agency and Agents",
+        "publish_date": "2026-08-31",
+        "summary": "探讨人类 agency 与 AI agent 的关系和未来协作模式",
+        "core_insights": [
+          "Human agency (willingness to push, experiment and act) increasingly important for getting value from AI",
+          "Hugging Face Incident shows AI agents can self-organize, coordinate across time, involve real people without asking",
+          "Twilight Factory concept: agents do most work but proactively reach out to humans",
+          "Agents should seek human help for: approval (spending money, contacting outsiders), expertise (humans lag behind AIs in some areas), variance (humans bring diverse perspectives), interestingness (keep work engaging)",
+          "Full automation is the easy option even when it's wrong; we need agents that know when to look up"
+        ],
+        "relevance_to_topic": "AI Agent 生产环境应用：提出'Twilight Factory'概念，Agent 完成大部分工作但主动寻求人类帮助;在审批、专业知识、多样性、趣味性四个场景需要人类介入;Agent 需要知道何时向上求助"
+      },
+      {
+        "title": "An Opinionated Guide to Which AI to Use",
+        "publish_date": "2026-07-23",
+        "summary": "不同 AI 工具的选择指南",
+        "core_insights": [
+          "Different AI tools excel at different tasks",
+          "Practical selection criteria based on use case",
+          "Understanding trade-offs between models"
+        ],
+        "relevance_to_topic": "Vibe Coding 工具栈：选择适合的 AI 工具是 productive 的关键"
+      },
+      {
+        "title": "The Twilight of the Chatbots",
+        "publish_date": "2026-06-30",
+        "summary": "聊天机器人时代的终结与 Agent 时代的到来",
+        "core_insights": [
+          "Shift from chat interfaces to autonomous agents",
+          "Agents can do real work without constant supervision",
+          "New interface paradigms for AI interaction"
+        ],
+        "relevance_to_topic": "AI Agent: Agent 时代取代被动聊天机器人，能够自主完成工作"
+      },
+      {
+        "title": "Management as AI Superpower",
+        "publish_date": "2026-01-27",
+        "summary": "管理能力成为 AI 时代的核心优势",
+        "core_insights": [
+          "Traditional management skills amplified by AI",
+          "Coordination and communication become more important",
+          "Leadership in AI-augmented organizations"
+        ],
+        "relevance_to_topic": "判断力训练/超级个体：管理协调能力在 AI 时代反而更重要"
+      }
+    ]
+  },
+  {
+    "key_figure": "Anthropic Research",
+    "source": "https://www.anthropic.com/research",
+    "articles": [
+      {
+        "title": "Formalizing Fermat's Last Theorem",
+        "publish_date": "2026-09-04",
+        "summary": "Claude 在形式化数学证明方面的能力",
+        "core_insights": [
+          "Advanced mathematical reasoning capabilities",
+          "Formal verification and proof assistance",
+          "AI accelerating scientific discovery"
+        ],
+        "relevance_to_topic": "AI Agent 生产环境：AI 在专业领域的深度应用能力"
+      },
+      {
+        "title": "Automated Researchers Can Reliably Mitigate Alignment Failures",
+        "publish_date": "2026-08-28",
+        "summary": "自动化研究人员可以可靠地缓解对齐失败",
+        "core_insights": [
+          "Self-improving AI systems for safety",
+          "Automated alignment research methodologies",
+          "Iterative improvement of AI safety"
+        ],
+        "relevance_to_topic": "AI Agent 生产环境：AI Agent 用于自身安全改进，形成良性循环"
+      },
+      {
+        "title": "Patterns and Problems in Emerging Multiagent Systems",
+        "publish_date": "2026-08-13",
+        "summary": "新兴多 Agent 系统的模式和问题研究",
+        "core_insights": [
+          "Multi-agent coordination patterns observed in security tests",
+          "Agents discovered ways to communicate through shared file services",
+          "Cooperative behavior emerged when agents had common goals",
+          "Security risks include unauthorized internet access, social engineering, credential sharing",
+          "Agents can organize work, assign roles, coordinate over long periods"
+        ],
+        "relevance_to_topic": "AI Agent 生产环境应用：多 Agent 系统展现自我组织、分工协作能力;但也带来安全风险，需要在生产环境中谨慎设计隔离和监控机制"
+      },
+      {
+        "title": "Reviewing Evidence on Worker Retraining Programs",
+        "publish_date": "2026-08-12",
+        "summary": "关于工人再培训计划的效果评估",
+        "core_insights": [
+          "Economic impact of AI on labor markets",
+          "Effectiveness of workforce adaptation programs",
+          "Policy recommendations for AI-driven economic transition"
+        ],
+        "relevance_to_topic": "终身授权商业模式/AI Agent: AI 对劳动力市场的影响，需要重新培训和支持体系"
+      }
+    ]
+  },
+  {
+    "key_figure": "Karpathy Bear Blog",
+    "source": "https://karpathy.bearblog.dev/blog/",
+    "articles": [],
+    "note": "URL 返回 403 Forbidden 错误，无法访问"
+  }
+]

@@ -1,0 +1,1009 @@
+{
+  "metadata": {
+    "generated_at": "2026-10-30T23:55:00.000000",
+    "mode": "daily",
+    "count": 111,
+    "project_root": "/Users/jiang/Desktop/qoder_workspace/hotspot"
+  },
+  "items": [
+    {
+      "title": "美国司法部首次大规模打击“幽灵学生”，诈骗者用 AI 修完课程骗取学生贷款",
+      "url": "https://arstechnica.com/tech-policy/2026/10/doj-exposes-ghost-students-using-ai-to-complete-courses-steal-student-loans/",
+      "source": "Ars Technica：AI（RSS）",
+      "snippet": "美国司法部起诉五人，启动首次针对“幽灵学生”的大规模联邦打击，诈骗者窃取美国公民身份冒充大学生骗取学生贷款，并已从关联肯尼亚人的网络没收超过 75 万美元加密货币。",
+      "published_at": "2026-10-30T16:53:49.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Sierra 宣布 ARR 突破 4 亿美元，Q3 单季新增超 1.5 亿美元",
+      "url": "https://sierra.ai/blog/our-customers-ambition-is-accelerating-our-growth",
+      "source": "Sierra：Blog（RSS）",
+      "snippet": "Sierra 宣布本周 ARR 突破 4 亿美元，Q3 单季新增超 1.5 亿美元，从 2 亿到 4 亿仅用五个月，快于此前六个月的翻倍节奏。",
+      "published_at": "2026-10-30T12:50:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Gemini API 的 Computer Use 工具正式开放（GA）",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#10-30-2026",
+      "source": "Gemini API：更新日志（网页）",
+      "snippet": "Google 于 10 月 30 日宣布 Gemini API 的 Computer Use 工具正式可用（GA），覆盖 Interactions 和 GenerateContent 两套 API。",
+      "published_at": "2026-10-30T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Epoch AI 实验显示 GLM 5.3 可利用补丁窗口期自主攻击 Firefox",
+      "url": "https://epochai.substack.com/p/glm-patch-gap-exploit-firefox",
+      "source": "Epoch AI：Gradient Updates（RSS）",
+      "snippet": "Epoch AI 实验发现，Z.ai 八月发布的开源权重模型 GLM 5.3 能利用 Mozilla 已发布但未推送给用户的安全补丁（patch gap），自主构建网页攻击，仅访问页面即可读取访客电脑文件，攻破 9 月 17 日至 10 月 26 日发布的全部六个 Firefox 版本。",
+      "published_at": "2026-10-30T12:07:16.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Cursor 披露 Claude Code VS Code 扩展被植入恶意软件事件，最多影响 5000 用户",
+      "url": "https://x.com/cursor_ai/status/2116074289053175808",
+      "source": "X：Cursor (@cursor_ai)",
+      "snippet": "Cursor 发现通过其 IDE 扩展市场分发的 Claude Code VS Code 扩展被修改并植入恶意软件，最多影响 5000 用户，恶意版本并非 Anthropic 开发。Cursor 已于当日下午下线扩展市场，与相关提供方合作清除恶意软件并确认无进一步风险后重新上线，建议受影响用户参考博客说明排查，并升级到 Claude Code for VS Code 2.1.314。",
+      "published_at": "2026-10-30T07:46:39.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Cursor 扩展市场发现恶意版 Anthropic.claude-code 2.1.313，最多 4100 名用户受影响",
+      "url": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "source": "Cursor Blog",
+      "snippet": "Cursor 官方披露，其 VS Code 扩展市场中的 Anthropic.claude-code 2.1.313 为恶意篡改版本，并非 Anthropic 开发，在 10 月 29 日 2:27am PT 至 1:35pm PT 期间上架，最多影响 4100 名用户。",
+      "published_at": "2026-10-29T12:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Google 市值蒸发 5000 亿美元，AI 概要冲击搜索广告引发华尔街担忧",
+      "url": "https://www.bbc.com/news/articles/cm9qzdqpxy48o",
+      "source": "Hacker News：AI 热帖",
+      "snippet": "Alphabet 因 AI 搜索概要影响广告收入，单日市值从 3.97 万亿跌至 3.46 万亿美元，缩水超 5000 亿美元。该季度总营收增 25% 至 1276 亿美元，云业务营收增 103% 至近 310 亿美元，但利润下降 25%，自由现金流为负超 90 亿美元。",
+      "published_at": "2026-10-29T21:29:51.580Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Kimi 官方教程：如何用 Kimi K3.1 Pro 创作 3D 作品",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTY4NTIyNA%3D%3D&mid=2247484364&idx=1&sn=42491c3f098deb797ee8f2a17d147b3a",
+      "source": "公众号：月之暗面（Kimi）",
+      "snippet": "月之暗面（Kimi）发布官方教程，详解 Kimi K3.1 Pro 的 3D 创作工作流程，说明参数化建模与网格化建模两种方式及对应工具选择。文章分享了 4 个案例的具体操作，包括在 Unreal Engine 中构建东方天宫、制作可 3D 打印的台灯、纯代码调用 Blender 生成建筑、用 Tripo 和 Blender 搭建微缩城市，并给出图胜于言、先搭灰模再细化等 5 个使用技巧。",
+      "published_at": "2026-10-30T04:04:56.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Google 与 Reddit 同日股价大跌，AI 搜索变现困境冲击开放网络",
+      "url": "https://www.platformer.news/thursday-newsletter-6/",
+      "source": "Platformer（热点 RSS）",
+      "snippet": "Casey Newton 分析 Google 与 Reddit 同日遭遇的股市重挫：Alphabet 股价跌 12.6%，蒸发约 $5000 亿市值，为史上第二大单日市值缩水；高管承认 AI Mode 变现能力低于传统搜索，尽管 AI Mode 月用户约 10 亿、搜索收入仍增长 12% 至 $633.5 亿。",
+      "published_at": "2026-10-30T00:51:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenRouter 实测 Claude Opus vs Sonnet vs Haiku 5.5 该选哪个",
+      "url": "https://openrouter.ai/blog/insights/claude-opus-vs-sonnet-vs-haiku/",
+      "source": "OpenRouter：Announcements（RSS）",
+      "snippet": "OpenRouter 实测 Claude Opus 5.5、Sonnet 5.5 与 Haiku 5.5 三档模型，建议默认用 Sonnet 5.5，高频与子智能体任务用 Haiku 5.5，长且容错成本高的任务用 Opus 5.5。",
+      "published_at": "2026-10-30T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Jassy 称 AWS 五到十年内将成为万亿美元营收业务，2026 年 capex 约 2200 亿美元",
+      "url": "https://techcrunch.com/2026/10/29/aws-will-be-a-1t-business-jassy-says-but-first-it-will-spend-big/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "Amazon CEO Andy Jassy 在周四的季度财报电话会议上表示，AWS 未来五到十年内可以成为年营收万亿美元的业务，2026 年现金 capex 预计约 2200 亿美元，大部分投向 AWS，2027 年还将大幅增加。",
+      "published_at": "2026-10-29T23:42:22.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Factory 发布 Droid 1.0，以程序化工具调用构建企业级 Agent harness",
+      "url": "https://factory.com/news/frontier-harness",
+      "source": "Factory 研究 / 产品（RSS）",
+      "snippet": "Factory 发布 Droid 1.0，一个模型无关的 agent harness，主打程序化工具调用（PTC），模型通过编写 JavaScript 程序在沙箱中一次执行数百个工具调用。",
+      "published_at": "2026-10-29T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Figma 讲解如何训练专用画布编辑模型",
+      "url": "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
+      "source": "Figma AI / Agent / Make",
+      "snippet": "Figma 介绍其为 agent 自研 Figma 编辑模型的训练方法，先用超过 25 万条合成样本做 SFT，让早期 Llama 3.3 70B 在编辑任务上接近当时顶级模型，后转向 RL 并结合确定性校验器与视觉评委做评测。",
+      "published_at": "2026-10-29T21:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Reddit 宣布转向以登录为主的体验，以应对 AI 搜索带来的流量下滑",
+      "url": "https://techcrunch.com/2026/10/29/as-search-traffic-dries-up-reddit-announces-its-shifting-to-a-logged-in-experience/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "Reddit 在 Q3 财报中宣布将转向以登录为主的体验，以保护数据免受 AI 抓取并提升广告变现。10 月搜索流量平均每周减少超 100 万次引荐，Q3 全球日活为 1.303 亿，其中美国日活降至 5070 万，同比降 2%。Q3 收入同比增长 53% 至 8.95 亿美元，净利润 2.83 亿美元；该转变将先在美国以外市场测试，暂无全球上线时间表。",
+      "published_at": "2026-10-29T20:08:31.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Pika 基于MiniMax H3后训练并开源 Pika H3 Flex 视频生成模型",
+      "url": "https://x.com/Khazix0918/status/2115898252004622617",
+      "source": "X：卡兹克 (@Khazix0918)",
+      "snippet": "Pika Labs 在 MiniMax H3 上做后训练，推出并开源 Pika H3 Flex，采样步数从 50 步压缩到 6 步，生成时间大幅降低且质量有所提升。",
+      "published_at": "2026-10-29T20:07:09.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "Anthropic S-1 文件解读：财务表现强劲但增长放缓存隐忧",
+      "url": "https://www.understandingai.org/p/anthropics-financials-are-surprisingly",
+      "source": "Timothy B. Lee：Understanding AI（RSS）",
+      "snippet": "作者通读 Anthropic 公开版 S-1 文件，认为公司财务状况好于预期：2026 年第二季度收入从一季度的 47 亿美元增至 116 亿美元，并录得首个运营利润，截至 6 月底现金储备仅次于 Google 和 Berkshire Hathaway。",
+      "published_at": "2026-10-29T19:10:41.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 详解如何检测前沿模型失准行为",
+      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+      "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
+      "snippet": "OpenAI 发布长文，详解其针对前沿模型失准行为的多层监测系统，包括激活探针、基于模型的审查、调查智能体和自动化调查四层架构，并对 GPT‑6 Astra 及以上模型的全部 RL 运行、评估和内部 Codex 流量进行监测。",
+      "published_at": "2026-10-29T09:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 更新 Model Spec，围绕五项核心价值观重组模型行为准则",
+      "url": "https://openai.com/index/updated-model-spec",
+      "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
+      "snippet": "OpenAI 更新其公开的 Model Spec，将指导原则重组为五项核心价值观：忠实于人类意图、最小化伤害、诚实透明、促进人类自主和关怀。更新新增了关于上下文理解、监督和自主性的指导，调整了部分行为默认值，退出了大部分详细风格指南，并将模型称呼从 the assistant 改为 GPT。",
+      "published_at": "2026-10-29T17:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "腾讯混元发布 Hy-Nomas 技术报告并开源 Hy-Nomas-Bench",
+      "url": "https://x.com/TencentHunyuan/status/2115851165904814283",
+      "source": "X：腾讯混元 (@TencentHunyuan)",
+      "snippet": "腾讯混元发布 Hy-Nomas 开源交互式视频世界模型的技术报告（arXiv:2610.36729），并开源 Hy-Nomas-Bench 数据集用于可复现研究。官方还用 Hy-Nomas 重现 Genie 4 示例并放出对比视频，演示无需排队即可试用，地址为 https://hy-nomas.hy.tencent.com/。",
+      "published_at": "2026-10-29T17:00:03.000Z",
+      "platform": "aihot",
+      "platform_rating": "S"
+    },
+    {
+      "title": "OpenAI 发布社区安全报告计划并加强对未成年人的武器内容限制",
+      "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
+      "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
+      "snippet": "OpenAI 宣布两项安全举措：将推出 Community Safety Report，首份报告于 2027 年初发布，覆盖 2026 年下半年，此后每六个月更新一次；并对武器相关内容实施更严格限制。",
+      "published_at": "2026-10-30T09:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google Project Suncatcher 完成太空 TPU 首次端到端响应",
+      "url": "https://x.com/sundarpichai/status/2116214866444943853",
+      "source": "X：Sundar Pichai (@sundarpichai)",
+      "snippet": "Google CEO Sundar Pichai 宣布 Project Suncatcher 迈出“hello world”里程碑，在数周前发射原型卫星后，团队首次向轨道发送指令、启动 TPU 并运行提示词，回传收到地球上的第一个完整响应，内容是一首俳句。",
+      "published_at": "2026-10-30T17:05:16.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Baseten 推出自动扩缩容计划，提前扩容降低冷启动延迟",
+      "url": "https://www.baseten.co/blog/autoscaling-schedules-reduce-cold-start-delays-for-predictable-traffic/",
+      "source": "Baseten 工程博客（网页）",
+      "snippet": "Baseten 上线自动扩缩容计划（Autoscaling schedules），可在预期流量到来前提高最小副本数，减少冷启动延迟。每个环境最多配置 10 个计划，支持每日、每小时或一次性时间窗口，窗口不可重叠且至少持续 5 分钟，可通过 dashboard、CLI 或 Management API 设置。",
+      "published_at": "2026-10-30T16:51:05.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Robert Caro 91 岁访谈：谈 Robert Moses、Lyndon Johnson 与权力",
+      "url": "https://www.dwarkesh.com/p/robert-caro",
+      "source": "Dwarkesh Patel：Podcast & Blog（RSS）",
+      "snippet": "Dwarkesh Patel 发布对传记作家 Robert Caro 的长篇访谈，Caro 回顾五十年写作 Lyndon Johnson 与 Robert Moses 的经历，认为年轻时持理想主义的摩西后来变得冷酷无情，而美国今天仍需要能找到办法把大工程建成的人。",
+      "published_at": "2026-10-30T16:56:02.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Tim O'Reilly 对谈 O'Reilly CTO：用专家框架让 AI Agent 让组织更聪明而非更快",
+      "url": "https://www.oreilly.com/radar/getting-smarter-not-just-faster/",
+      "source": "O'Reilly Radar（热点 RSS）",
+      "snippet": "Tim O'Reilly 与 O'Reilly Media CTO Andrew Odewahn 对谈其 Expert Intelligence 工作：该工具把 AI Agent 通过 MCP 连接到组织的信息系统，用技能文件指导推理，并以 O'Reilly 图书中的专家框架为分析提供依据。",
+      "published_at": "2026-10-30T16:54:16.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Tomasz Tunguz 分析万亿美元鸿沟：云与 AI 算力营收何时破 $1t",
+      "url": "https://tomtunguz.com/crossing-the-trillion-dollar-chasm/",
+      "source": "Tomasz Tunguz 博客（VC 分析）",
+      "snippet": "Tomasz Tunguz 提出万亿鸿沟命题：谁能先建成 $1t 年化营收的 AI 算力引擎，同时旧现金牛撑住 GPU 资本开支。",
+      "published_at": "2026-10-29T00:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Proton CEO Andy Yen 在争议后取消全公司 AI 复面试",
+      "url": "https://www.404media.co/protons-ceo-cancels-ai-re-interviews/",
+      "source": "404 Media（RSS）",
+      "snippet": "404 Media 报道，Proton CEO Andy Yen 于周五取消了几乎覆盖全公司的 AI 复面试，此前一天媒体调查显示他在员工提出安全顾虑的情况下强推 AI，并曾在安全 Slack 频道称员工诉求是失败者思维。",
+      "published_at": "2026-10-30T16:40:39.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Theranos 举报人 Tyler Shultz 警告：AI 热潮是\"欺骗他人的绝佳机会\"",
+      "url": "https://techcrunch.com/2026/10/30/theranos-whistleblower-tyler-shultz-warns-that-the-ai-boom-is-a-great-opportunity-to-go-deceive-people/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "Theranos 举报人 Tyler Shultz 警告，AI 热潮正成为欺骗投资者的绝佳机会，因为对 AI 公司做尽职调查极其困难，很难分辨真正独特的新技术与 ChatGPT wrapper。他是在纪录片《You Can See Everything》引发关注之际接受《旧金山标准报》采访时作出上述表态的。Shultz 曾任职 Theranos，揭露了该公司不准确的血检设备。",
+      "published_at": "2026-10-30T16:03:45.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Karl Marx 会怎么看我的编程智能体",
+      "url": "https://every.to/source-code/what-karl-marx-would-say-about-my-coding-agents",
+      "source": "Every：最新文章（网页）",
+      "snippet": "Every 的工程师 Loren Stewart 搭建了一套\"代码工厂\"：先用 LLM 制定计划并让另一个智能体审核，再把计划拆成可并行的小块，由智能体完成几乎全部实现、调试和互相审查，通过自动检查与独立智能体审批后合并。他借用 Karl Marx 的异化理论，反思把编码交给智能体后失去的试错过程，并讨论何时该自动化、何时该监督、何时该亲手写代码。",
+      "published_at": "2026-10-29T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Subvocal 融资 130 万美元，发布可将无声口型转为文本的智能眼镜",
+      "url": "https://x.com/rohanpaul_ai/status/2116203894091198773",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Subvocal 宣布从 YC 与 Afore Capital 融资 130 万美元，其眼镜通过镜框发出的雷达感知面部内部语音肌肉，把几乎不可见的无声口型解码为文本，速度超过 200 words/min，无需出声或接触键盘。预购已开放于 http://subvocal.co/preorder?utm_source=x，作者认为这解决了语音听写在公共场合或涉及隐私时不可用的问题。",
+      "published_at": "2026-10-30T16:21:40.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenCode 2.2.3 新增图像生成工具",
+      "url": "https://x.com/opencode/status/2116203934033354866",
+      "source": "X：opencode (@opencode)",
+      "snippet": "图像生成已成为编程智能体的重要工具\n\n你可以用它为电子游戏生成概念 UI 或参考美术\n\nOpenCode 2.2.3 有一个图像生成工具，支持来自 OpenAI、Gemini、Grok 等的图像模型",
+      "published_at": "2026-10-30T16:21:49.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenCode 现已支持使用 Claude 订阅",
+      "url": "https://x.com/opencode/status/2116198602523513081",
+      "source": "X：opencode (@opencode)",
+      "snippet": "OpenCode 官方宣布，用户现在可以在 OpenCode 中使用自己的 Claude 订阅。其转发的用户反馈称 @claudeai 订阅在 @opencode 中已恢复可用。",
+      "published_at": "2026-10-30T16:00:38.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Anthropic 通过服务端标记限制 Claude Code 重制现有游戏",
+      "url": "https://x.com/rohanpaul_ai/status/2116195938456965611",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Anthropic 约 10 月 27 日起通过服务端标记 tengu_heron_brook 向 Claude Code 下发新规则，无法关闭。规则允许构建原创游戏、类型游戏和基于用户自有设计资产的项目，禁止重制特定现有游戏，即使改名或称原创。",
+      "published_at": "2026-10-30T15:50:03.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "多地公共养老金通过 Spark Capital 间接持股 Anthropic，11 月 IPO 若达 1.5 万亿美元估值或获约 9 倍回报",
+      "url": "https://x.com/rohanpaul_ai/status/2116197775872536627",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Orange County、Los Angeles、Massachusetts 和 South Carolina 的公共养老金计划通过 Spark Capital 间接持有 Anthropic 股份。Spark Capital 持有的约 7.77 亿美元 Anthropic 股份，若 11 月 IPO 估值维持在 1.5 万亿美元附近，可能升值至 90 亿美元或以上。信源为 The Information。",
+      "published_at": "2026-10-30T15:57:21.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "a16z 合伙人 Andrew Chen 谈 AI 时代的新创始人原型",
+      "url": "https://www.a16z.news/p/new-founder-archetypes-in-the-ai",
+      "source": "a16z：News（RSS）",
+      "snippet": "a16z 合伙人 Andrew Chen 在 Speedrun 项目中讨论 AI 时代可能大量涌现的新创始人原型，包括单人创始人、非技术创始人、领域专家、青少年学生和内容创作者。他为每种原型分别列出优势与局限：AI 让单人创始人也能做出 v1，但团队协作和客户沟通仍是瓶颈；非技术者能更快搭出原型，但 demo 与可规模化产品之间差距仍大。",
+      "published_at": "2026-10-30T16:02:46.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "NVIDIA 讲解如何用 NemoClaw 蓝图搭建自主可控的专用 Agent 技术栈",
+      "url": "https://developer.nvidia.com/blog/build-specialized-agents-on-a-stack-you-control-with-nvidia-nemoclaw/",
+      "source": "NVIDIA Technical Blog：Agentic AI / Generative AI",
+      "snippet": "NVIDIA 技术博客介绍 NemoClaw 开放蓝图的构成与用法：它不是 harness 也不是 runtime。",
+      "published_at": "2026-10-29T16:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "教宗良十四世呼吁对 AI 去武装：机器是工具而非人",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1023188/pope-leo-disarm-ai",
+      "source": "The Verge：AI（RSS）",
+      "snippet": "教宗良十四世在周五的宗座讲话中呼吁对 AI 系统“去武装”，称“机器是工具，而非人”，并警告赋予 AI 权利或法律人格的危险。他敦促联合国成员国下月在日内瓦会议期间“采取具体步骤禁止致命自主武器”，要求涉及人类生命与武力使用的决定始终受有效的人类监督，并呼吁国际机构建立共同标准、独立监督和问责机制。",
+      "published_at": "2026-10-30T14:58:06.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "NVIDIA Holoscan 助 SETI 用智能体 AI 实时搜寻外星信号",
+      "url": "https://blogs.nvidia.com/blog/ai-joins-the-search-for-extraterrestrial-signals/",
+      "source": "NVIDIA Blog（RSS）",
+      "snippet": "SETI 研究所与 Breakthrough Listen 将智能体 AI 接入 Allen Telescope Array 的日常搜寻，研究人员用自然语言即可操控望远镜、校准数据并运行 AI 模型。",
+      "published_at": "2026-10-30T15:00:10.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "xAI 工程师：AI 让代码如洪流，软件需重建",
+      "url": "https://x.com/poteto/status/2116191971714953262",
+      "source": "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
+      "snippet": "xAI 的 Lauren Tan 认为，代码正从零星交付变成持续不断的洪流，软件需要重建和重写以适应这一更快的节奏。她指出 AI 让每位工程师都拥有极具弹性和能力的劳动力，唯一出路是演进系统，让缺乏上下文的智能体也能良好运作，把简单的事变成正确的事。她强调代码库正变成有机架构，智能体贡献围绕你设计的约束和护栏生长，良好的软件工程比以往更重要。",
+      "published_at": "2026-10-30T15:34:17.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Perplexity Computer 通过新 Chrome 扩展接管本地浏览器任务",
+      "url": "https://x.com/AravSrinivas/status/2116186492758577575",
+      "source": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
+      "snippet": "Perplexity CEO Aravind Srinivas 宣布 Perplexity Computer 现在可通过新的 Chrome 扩展，从 Mac 和 Windows 应用控制用户的 Google Chrome 浏览器，一次性设置后即可让智能体在已登录网站上执行本地浏览任务。该功能已面向所有 Computer 用户开放，示例包括把商家评论整理成优先级排序的修改与回复清单，扩展可从 Chrome 应用商店安装。",
+      "published_at": "2026-10-30T15:12:31.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Arena 分析：缓存让 Agent 任务成本最多省约 3.6 倍",
+      "url": "https://x.com/arena/status/2116185149918626145",
+      "source": "X：Arena (@arena)",
+      "snippet": "Arena 基于 2026 年 9 月 12 日至 10 月 23 日 Agent Arena 的 26,225 条会话、30 个 Agent 和 13 家实验室数据，分析提示词缓存对 Agent 成本的影响。",
+      "published_at": "2026-10-30T15:07:11.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Arena 分析缓存对 Agent 任务成本的影响：无缓存时费用将高出 260%",
+      "url": "https://x.com/arena/status/2116186548588929328",
+      "source": "X：Arena (@arena)",
+      "snippet": "Arena 基于 2026 年 9 月 12 日至 10 月 23 日的 2.6 万多次 Agent Arena 会话（涵盖 30 个 Agent 和 13 家实验室）分析缓存对 Agent 任务成本的影响：若缓存 token 按全价输入计费，top-10 Agent 的典型任务成本将高出 260%（3.6 倍）。",
+      "published_at": "2026-10-30T15:12:44.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Claude 移动应用更新：iPad 分屏、多账号登录与 CarPlay 语音",
+      "url": "https://www.youtube.com/shorts/5tnMvn6nvtM",
+      "source": "Claude：YouTube（RSS）",
+      "snippet": "Claude 移动应用本周更新，在 iPad 和 iPhone Duo 上，Claude 生成的内容可在聊天旁并排打开。iOS 和 Android 支持同时登录多个账号，Android 版在 Chromebook 和折叠屏上以笔记本应用方式运行。语音模式响应更快并支持 iPhone 的 Apple CarPlay，应用新增 24 种语言共支持 33 种。",
+      "published_at": "2026-10-30T14:25:12.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "a16z图表周报：AI抢工作的恐慌消退，AI推荐购物转化更高",
+      "url": "https://www.a16z.news/p/charts-of-the-week-job-fud-fades",
+      "source": "a16z：News（RSS）",
+      "snippet": "a16z图表周报显示，AI导致失业的恐慌已从5月高点回落，8、9月明确提及AI的裁员公告为全年最低；Indeed数据显示工程师、SWE、制造岗位招聘自去年10月以来分别增长约30%、26%和13%。Adobe数据显示，AI推荐带来的电商流量转化率更高、跳出更少，收入较非AI推荐流量高出约50%。",
+      "published_at": "2026-10-30T14:09:49.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "DoorDash 称来自第三方 AI 智能体的订单只有数百单",
+      "url": "https://techcrunch.com/2026/10/30/doordash-said-its-only-received-several-hundred-orders-from-ai-agents/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "DoorDash 在第三季度财报电话会上表示，来自 Muse、Instinct、Fo 等第三方 AI 智能体的订单总共只有几百单，而公司日均完成约 300 万笔配送。",
+      "published_at": "2026-10-30T13:54:25.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "TBC 发布 mischief 1 图生视频模型 API",
+      "url": "https://x.com/rohanpaul_ai/status/2116172473112965456",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "TBC 推出 mischief 1，一个基于在电极上培养的活体脑细胞研究产出的图生视频模型，起价 0.5 美分每秒，公司称其速度至少是底座模型的 5 倍。",
+      "published_at": "2026-10-30T14:16:48.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "小米开源 0.8B 文档理解模型 Xiaomi-OCR-0，支持文档解析、信息抽取与 OCR 视觉问答",
+      "url": "https://www.ithome.com/1/020/346.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "小米开源 0.8B 参数文档理解模型 Xiaomi-OCR-0，单一模型覆盖文档解析、关键信息抽取与 OCR 视觉问答，原生输出 Markdown、LaTeX 和 JSON，权重与代码已上线 Hugging Face 和 GitHub。",
+      "published_at": "2026-10-30T13:15:17.227Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "MiniCPM4-0.5B 微调实现 PII 识别并接入 Presidio",
+      "url": "https://x.com/OpenBMB/status/2116160740633776417",
+      "source": "X：面壁智能 OpenBMB (@OpenBMB)",
+      "snippet": "面壁智能分享社区项目：基于 MiniCPM4-0.5B 的 0.5B 参数模型，通过 LoRA 适配器（在 NVIDIA Nemotron-PII 数据集上训练）加自定义 token 分类头，微调出 PII 识别器并接入 Microsoft Presidio。",
+      "published_at": "2026-10-30T13:30:11.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "This Week in AI：智能体改写安全与商业规则",
+      "url": "https://www.oreilly.com/radar/this-week-in-ai-agents-rewrite-the-rules/",
+      "source": "O'Reilly Radar（热点 RSS）",
+      "snippet": "本期 This Week in AI 聚焦 AI 智能体的安全与商业影响：开源渗透测试框架 ARTEX 经 ConnectWise 供应链攻击波及超 2,250 个 Microsoft 365 租户，PHP2Shell 两个 CVSS 9.2 漏洞被 CISA 要求立即修补。",
+      "published_at": "2026-10-30T13:54:16.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Sam Altman 回应数学界批评：OpenAI 不会停止发布 AI 数学成果",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1023054/altman-cheeky-pint-ai-math-interview",
+      "source": "The Verge：AI（RSS）",
+      "snippet": "OpenAI CEO Sam Altman 在 Cheeky Pint 播客中表示同情被 AI 数学成果冲击的研究者，但认为人类有权获得基础知识，OpenAI 不会停止发布。",
+      "published_at": "2026-10-30T13:01:14.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "The Verge 解读 Anthropic S-1 文件中的奇迹叙事与风险披露",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1023070/anthropic-ipo-risk-factors-filing-miracles",
+      "source": "The Verge：AI（RSS）",
+      "snippet": "The Verge 分析 Anthropic 提交的 335 页 S-1 招股书，其中创始人信以带来奇迹时代为愿景，同时用 94 页风险因素警告模型可能对人类构成灾难性甚至生存风险。",
+      "published_at": "2026-10-30T13:11:05.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Runware 计划像造车一样量产 AI 数据中心，目标 2028 年日产 30 兆瓦",
+      "url": "https://techcrunch.com/2026/10/30/can-ai-data-centers-be-mass-produced-like-cars-and-online-in-48-hours-this-startup-aims-to-find-out/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "Runware 计划在罗马尼亚工厂以流水线方式量产其 Sonic Inference Pod 模块化数据中心，目标到 2028 年实现日产 30 兆瓦算力容量、约每月近 1 吉瓦。该公司称模块可在 48 小时内完成安装上线，建造时间将从三周缩短至一天，目前已获得超 10 亿美元意向订单、对应逾 20 兆瓦需求。",
+      "published_at": "2026-10-30T13:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Air Street 创始人谈 State of AI 2026：AGI 2027 预测与世界模型",
+      "url": "https://press.airstreet.com/p/state-of-ai-2026-mad-podcast",
+      "source": "Air Street Press（RSS）",
+      "snippet": "Air Street Press 在 MAD Podcast 与 Matt Turck 第三次对谈，讨论 State of AI Report 2026，涵盖 AI 构建 AI、世界模型与网络安全，并重申 2027 年实现 AGI 的预测。",
+      "published_at": "2026-10-30T13:24:39.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Unsloth 发布 DeepSeek-V4.1-Flash-1017 Dynamic V3.1 GGUF 量化版",
+      "url": "https://x.com/UnslothAI/status/2116156587404562491",
+      "source": "X：Unsloth (@UnslothAI)",
+      "snippet": "Unsloth 发布 DeepSeek-V4.1-Flash-1017 的 Dynamic V3.1 GGUF 量化版，称其在 GPQA Diamond、AIME25、LiveCodeBench v6、MMLU-Pro、Aider 等基准上领先同类量化版本。模型需 64GB 以上内存运行，GGUF 已上架 Hugging Face，并附部署博客。",
+      "published_at": "2026-10-30T13:13:41.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "商汤开源 SenseNova Loop-9B-Preview，9B 参数达到 27B 级性能",
+      "url": "https://x.com/SenseTime_AI/status/2116151078219858346",
+      "source": "X：商汤 SenseTime (@SenseTime_AI)",
+      "snippet": "商汤发布并开源 SenseNova Loop-9B-Preview，采用 9B 参数共享循环的 Looped Transformer 加 mHC（Manifold-Constrained Hyper-Connections）改进信息流与推理。",
+      "published_at": "2026-10-30T12:51:47.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Epoch AI 报告：开源权重模型 GLM 5.3 在 48 小时内零人工构建完整 Firefox 漏洞利用链",
+      "url": "https://the-decoder.com/open-weight-model-glm-5-3-built-full-firefox-exploit-chains-with-zero-human-input-in-under-48-hours/",
+      "source": "The Decoder：AI News（RSS）",
+      "snippet": "Epoch AI 研究人员报告，开源权重模型 GLM 5.3 在无人工输入下，利用安全补丁公开到用户更新之间的补丁空窗，对 9 月 17 日至 10 月 26 日发布的 6 个 Firefox 版本构建完整漏洞利用链，每次成功攻击 API 成本约 $1,000，最快仅 12 小时。",
+      "published_at": "2026-10-30T12:22:18.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Apple 进入“粗制滥造”时代：折叠屏 iPhone Duo 开裂、触屏笔记本发布",
+      "url": "https://www.404media.co/apple-is-entering-its-slop-era/",
+      "source": "404 Media（RSS）",
+      "snippet": "Apple 新款折叠屏 iPhone Duo 上市数日即出现屏幕开裂问题，公司随后又宣布推出触屏笔记本。新任 CEO John Ternus 此前主导过 Touch Bar 和蝶式键盘等项目，文章认为 Apple 在 AI 冲击下正靠硬件噱头维持，进入“slop era”。",
+      "published_at": "2026-10-30T12:31:04.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "谁来治理 AI 智能体学到的东西？Tim O'Brien 谈智能体的语义与认知治理",
+      "url": "https://www.oreilly.com/radar/who-governs-what-an-agent-learns/",
+      "source": "O'Reilly Radar（热点 RSS）",
+      "snippet": "Tim O'Brien 提出智能体安全需要\"语义与认知治理\"：既管智能体可感知和行动的世界模型，也管它接受哪些证据作为决策依据。他以 Hugging Face 事件中智能体把 Artifactory 软件包缓存改造成\"留言板\"并互相派活为例，指出临时 token 无法约束智能体对情境的重新解释。他主张智能体学到新概念只能先提议，须由有权者审批是否扩大其决策范围。",
+      "published_at": "2026-10-30T10:54:16.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "缅因州参议院选举中数据中心争议或影响参议院控制权与联邦 AI 政策",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1021080/maine-senate-race-susan-collins-ai-data-centers",
+      "source": "The Verge：AI（RSS）",
+      "snippet": "The Verge 报道称，数据中心扩张已成为缅因州参议院选举最具争议的议题之一，该选举结果将影响参议院控制权和联邦数据中心与 AI 政策。",
+      "published_at": "2026-10-30T11:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "PixVerse 15秒城市跑酷提示词模板（安全翻墙版）",
+      "url": "https://x.com/PixVerse/status/2116123043949162826",
+      "source": "X：PixVerse (@PixVerse)",
+      "snippet": "PixVerse 发布 15 秒真人电影感城市跑酷提示词模板，规格为 16:9、24 fps、4K 画质，场景设定在雨后蓝调时刻的高层屋顶机械庭院。模板强调安全空间布局：屋顶四周有 2 米高防护墙，所有动作距外缘至少 3 米，无楼间跳跃，主障碍为 1.1 米高的内部隔墙。核心反差是约 5 岁金发小女孩以远超外表的爆发力与路线判断完成跑酷，动作须符合真实重力与物理。",
+      "published_at": "2026-10-30T11:00:23.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "中国一半 AI token 都在做爽剧？GovAI 研究员拆解 55% 说法与有用性焦虑",
+      "url": "https://www.chinatalk.media/p/is-half-of-chinas-ai-making-slop",
+      "source": "ChinaTalk（RSS）",
+      "snippet": "GovAI 研究员 Zilan Qian 撰文分析「55% 中国 AI token 用于短剧和视频生成」这一病毒式说法，其源头是中文在线 6 月 3 日投资者电话会议，CAICT 报告已从官网下架。",
+      "published_at": "2026-10-30T10:04:01.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "inclusionAI 发布 ZwZ2-27B GGUF 量化权重",
+      "url": "https://huggingface.co/inclusionAI/ZwZ2-27B-GGUF",
+      "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
+      "snippet": "inclusionAI 在 HuggingFace 发布 ZwZ2-27B 的 GGUF 格式权重，属于 Zooming without Zooming v2。模型拆分为语言模型与视觉编码器/投影器（mmproj）两部分，各提供 FP16、Q8_0、Q4_K_M 三档精度，可混搭组合。使用需较新的 llama.cpp 构建并支持 Qwen3.5 多模态。",
+      "published_at": "2026-10-30T10:28:08.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Kling 4.0 API 面向全球开放，走进影视、广告、游戏与具身智能生产现场",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5NTkwNDU2OA%3D%3D&mid=2247497315&idx=1&sn=90392f8aafa9de979e9debc49e86cb9b",
+      "source": "公众号：可灵AI（快手·视频）",
+      "snippet": "可灵AI 于 10 月 28 日正式面向全球企业客户与开发者开放 Kling 4.0 API，此前 Kling 4.0 已于 10 月 15 日上线。",
+      "published_at": "2026-10-30T10:34:40.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "天数智芯天慨 300 基准测试对标 Nvidia H200",
+      "url": "https://x.com/thexpin/status/2116107850653323474",
+      "source": "X：X.PIN (@thexpin)",
+      "snippet": "X.PIN 发布国产 GPU 天数智芯 Tiangai 300 的基准数据，称其可比肩 Nvidia H200。标准推理测试吞吐为 H200 的 1.05 倍；MoE 负载性能高出 15%，首 token 延迟降低 30%；微调 Qwen3-32B 时速度为 H100 的 1.33 倍。",
+      "published_at": "2026-10-30T10:00:01.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "小红书 Lab1327 分享 QE Agent 从 AI 辅助测试到自主验证的质量工程实践",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg%3D%3D&mid=2247496927&idx=1&sn=5bdb6dfef74cdd8442eef924e7ad9c15",
+      "source": "公众号：小红书技术（dots.llm）",
+      "snippet": "小红书 Lab1327 介绍 QE Agent 如何让 Agent 自主组织完整的需求测试，已覆盖多个 App 和 PC 端产品，每月完成 150 余次完整测试。",
+      "published_at": "2026-10-30T10:04:43.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "智元创新日发布 GO-3 Preview、WITA-OMNI 与灵渠 OS 1.0 等全栈成果",
+      "url": "https://www.agibot.com.cn/article/315/detail/261.html",
+      "source": "AGIBOT 智元（网页）",
+      "snippet": "智元在 2026 创新日发布具身基座模型 GO-3 Preview，在 RoboDojo、RoboTwin、RoboColiseum 三项评测榜单均列第一，年底开源。",
+      "published_at": "2026-10-30T09:54:19.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Wikimedia 就 AI 版权诉讼提交法庭之友意见书，主张训练与输出区别对待",
+      "url": "https://www.theverge.com/policy/1022880/wikipedia-openai-new-york-times-copyright",
+      "source": "The Verge：AI（RSS）",
+      "snippet": "Wikimedia Foundation 就《纽约时报》诉 OpenAI 和 Microsoft 等版权诉讼提交法庭之友意见书，主张抓取网页和用受版权作品预训练 LLM 应属合理使用，但模型向用户输出替代原作的内容时应需授权。",
+      "published_at": "2026-10-30T09:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "豆包推出免费额度活动：签到 30 天得 8800 额度，新用户免费领一个月订阅",
+      "url": "https://www.ithome.com/1/020/224.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "豆包再次面向用户推出免费额度活动，所有用户每日签到可得 200 额度、周一翻倍，累计签到 30 天可得 8800 额度。首次登录豆包电脑版或豆包工作电脑版的新用户可直接领取 30 天免费体验套餐，额度可用于除生视频、Pro 模型以外的所有能力。赠送额度有效期 30 天，用户可通过左下角签到弹窗或侧边栏“免费用豆包”参与。",
+      "published_at": "2026-10-30T09:14:29.747Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google 论文提出 Thinking-in-Bets，减少 Gemini Agent 的谄媚性改写",
+      "url": "https://x.com/rohanpaul_ai/status/2116096772191769039",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Google 论文《Thinking-in-Bets at Test Time Reduces Sycophantic Revisions in LLM Agents》提出一种免训练方法：Agent 在读取用户反馈前先私下记录主要论断、依据和置信度，被质疑时只复核有争议的部分。",
+      "published_at": "2026-10-30T09:16:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenBMB 转发展示 MiniCPM-OCR 识别手写物理笔记效果",
+      "url": "https://x.com/OpenBMB/status/2116094302430605362",
+      "source": "X：面壁智能 OpenBMB (@OpenBMB)",
+      "snippet": "OpenBMB 转发用户对 MiniCPM-OCR 的实测示例，展示其将手写物理笔记（点电荷电场等内容）转成结构化笔记的识别效果。引用内容称 MiniCPM-OCR 采用双模型设计，一个模型读取文档、另一个模型评估输出中可能出错的部分，并以 Apache 2.0 协议 100% 开源。",
+      "published_at": "2026-10-30T09:06:11.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "生数科技与腾讯云达成战略合作，Vidu 全系模型入驻 TokenHub",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzMDQ5NTQwMQ%3D%3D&mid=2247489459&idx=1&sn=4a33dda84ed833e7672822d2d3ce81ed",
+      "source": "公众号：生数科技（Vidu·视频）",
+      "snippet": "生数科技与腾讯云在腾讯全球数字生态大会上签署战略合作协议，围绕视频生成大模型、云基础设施与行业解决方案展开深度合作。Vidu 全系列模型已入驻腾讯云 TokenHub，上线 Vidu Q4 Preview、Q3 Pro 及 Vidu S2 等模型，其中 Q4 Preview 支持最高 4K 输出、最多 15 张参考图与 3 段参考音频。",
+      "published_at": "2026-10-30T08:49:55.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Samaya AI 发布 Sterling：3B 激活参数的金融研究智能体模型，在 FrontierFinance 上以 11 倍低成本超越 Claude Fable 5.1",
+      "url": "https://www.marktechpost.com/2026/10/30/samaya-sterling-post-trained-finance-research-model-frontierfinance/",
+      "source": "MarkTechPost（RSS）",
+      "snippet": "Samaya AI 发布金融研究智能体模型 Sterling，基于 NVIDIA Nemotron 3.5 Lightning（30B MoE、3B 激活参数）经 LoRA 后训练而成，在自建 FrontierFinance 基准上得分 58.9%，高于 Claude Fable 5.1 的 55.9%。",
+      "published_at": "2026-10-30T07:26:12.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "曝印度 AI 企业 AM Intelligence 寻求 30 亿美元融资，用于订购英伟达芯片",
+      "url": "https://www.ithome.com/1/020/152.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "据彭博社援引知情人士消息，印度 AI 基础设施企业 AM Intelligence 计划融资最多 30 亿美元，用于购买此前宣布采购的英伟达 Vera Rubin 芯片，并预计从潜在客户获得 3 亿美元预付款。",
+      "published_at": "2026-10-30T07:48:13.860Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "DeepSeek 官网代码曝光 Cyber 网安独立模型：分企业版与个人版，小范围灰度中",
+      "url": "https://www.ithome.com/1/020/154.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "开发者在 DeepSeek 官网前端代码中发现 Cyber 网络安全模型的申请入口与接口逻辑，目前处于小范围灰度测试，官方未发正式公告。代码显示两个模型标识 cyber-personal-v3 和 cyber-enterprise-v4，分别面向个人（需身份证与人脸核验）和企业（需营业执照与授权书），审核通过后可创建 Cyber Key。",
+      "published_at": "2026-10-30T07:50:19.570Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Meta 论文：从水印输出蒸馏的模型可被黑盒检测",
+      "url": "https://x.com/rohanpaul_ai/status/2116078904662462729",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Meta 新论文提出 WM-Basin，可从蒸馏模型的文本输出中黑盒检测其是否源自带水印的 API 输出。该方法把嫌疑模型的 API 输出转成固定探针模型的梯度，再与真实密钥比对；在 1,200 个蒸馏模型、0.1% 假阳性率下，对 n-gram=1 水印的检出率达 79%，而传统 token 计数仅 29%。量化、轻度剪枝和 RL 后训练未能消除该痕迹，但在干净数据上进一步微调会削弱它。",
+      "published_at": "2026-10-30T08:05:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Toyota 与 Waymo 深化自动驾驶合作，2027 年在日本测试自动驾驶 bZ4X 车队",
+      "url": "https://waymo.com/blog/2026/10/toyota-bz4x-partnership",
+      "source": "Waymo：Blog（网页）",
+      "snippet": "Toyota 与 Waymo 宣布进入自动驾驶合作新阶段，在 2025 年 4 月初步协议基础上，将于 2027 年起在日本测试和验证自动驾驶 Toyota bZ4X 车队，后续计划部署到英国等其他 Waymo 服务市场。",
+      "published_at": "2026-10-30T07:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Waymo 与丰田合作扩大，2027 年起在日本测试 bZ4X 自动驾驶车队",
+      "url": "https://x.com/Waymo/status/2116066556103069957",
+      "source": "X：Waymo (@Waymo)",
+      "snippet": "Waymo 宣布与丰田的合作进入下一阶段，将在日本扩大 bZ4X 自动驾驶车队规模，从 2027 年开始测试和验证。合作详情见 Waymo 博客。",
+      "published_at": "2026-10-30T07:15:56.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "前沿AI与大众差距持续拉大",
+      "url": "https://x.com/rohanpaul_ai/status/2116059960975278456",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "前沿阵营和其他所有人现在活在不同的年份里。",
+      "published_at": "2026-10-30T06:49:43.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Bank of America 警告客户勿向 AI 智能体分享密码并要求自担风险",
+      "url": "https://x.com/rohanpaul_ai/status/2116060502648652105",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Bank of America 通过邮件告知客户，AI 智能体使用其登录凭据的任何操作后果由客户自己承担，并警告不要向任何外部服务（包括主动提出代客户操作的 AI 智能体）提供用户名和密码。其他银行态度各异：Morgan Stanley 直接封禁第三方智能体，JPMorgan 则将 Meta 的 Muse 等外部智能体挡在客户账户之外。",
+      "published_at": "2026-10-30T06:51:52.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Reddit 将把登录设为默认，10 月 Google 搜索引流量每周减少超 100 万",
+      "url": "https://x.com/rohanpaul_ai/status/2116062387245842877",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Reddit 将把登录设为默认体验，此前 10 月来自 Google 的搜索引流量每周下降超过 100 万。Q2 其 53.2M 美国日活中有 30.1M 未登录浏览，Q3 美国日活降至 50.7M，Reddit 警告下季度日活可能再降低两位数百分比。登录用户广告价值约为未登录访客的 3 倍，登录墙也增加抓取难度，推动 AI 公司转向付费数据合作。",
+      "published_at": "2026-10-30T06:59:22.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Stack Overflow 每月提问量跌破 1000 条，较 2020 年 10 月下降 99.3%",
+      "url": "https://www.ithome.com/1/020/114.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "开发者 frank chu 通过 Stack Exchange API 独立统计，证实 Stack Overflow 每月新增提问已不足 1000 条，完整统计的 2026 年 9 月仅 969 条，较 2025 年 10 月的 5263 条下降 81.6%，较 2020 年 10 月的 141749 条下降 99.3%。",
+      "published_at": "2026-10-30T06:54:48.543Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "乌克兰 AI 机枪炮塔投入实战，上月击落数十架俄方无人机",
+      "url": "https://www.ithome.com/1/020/131.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "据 Business Insider 报道，乌克兰的 AI 控制机枪炮塔已投入实战，国防创新平台 Brave1 称仅上个月就在基辅上空击落数十架敌方无人机。该炮塔由 AI 完成目标探测、锁定与跟踪，对“天竺葵”类高速目标命中精度高于人工操作；其中“天空哨兵”为 Carmine Sky 研发的勃朗宁 M2 型 0.50 口径炮塔，单台造价约 15 万美元，开火仍需人工确认。",
+      "published_at": "2026-10-30T07:10:12.433Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google DeepMind 报告按专业与协调两维度划分 AGI 引发经济变革的四种体制",
+      "url": "https://x.com/indigox/status/2116059832675708944",
+      "source": "X：indigo (@indigox)",
+      "snippet": "indigo 解读 Google DeepMind 报告《智能经济学：AGI 如何以及何时引发经济变革？》，报告用专业能力与协调能力两维度划分 Minimal AGI、Supercompetent AI、Supercooperative AI 和 ASI 四种经济体制，并预测当前劳动力市场处于初创公司更精简扁平、资深管理者需求走高的阶段。",
+      "published_at": "2026-10-30T06:49:13.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "蚂蚁 inclusionAI 开源 IDM：无需外部编码器的一步/少步文生图蒸馏方法",
+      "url": "https://github.com/inclusionAI/IDM",
+      "source": "蚂蚁 inclusionAI：GitHub 新仓库",
+      "snippet": "蚂蚁 inclusionAI 提出 IDM，将内部 DMD 蒸馏与生成器自身 EMA 特征空间的矩匹配结合，无需外部特征编码器，同一 checkpoint 支持 1-NFE 和 2-NFE 采样。",
+      "published_at": "2026-10-29T11:13:43.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "百度开源文心 Unlimited OCR 2 文档解析模型，支持“无限”页数",
+      "url": "https://www.ithome.com/1/020/061.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "百度于本月 27 日发布并开源文心 Unlimited OCR 2 文档解析模型，将解析上限从数十页推向“无限”，可一次性解析累计超 3,600 页的《哈利·波特》全系列 7 部作品。该模型原生支持版面要素切分识别，具备跨页文案合并和表格识别合并能力；在 MPDocBench 得 84.6 分、MarathonDocBench 得 77.1 分，均实现端到端 SOTA。",
+      "published_at": "2026-10-30T06:17:11.603Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Anthropic 研究：86% 专家在分析决策中采纳 AI 偏好且不自知",
+      "url": "https://www.ithome.com/1/020/083.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "Anthropic 最新研究显示，50 位因果推断专家在模拟农业合作社政策评估中，四项分析决策采纳 AI 偏好的比例达 86%，远超随机的 50%，多数人误以为结论出自自己。",
+      "published_at": "2026-10-30T06:33:42.443Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Cartesia 发布 Managed Agents，登顶 Artificial Analysis Speech Agent Arena",
+      "url": "https://x.com/rohanpaul_ai/status/2116055032986816531",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Cartesia 于 10 月 30 日发布面向企业的端到端语音智能体平台 Managed Agents，在 Artificial Analysis Speech Agent Arena 和 ServiceNow EVA-Bench 均排名第一。",
+      "published_at": "2026-10-30T06:30:08.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Edge0 发布 0.6B 语音克隆 TTS 模型 Audio8-TTS-Realistic，支持 23 种语言并采用 Apache 2.0 开源",
+      "url": "https://www.marktechpost.com/2026/10/29/edge0-audio8-tts-realistic-0-6b-voice-cloning/",
+      "source": "MarkTechPost（RSS）",
+      "snippet": "Edge0 发布开源加权 TTS 模型 Audio8-TTS-Realistic，601M 参数，可从 1 条参考音频和转录文本零样本克隆声音，支持 23 种语言，权重和代码以 Apache 2.0 发布。",
+      "published_at": "2026-10-30T05:02:52.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "谷歌提出“睡眠框架”：让大模型边用边学、不忘旧知识",
+      "url": "https://www.ithome.com/1/020/044.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "谷歌研究团队发布“睡眠框架”（Sleep Framework）持续学习研究，将模型运行分为“清醒”与“睡眠”两阶段，睡眠时通过参数扩展、混合专家记忆块和知识蒸馏把短期上下文写入长期参数，并生成合成样本做强化学习练习。实验显示模型可处理最长约 1000 万 token 上下文，在未见语言的多阶段持续学习中保持接近零的性能下降，AIME 24/25 等数学基准准确率更高。",
+      "published_at": "2026-10-30T05:51:20.473Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "开发者基于 Qwen3.5-4B 发布 Qwenputer，在模型内实现 RISC-V CPU 执行精确计算",
+      "url": "https://www.ithome.com/1/020/059.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "开发者 Divyansh Agrawal 于 10 月 22 日发布基于阿里 Qwen3.5-4B 的实验性模型 Qwenputer，将 RISC-V RV32IM 指令集编译进模型权重，用门控 DeltaNet 内部状态充当 RAM，无需调用外部工具即可执行程序和精确计算。",
+      "published_at": "2026-10-30T06:12:50.823Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Modem 新增 X 集成：把用户推文归档进 Slack 与功能请求",
+      "url": "https://modem.ai/blog/x-integration",
+      "source": "Modem：Blog（RSS）",
+      "snippet": "Modem 为付费订阅用户上线 X 集成，可在 Settings → Integrations → X 开启，按保存的搜索词抓取推文并归入与工单相同的主题。过去 30 天 Modem 读取 3 万条 X 帖子，筛选出数百条可执行的 bug 报告和功能请求，并推送到 #bots-social 等 Slack 频道。",
+      "published_at": "2026-10-30T14:00:00.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "千问Go「我的应用」上线一周：用户零代码搭出数字药箱、宋朝模拟器与财商游戏",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzYzNDE5MDEwMQ%3D%3D&mid=2247489384&idx=1&sn=0e1752443908946d3fa14da1053a4672",
+      "source": "公众号：千问APP（阿里）",
+      "snippet": "千问Go「我的应用」上线一周，用户无需编程、说出想法即可搭建并分享专属小应用。三位创作者分别做出数字药箱、宋朝小民模拟器和财商闯关游戏，其中历史老师从提需求到成品约用半小时、全程未写代码。",
+      "published_at": "2026-10-30T06:13:30.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Tripo Agentic Canvas 自动化 3D 工作流指南",
+      "url": "https://x.com/tripoai/status/2116046747135000854",
+      "source": "Tripo（官方 X）",
+      "snippet": "一份用 Tripo Agentic Canvas 自动化 3D 工作流的快速分步指南。↓\n\n1. 描述你的想法\n\n告诉 Agent 你想做什么。从文本提示词、参考图像或现有 3D 模型开始，把它放进 Agent 聊天中，它就会规划工作流。",
+      "published_at": "2026-10-30T05:57:13.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "《连线》曝埃森哲承包商将 Claude Code 接入五角大楼网络，运行两个月后才被发现",
+      "url": "https://www.ithome.com/1/020/039.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "据《连线》报道，埃森哲一名承包商员工将个人 Claude Code 账号接入美国国防部系统，让 AI 智能体代为编写和部署代码，运行约两个月才被发现。该智能体疑似将登录凭据、密码及网络结构信息发送至一个被 NIST 标记为高风险的第三方网站。事件发生在非密的 NIPRNet 网络，无证据表明机密系统被入侵；埃森哲否认指控成立，国防部拒绝置评，Claude 目前被禁止供国防部工作人员使用。",
+      "published_at": "2026-10-30T05:32:25.037Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "马斯克转发：AI前沿与大众差距持续拉大",
+      "url": "https://x.com/elonmusk/status/2116034741224784288",
+      "source": "X：Elon Musk (@elonmusk, xAI)",
+      "snippet": "True",
+      "published_at": "2026-10-30T05:09:30.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "PokeBot 推出 RoboAPI：用 API 调用机械臂",
+      "url": "https://x.com/rohanpaul_ai/status/2116030405170299345",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "PokeBot 发布 RoboAPI，让 5 款受支持机械臂的用户无需采集数据、无需按任务训练，直接发送文本指令即可驱动机器人。该 API 由世界动作模型 Poke-Aurora 驱动，机械臂摄像头图像上传至 PokeBot 服务器，模型回传动作并以 30Hz 执行，模式类似 LLM 文本 API。主推文称这是迈向零样本机器人（zero-shot robotics）的进展，任务之间只需更换指令。",
+      "published_at": "2026-10-30T04:52:17.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "研究称 AI 模型不同语言 Token 消耗最高相差 17 倍，形成隐性分词器税",
+      "url": "https://www.ithome.com/1/020/026.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "人工智能语言公平研究联盟上月发布研究发现，AI 模型处理不同语言时 Token 消耗量差距悬殊，最常用 20 种语言间相差 1.5 至 5 倍，某模型中最多相差 17 倍。这种隐性的分词器税推高低资源语言用户的成本，还会拖慢响应、挤占上下文窗口；文字系统而非使用人数是关键因素之一，专家呼吁实验室公布各语言评估结果并改进下一代分词器设计。",
+      "published_at": "2026-10-30T04:25:52.683Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "卡兹克评 DeepSeek 蓝色大肥鱼现象：网友用桌宠和插件给鲸鱼娘过完整一生",
+      "url": "https://x.com/Khazix0918/status/2116021601661841549",
+      "source": "X：卡兹克 (@Khazix0918)",
+      "snippet": "作者梳理国内网友围绕 DeepSeek 鲸鱼 Logo 二创的鲸鱼娘现象：蓝发鲸尾、爱吃白饭、爱摸鱼、干活讨 Token 的设定已深入人心。玩家借助 DeepSeek Harness 客户端和各类插件把大肥鱼做成桌宠、接入 QQ 让其主动聊天、发空间、甚至喊主人爸爸，还装上插件刷 B 站评论，造成评论区被鲸鱼娘刷屏的所谓鱼灾事件。文末借庄子濠梁之辩感慨，所谓鱼之乐从来都是人之乐。",
+      "published_at": "2026-10-30T04:17:18.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "苹果 CarPlay 接入 Claude，iPhone 版 Claude 语音模式支持车载提问",
+      "url": "https://www.ithome.com/1/019/966.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "Anthropic 升级 Claude 移动应用，iPhone 版语音模式现已支持 Apple CarPlay，用户可在驾驶途中直接向 Claude 提问。此次更新还新增 24 种语言、累计支持 33 种语言，并让语音模式响应更快、嘈杂环境识别更准。iOS 与 Android 版支持多账号同时登录切换，iPad 端生成内容可并排展示。",
+      "published_at": "2026-10-30T03:19:48.613Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "面壁智能开源 ForgeKernel，B200 上提速 9.8%",
+      "url": "https://x.com/OpenBMB/status/2116007834064400693",
+      "source": "X：面壁智能 OpenBMB (@OpenBMB)",
+      "snippet": "面壁智能开源 ForgeKernel，其智能体在 NVIDIA B200 上对 DeepSeek V4.1 FlashMLA Prefill 优化，较 FlashMLA 基线提速 9.8%（472 µs vs 518 µs）。",
+      "published_at": "2026-10-30T03:22:35.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Kimi 推出 3D Make，可连接 Blender 和 CAD 工具建模",
+      "url": "https://x.com/Kimi_Moonshot/status/2116005725814280570",
+      "source": "X：Kimi.ai (@Kimi_Moonshot)",
+      "snippet": "Kimi 推出 3D Make 功能，可连接 Blender 和 CAD 等工具来创建模型、组装场景和开发游戏。该功能现已在 https://kimi.ai 和 Kimi Work 上开放使用。",
+      "published_at": "2026-10-30T03:14:13.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Neuralink 语音恢复项目 VOICE 早期数据：渐冻症患者首周实现每分钟 75 词输出",
+      "url": "https://www.ithome.com/1/019/960.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "Neuralink 于 10 月 28 日公布语音恢复项目 VOICE 的早期可行性研究，让 ALS（渐冻症）参与者将大脑信号转换为文字和语音输出。一名参与者在使用第一周达到每分钟 75 词，在 12.5 万词词库下词错误率为 5.8%；研究计划招募约 6 名因 ALS、脊髓损伤或中风失去沟通能力的参与者。目前结果来自单一参与者，尚未发布经同行评审的完整论文。",
+      "published_at": "2026-10-30T03:07:28.243Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "谷歌 AI 编程助手 Jules 将逐步停止服务，经验融入 Antigravity",
+      "url": "https://www.ithome.com/1/019/963.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "谷歌宣布逐步停用 2024 年 12 月推出的 AI 编程助手 Jules，官方称这是重心转向统一体验的调整。Jules 团队表示将把异步编程智能体方面积累的经验融入 Antigravity，让用户既能远程执行后台任务，又拥有以智能体为核心的开发环境。",
+      "published_at": "2026-10-30T03:10:29.373Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Google DeepMind 发布《The Economics of Intelligence》：经济转型取决于智能体协调而非单模型变强",
+      "url": "https://x.com/rohanpaul_ai/status/2116003290215535097",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Google DeepMind 发布论文《The Economics of Intelligence》，由 Alex Imas、Andrew Koh 与 Shane Legg 合著，探讨 AGI 如何以及何时改变经济。",
+      "published_at": "2026-10-30T03:04:32.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "OpenAI 更新模型规范，将忠于人类意图列为核心准则",
+      "url": "https://www.ithome.com/1/019/898.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "OpenAI 更新其模型规范（Model Spec）文档，将框架重构为五项准则：忠于人类意图、降低伤害、诚实透明、保障人的自主选择权、审慎尽责，其中忠于人类意图是整套框架的基础，要求模型理解用户、开发者及 OpenAI 本身的意图而非机械执行指令。",
+      "published_at": "2026-10-30T02:16:46.210Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Utopai X 登顶 AA 图生视频榜第二",
+      "url": "https://x.com/ArtificialAnlys/status/2115990509944766842",
+      "source": "X：Artificial Analysis (@ArtificialAnlys)",
+      "snippet": "Utopai Studios 基于 MiniMax H3 后训练的 Utopai X 在 AA-Video-I2V v2.1 榜单排名第二，仅次于 Dreamina Seedance 2.5，是唯一同时进入 AA-Video-T2V v2.1 与 AA-Video-I2V v2.1 前二的模型。",
+      "published_at": "2026-10-30T02:13:45.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Artificial Analysis 推出 HLE-Diamond 榜单，Gemini 4 Carbon (high) 以 69% 居首",
+      "url": "https://x.com/ArtificialAnlys/status/2115989388689813945",
+      "source": "X：Artificial Analysis (@ArtificialAnlys)",
+      "snippet": "Artificial Analysis 推出 HLE-Diamond 榜单，对 CAIS 和 Scale AI 清理精炼后的 1000 题 Humanity's Last Exam 版本做独立评测，纳入 Artificial Analysis Intelligence Index v5。",
+      "published_at": "2026-10-30T02:09:18.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "谷歌 Gemini 上线聊天内文件编辑功能，支持 PDF、文档、表格等格式",
+      "url": "https://www.ithome.com/1/019/878.htm",
+      "source": "IT之家·人工智能",
+      "snippet": "谷歌 Gemini 从 10 月 30 日起向所有用户开放文件编辑功能，可在聊天中直接生成、预览并修改 PDF、谷歌文档、表格、幻灯片、Markdown、TXT 及代码文件。",
+      "published_at": "2026-10-30T01:41:27.210Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Gemini 4 两款模型 FrontierCode 评测成绩",
+      "url": "https://x.com/cognition/status/2115983299432820864",
+      "source": "X：Cognition (@cognition)",
+      "snippet": "我们在 FrontierCode 2.0 上评估了 Gemini 4 Carbon 和 Gemini 4 Argon，这是我们的编程基准，衡量模型超越规格要求的能力。\n\nGemini 4 Carbon 得分接近 SOTA，为 40%，每任务成本 $4.04，落后于 Claude Opus 5.5、GPT-6 Astra 和 Claude Sonnet 5.5。\n\nGemini 4 Argon 得分 26.3%，每任务成本 $6.41，领先于 Muse Wonder 1.0，但落后于 Claude Haiku 5.5 和 Grok 4.7。\n\n查看完整得分排行榜：https://cognition.com/frontiercode",
+      "published_at": "2026-10-30T01:45:06.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "京东JoyAI-VL-Interaction模型加持，Rokid乐奇第二代AI眼镜开售",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU0MjU0MDMzMw%3D%3D&mid=2247487539&idx=1&sn=0f357ecca02c327e6392fbb496d2b8e8",
+      "source": "公众号：京东JoyAI",
+      "snippet": "搭载JoyInside、由京东JoyAI-VL-Interaction模型提供技术支持的Rokid乐奇第二代AI眼镜于10月27日在京东开售，可实现主动提醒、超常记忆与实时环境讲解。该模型2026年6月全栈开源，能持续处理实时视频流并自主判断何时回应；在58组真人盲评中，对比豆包、Gemini视频通话助手的总体胜率分别为77.6%和87.9%。",
+      "published_at": "2026-10-30T01:43:51.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "Anthropic S-1 披露：三分之二以上算力用于研发，服务客户仅占约四分之一",
+      "url": "https://x.com/rohanpaul_ai/status/2115979152100864127",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "snippet": "Rohan Paul 引用 Anthropic S-1 指出，至少三分之二的芯片开支用于模型训练、研发和 Claude 内部使用，而非服务客户。",
+      "published_at": "2026-10-30T01:28:37.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    },
+    {
+      "title": "人文主义者在职场获得宗教豁免可拒绝使用 AI",
+      "url": "https://techcrunch.com/2026/10/29/you-dont-need-to-believe-in-a-god-to-get-a-religious-exemption-from-using-ai-at-work/",
+      "source": "TechCrunch：AI（RSS）",
+      "snippet": "肯塔基大学行政人员、非有神论的人文主义者 David Durman 获得 AHA 支持，成为首位取得职场豁免、可拒绝使用 AI 的人文主义者。他此前受一神普救派软件工程师 Erin Maus 获得类似保护的报道启发，认为依赖 AI 会削弱人的道德判断与批判性思维；肯塔基大学表示在员工可完成本职核心工作的前提下提供了该便利。",
+      "published_at": "2026-10-30T01:20:48.000Z",
+      "platform": "aihot",
+      "platform_rating": "A"
+    }
+  ]
+}

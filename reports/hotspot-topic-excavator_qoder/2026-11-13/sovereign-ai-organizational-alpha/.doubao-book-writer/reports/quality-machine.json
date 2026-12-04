@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-11-13T17:12:03.328Z",
+  "standalone": false,
+  "workspace": "/Users/jiang/Desktop/qoder_workspace/hotspot/reports/hotspot-topic-excavator_qoder/2026-11-13/sovereign-ai-organizational-alpha",
+  "total": 1,
+  "directiveBookTotal": 4,
+  "issueCount": 0,
+  "warningCount": 0,
+  "issues": [],
+  "warnings": [],
+  "autoFix": null,
+  "results": [
+    {
+      "filePath": "/Users/jiang/Desktop/qoder_workspace/hotspot/reports/hotspot-topic-excavator_qoder/2026-11-13/sovereign-ai-organizational-alpha/manuscript.md",
+      "metrics": {
+        "chars": 14573,
+        "dashDensity": 0.14,
+        "intPercentDensity": 0.41,
+        "longSentenceRatio": 35.61,
+        "duplicateSectionIds": [],
+        "absoluteClaims": [],
+        "vcrIssues": [
+          "line 87: numeric claim lacks source mark",
+          "line 123: numeric claim lacks source mark",
+          "line 127: numeric claim lacks source mark",
+          "line 131: numeric claim lacks source mark",
+          "line 149: numeric claim lacks source mark"
+        ],
+        "connectors": {
+          "同时": 2
+        },
+        "connectorDensity": 0.14,
+        "adverbs": {
+          "根本": 1
+        },
+        "adverbDensity": 0.07,
+        "imperative": {
+          "必须": 4
+        },
+        "imperativeTotal": 4,
+        "buzz": []
+      },
+      "issues": [],
+      "warnings": []
+    }
+  ]
+}

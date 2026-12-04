@@ -1,0 +1,2302 @@
+[
+  {
+    "id": "w8cvkd1j2o1c3m8ikh8x2kpfx",
+    "title": "Google DeepMind 发布 Gemini 4 Carbon 前沿模型",
+    "originalTitle": "Gemini 4 Carbon is now available",
+    "summary": "Google DeepMind 正式向开发者、企业、科学家和普通用户开放 Gemini 4 Carbon，定位为其最强前沿模型，主打网络安全能力与复杂知识工作、软件工程、科学推理中的长程智能体工作流。",
+    "source": {
+      "name": "Google DeepMind：Blog（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/w8cvkd1j2o1c3m8ikh8x2kpfx",
+      "original": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/"
+    },
+    "publishedAt": "2026-11-10T16:03:47.000Z",
+    "discoveredAt": "2026-11-10T16:23:24.128Z",
+    "category": "ai-models",
+    "score": 85,
+    "selected": true,
+    "reason": "官方发布页给出基准排名、定价和安全数据，读者可据此判断 Carbon 与 Argon 的分工及适用工作流。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/w8cvkd1j2o1c3m8ikh8x2kpfx"
+    }
+  },
+  {
+    "id": "n7wxgk6clv2ny07b8kstvsm3c",
+    "title": "Seedream 5.5 上线 Krea",
+    "originalTitle": "Seedream 5.5 is now available in Krea.",
+    "summary": "Krea 宣布 Seedream 5.5 现已在 Krea 平台可用。新版本支持对同一图像最多编辑 100 次而不损坏画面，可原生生成透明 PNG，并改进了文字生成效果。",
+    "source": {
+      "name": "X：Krea AI (@krea_ai)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/n7wxgk6clv2ny07b8kstvsm3c",
+      "original": "https://x.com/krea_ai/status/2120184770781204497"
+    },
+    "publishedAt": "2026-11-10T16:00:15.000Z",
+    "discoveredAt": "2026-11-10T16:19:29.343Z",
+    "category": "ai-products",
+    "score": 51,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/n7wxgk6clv2ny07b8kstvsm3c"
+    }
+  },
+  {
+    "id": "f3ykjt1l720mhmdkdczcaiy20",
+    "title": "Gemini 4 Carbon 已面向全球 Ultra 订阅用户上线 Gemini App",
+    "originalTitle": "Right now, Gemini 4 Carbon is in the @GeminiApp for Ultra subscribers worldwide",
+    "summary": "Google Labs VP Josh Woodward 宣布 Gemini 4 Carbon 现已进入 Gemini App，面向全球 Ultra 订阅用户开放。截图显示 Gemini 输入框中已可选择 Carbon 模型选项。",
+    "source": {
+      "name": "X：Josh Woodward (@joshwoodward, Google Labs VP)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/f3ykjt1l720mhmdkdczcaiy20",
+      "original": "https://x.com/joshwoodward/status/2120186249281778135"
+    },
+    "publishedAt": "2026-11-10T16:06:07.000Z",
+    "discoveredAt": "2026-11-10T16:19:29.337Z",
+    "category": "ai-products",
+    "score": 70,
+    "selected": true,
+    "reason": "Google Labs 高管本人宣布 Gemini 4 Carbon 上线 Gemini App，读者可据此确认 Ultra 订阅用户当前的可用范围。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/f3ykjt1l720mhmdkdczcaiy20"
+    }
+  },
+  {
+    "id": "nrff1eq2gmg4sxcm7nx2rk703",
+    "title": "Google 发布最强前沿模型 Gemini 4 Carbon",
+    "originalTitle": "Our strongest frontier model, Gemini 4 Carbon, is now available.",
+    "summary": "Google 宣布最强前沿模型 Gemini 4 Carbon 正式可用，定位于复杂长程工作流，覆盖智能体工作、软件工程、网络安全和科学推理。Gemini 4 Argon 仍是多数软件工程和知识工作的理想选择，Carbon 面向多步调试、开放式科研等最难任务。",
+    "source": {
+      "name": "X：Google AI (@GoogleAI)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/nrff1eq2gmg4sxcm7nx2rk703",
+      "original": "https://x.com/GoogleAI/status/2120187753329791341"
+    },
+    "publishedAt": "2026-11-10T16:12:06.000Z",
+    "discoveredAt": "2026-11-10T16:19:26.459Z",
+    "category": "ai-models",
+    "score": 83,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/nrff1eq2gmg4sxcm7nx2rk703"
+    }
+  },
+  {
+    "id": "wlkvqmxsknzw7w5htai1atjwy",
+    "title": "Google AI 宣布 Gemini 4 Carbon 已可用",
+    "originalTitle": "Learn more: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+    "summary": "Google AI 发布推文，宣布 Gemini 4 Carbon 现已可用，并附上博客链接 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/ 供了解更多信息。",
+    "source": {
+      "name": "X：Google AI (@GoogleAI)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/wlkvqmxsknzw7w5htai1atjwy",
+      "original": "https://x.com/GoogleAI/status/2120187881537020079"
+    },
+    "publishedAt": "2026-11-10T16:12:36.000Z",
+    "discoveredAt": "2026-11-10T16:19:26.452Z",
+    "category": "ai-products",
+    "score": 55,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/wlkvqmxsknzw7w5htai1atjwy"
+    }
+  },
+  {
+    "id": "flpm7o54395qp9gja1dqxll3r",
+    "title": "Google 发布 Gemini 4 Carbon，定位最强模型",
+    "originalTitle": "Gemini 4 Carbon is now available.",
+    "summary": "Google 宣布 Gemini 4 Carbon 正式可用，称其为最强模型，面向深度挖掘、长程任务和多步推理。官方表示 Argon 适合复杂任务，Carbon 则用于解决最难的问题。",
+    "source": {
+      "name": "X：Google (@Google)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/flpm7o54395qp9gja1dqxll3r",
+      "original": "https://x.com/Google/status/2120186185423159331"
+    },
+    "publishedAt": "2026-11-10T16:05:52.000Z",
+    "discoveredAt": "2026-11-10T16:19:26.446Z",
+    "category": "ai-models",
+    "score": 66,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/flpm7o54395qp9gja1dqxll3r"
+    }
+  },
+  {
+    "id": "u5fghs3sv86pdh3k37vlo7don",
+    "title": "Google Antigravity 预览 /swarm 多智能体协作",
+    "originalTitle": "For your biggest builds, we're previewing /swarm in @Antigravity, turning one prompt into a coordinated team of agents you can track in r...",
+    "summary": "面向你规模最大的构建任务，我们在 @Antigravity 中预览 /swarm，把一条提示词变成一支可实时追踪的协同智能体团队。\n\n将 Carbon 指派到架构设计、协调和审计等高层角色，同时由并行智能体构建并测试每一处变更。",
+    "source": {
+      "name": "X：Google (@Google)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/u5fghs3sv86pdh3k37vlo7don",
+      "original": "https://x.com/Google/status/2120186189147734376"
+    },
+    "publishedAt": "2026-11-10T16:05:53.000Z",
+    "discoveredAt": "2026-11-10T16:19:26.433Z",
+    "category": "ai-products",
+    "score": 41,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/u5fghs3sv86pdh3k37vlo7don"
+    }
+  },
+  {
+    "id": "oqugrm8zbsytjx54cetwbjwqp",
+    "title": "Google 发布 Gemini 4 Carbon，AI Ultra 订阅者与开发者均可使用",
+    "originalTitle": "Try Gemini 4 Carbon starting today:",
+    "summary": "Google 宣布 Gemini 4 Carbon 从今日起可用。Google AI Ultra 订阅者可在 Gemini App、搜索 AI Mode、Antigravity 和 Google AI Studio 中使用；开发者和企业可通过 Google AI Studio 与 Android Studio 中的 Gemini API 以及 Gemini for business 使用。",
+    "source": {
+      "name": "X：Google (@Google)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/oqugrm8zbsytjx54cetwbjwqp",
+      "original": "https://x.com/Google/status/2120186190905090406"
+    },
+    "publishedAt": "2026-11-10T16:05:53.000Z",
+    "discoveredAt": "2026-11-10T16:19:26.425Z",
+    "category": "ai-models",
+    "score": 75,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/oqugrm8zbsytjx54cetwbjwqp"
+    }
+  },
+  {
+    "id": "rvo5fyzeanu07hy3ibf5dlebi",
+    "title": "Google 发布 Gemini 4 Carbon，面向 Google AI Ultra 订阅用户开放",
+    "originalTitle": "Starting today, our next frontier model Gemini 4 Carbon is rolling out to Google AI Ultra subscribers on desktop, mobile, and web at http...",
+    "summary": "Google 宣布 Gemini 4 Carbon 从今天起向 Google AI Ultra 订阅用户开放，覆盖桌面端、移动端和网页端 gemini.google。",
+    "source": {
+      "name": "X：Gemini (@GeminiApp)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/rvo5fyzeanu07hy3ibf5dlebi",
+      "original": "https://x.com/GeminiApp/status/2120186450927038900"
+    },
+    "publishedAt": "2026-11-10T16:06:55.000Z",
+    "discoveredAt": "2026-11-10T16:19:25.324Z",
+    "category": "ai-models",
+    "score": 71,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/rvo5fyzeanu07hy3ibf5dlebi"
+    }
+  },
+  {
+    "id": "gcmie1eqhxkwrn4692etyi159",
+    "title": "MiniMax H3 Image 开源图像模型上线 fal 平台",
+    "originalTitle": "MiniMax H3 Image is now available on fal.",
+    "summary": "fal 宣布 MiniMax 的开源权重图像模型 MiniMax H3 Image 现已在 fal 平台可用。该模型支持原生 4K 图像的生成与编辑，可结合多张参考图，并能精确渲染复杂文字，视觉质量高且生成速度快。",
+    "source": {
+      "name": "X：fal (@fal)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/gcmie1eqhxkwrn4692etyi159",
+      "original": "https://x.com/fal/status/2120184895423062521"
+    },
+    "publishedAt": "2026-11-10T16:00:44.000Z",
+    "discoveredAt": "2026-11-10T16:19:25.317Z",
+    "category": "ai-products",
+    "score": 58,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/gcmie1eqhxkwrn4692etyi159"
+    }
+  },
+  {
+    "id": "jt9aea57sg8yp2038b2hpdzye",
+    "title": "fal 介绍 MiniMax H3 Image 图像模型",
+    "originalTitle": "@MiniMax_AI Frontier image quality at remarkable speed.",
+    "summary": "fal 发文介绍 MiniMax H3 Image 图像模型，称其图像质量达到前沿水平且速度出色。该模型支持任意宽高比的原生 16MP 分辨率，并可在约 15 秒内完成 2K 图像编辑。",
+    "source": {
+      "name": "X：fal (@fal)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/jt9aea57sg8yp2038b2hpdzye",
+      "original": "https://x.com/fal/status/2120184898249978201"
+    },
+    "publishedAt": "2026-11-10T16:00:45.000Z",
+    "discoveredAt": "2026-11-10T16:19:25.310Z",
+    "category": "ai-models",
+    "score": 55,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/jt9aea57sg8yp2038b2hpdzye"
+    }
+  },
+  {
+    "id": "l7l1w2xc3o90zoz4a3g72f6n7",
+    "title": "fal 推介 MiniMax 的指令式图像编辑能力",
+    "originalTitle": "@MiniMax_AI Transform images with precise, instruction-based editing.",
+    "summary": "fal 发帖推介 MiniMax 的图像编辑功能，可通过精确的指令式编辑变换图像。该功能支持添加、移除或替换物体，更改风格与环境，并可渲染复杂文字、信息图和 UI 布局，同时保留重要的细节。",
+    "source": {
+      "name": "X：fal (@fal)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/l7l1w2xc3o90zoz4a3g72f6n7",
+      "original": "https://x.com/fal/status/2120184900732989845"
+    },
+    "publishedAt": "2026-11-10T16:00:46.000Z",
+    "discoveredAt": "2026-11-10T16:19:25.303Z",
+    "category": "ai-products",
+    "score": 55,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/l7l1w2xc3o90zoz4a3g72f6n7"
+    }
+  },
+  {
+    "id": "yo7h8mcm2ede0kdkbr1vxfjtm",
+    "title": "MiniMax 多参考图合成图像",
+    "originalTitle": "@MiniMax_AI Combine multiple reference images into a single, cohesive result.",
+    "summary": "@MiniMax_AI 将多张参考图合成为一张连贯统一的结果。\n\n把来自不同来源的角色、物体和环境融合在一起，同时保持视觉一致性，并掌控最终构图。",
+    "source": {
+      "name": "X：fal (@fal)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/yo7h8mcm2ede0kdkbr1vxfjtm",
+      "original": "https://x.com/fal/status/2120184903056654635"
+    },
+    "publishedAt": "2026-11-10T16:00:46.000Z",
+    "discoveredAt": "2026-11-10T16:19:25.297Z",
+    "category": "ai-products",
+    "score": 46,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/yo7h8mcm2ede0kdkbr1vxfjtm"
+    }
+  },
+  {
+    "id": "f7kmjvsv51tjf9mokseouuwnt",
+    "title": "MiniMax H3 Image 开源模型上线 ComfyUI 原生支持",
+    "originalTitle": "MiniMax H3 Image is now available in ComfyUI",
+    "summary": "MiniMax H3 Image 现已获得 ComfyUI 原生支持，模型开源权重、6 步采样、最高可输出 4096×4096 分辨率，单个 checkpoint 同时覆盖文生图和参考图编辑。",
+    "source": {
+      "name": "Comfy Blog"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/f7kmjvsv51tjf9mokseouuwnt",
+      "original": "https://blog.comfy.org/p/minimax-h3-image-is-now-available"
+    },
+    "publishedAt": "2026-11-10T16:05:43.000Z",
+    "discoveredAt": "2026-11-10T16:16:21.985Z",
+    "category": "ai-products",
+    "score": 69,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/f7kmjvsv51tjf9mokseouuwnt"
+    }
+  },
+  {
+    "id": "pbmkzn57w9cugbzl4hjulh22v",
+    "title": "Apple TV 应用新增手语翻译功能，11 月 13 日随《Being Heumann》上线",
+    "originalTitle": "Apple TV introduces new Sign Language interpretation feature",
+    "summary": "Apple TV 应用新增手语翻译功能，将于 11 月 13 日随电影《Being Heumann》全球流媒体首播上线，支持美国手语（ASL）和英国手语（BSL）。",
+    "source": {
+      "name": "Apple：Newsroom（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/pbmkzn57w9cugbzl4hjulh22v",
+      "original": "https://www.apple.com/newsroom/2026/11/apple-tv-introduces-new-sign-language-interpretation-feature/"
+    },
+    "publishedAt": "2026-11-09T16:00:00.000Z",
+    "discoveredAt": "2026-11-10T16:13:21.897Z",
+    "category": "ai-products",
+    "score": 48,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/pbmkzn57w9cugbzl4hjulh22v"
+    }
+  },
+  {
+    "id": "vi0ovegfbrn62xb9cj4ccuv5o",
+    "title": "NVIDIA 在 KubeCon 捐赠 OpenShell 给 CNCF 并发布多款 AI 工厂开源工具",
+    "originalTitle": "NVIDIA Expands Open Source Commitment With OpenShell Donation and New AI Infrastructure",
+    "summary": "NVIDIA 在 KubeCon 上宣布将用于安全和治理自主智能体的开源运行时 OpenShell 捐赠给 CNCF 作 Sandbox 项目，并参与 Google 发起的 Agent Substrate 项目，支持与 NVIDIA Dynamo 和 KAI Scheduler 集成。",
+    "source": {
+      "name": "NVIDIA Blog（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/vi0ovegfbrn62xb9cj4ccuv5o",
+      "original": "https://blogs.nvidia.com/blog/open-source-openshell-infrastructure/"
+    },
+    "publishedAt": "2026-11-10T16:00:03.000Z",
+    "discoveredAt": "2026-11-10T16:09:21.657Z",
+    "category": "ai-products",
+    "score": 61,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/vi0ovegfbrn62xb9cj4ccuv5o"
+    }
+  },
+  {
+    "id": "ycoyro6u2jmeoxrxn46h3dtnp",
+    "title": "Meta 将 AI 智能体 Muse 扩展至 Apple Watch 和 Android Wear OS",
+    "originalTitle": "Meta’s AI agent Muse lands on Apple Watch and Android Wear OS",
+    "summary": "Meta 周一宣布，其 AI 智能体 Muse 上线 Apple Watch 和 Android Wear OS，用户可在智能手表上通过语音通话、短信或听写与助手交互。这是继一个月前推出 iPad 版 Muse 后的又一次设备扩展，Muse 于 9 月首次登陆 App Store。上线后不久，Muse 成为 12 款在 App Store 前 40 天内美国下载量突破 1000 万的移动应用之一。",
+    "source": {
+      "name": "TechCrunch：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/ycoyro6u2jmeoxrxn46h3dtnp",
+      "original": "https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/"
+    },
+    "publishedAt": "2026-11-10T15:29:30.000Z",
+    "discoveredAt": "2026-11-10T16:08:20.651Z",
+    "category": "ai-products",
+    "score": 48,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/ycoyro6u2jmeoxrxn46h3dtnp"
+    }
+  },
+  {
+    "id": "a9qiut637kq30dsb3gxard3eb",
+    "title": "Google 推出 TPU 8tx 与 TPU 8i Max 两款专用 AI 芯片",
+    "originalTitle": "Google broadens its AI hardware portfolio with two new specialized chips",
+    "summary": "Google 发布第八代 TPU 的两款新变体 TPU 8tx 和 TPU 8i Max，分别面向机密推理与大内存负载场景。TPU 8tx 与 AMD 合作设计，基于 TPU 8t，将安全能力做进硬件层以保护敏感数据和模型权重，并支持在训练同时进行推理。TPU 8i Max 则将两颗 TPU 8i 合入单一封装，内存容量、算力和带宽翻倍。",
+    "source": {
+      "name": "TechCrunch：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/a9qiut637kq30dsb3gxard3eb",
+      "original": "https://techcrunch.com/2026/11/10/google-broadens-its-ai-hardware-portfolio-with-two-new-specialized-chips/"
+    },
+    "publishedAt": "2026-11-10T15:54:08.000Z",
+    "discoveredAt": "2026-11-10T16:08:20.644Z",
+    "category": "industry",
+    "score": 45,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/a9qiut637kq30dsb3gxard3eb"
+    }
+  },
+  {
+    "id": "zcwc57ndyas8laj8c8blsdk1n",
+    "title": "Google 面向公众发布 Gemini 4 Carbon，并在 Antigravity 预览 agent swarm 功能",
+    "originalTitle": "Google releases Gemini 4 Carbon with agent ‘swarm’ feature",
+    "summary": "Google 将 Gemini 4 Carbon 向公众开放，此前两周仅提供给部分网络安全防御者，并在 Antigravity 平台预览 swarm 功能，可将单个提示词变成协作的智能体团队。",
+    "source": {
+      "name": "The Verge：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/zcwc57ndyas8laj8c8blsdk1n",
+      "original": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout"
+    },
+    "publishedAt": "2026-11-10T16:00:00.000Z",
+    "discoveredAt": "2026-11-10T16:03:21.058Z",
+    "category": "ai-models",
+    "score": 81,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/zcwc57ndyas8laj8c8blsdk1n"
+    }
+  },
+  {
+    "id": "t9g33uqn3lfwm8cr1kr2fvnp7",
+    "title": "Google DeepMind 用 AlphaProof Code 对 Signal 协议机器码完成形式化安全验证",
+    "originalTitle": "Big achievement by Google DeepMind for showing that an AI system that proves a software is secure mathematically, with no need to trust t...",
+    "summary": "Google DeepMind 发布 AlphaProof Code 多智能体形式化验证框架，并首次对广泛部署协议 Signal 的生产机器码完成形式化安全验证。",
+    "source": {
+      "name": "X：Rohan Paul (@rohanpaul_ai)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/t9g33uqn3lfwm8cr1kr2fvnp7",
+      "original": "https://x.com/rohanpaul_ai/status/2120179172836622832"
+    },
+    "publishedAt": "2026-11-10T15:38:00.000Z",
+    "discoveredAt": "2026-11-10T15:58:25.013Z",
+    "category": "paper",
+    "score": 79,
+    "selected": true,
+    "reason": "转发梳理了 DeepMind 用 AI 智能体形式化验证 Signal 机器码的细节，读者可以了解验证流程、规模和相对人工团队的成本变化。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/t9g33uqn3lfwm8cr1kr2fvnp7"
+    }
+  },
+  {
+    "id": "nu3slf8n20i41wg2d17r3694f",
+    "title": "Robbyant 开源 LingBot-Touch 触觉模型",
+    "originalTitle": "Looks like a brilliant open source release for robotics.",
+    "summary": "Robbyant 开源 Apache 2.0 许可的 LingBot-Touch，将指尖传感器读数转为机器人控制软件可用的触觉信号。三个同尺寸编码器各 5.46M 参数，在 4000 小时数据上 JEPA 版本触觉→视频检索 top-5 达 49.3%，MAE 低于 9%，VAE 仅 3.1%。",
+    "source": {
+      "name": "X：Rohan Paul (@rohanpaul_ai)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/nu3slf8n20i41wg2d17r3694f",
+      "original": "https://x.com/rohanpaul_ai/status/2120183127343866177"
+    },
+    "publishedAt": "2026-11-10T15:53:43.000Z",
+    "discoveredAt": "2026-11-10T15:58:25.006Z",
+    "category": "paper",
+    "score": 47,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/nu3slf8n20i41wg2d17r3694f"
+    }
+  },
+  {
+    "id": "vrzedy4h0uvw0o8hkr333002c",
+    "title": "MiniMax 发布开源图像模型 H3-Image，10 秒生成 1600 万像素图像",
+    "originalTitle": "One idea, a world of uses.",
+    "summary": "MiniMax 发布开源图像模型 MiniMax H3-Image，支持 10 秒内生成 1600 万像素（4K）图像，具备精准提示词遵循与编辑能力，最多支持 16 张参考图。模型开放权重，已通过 API、MiniMax Code 和 Hailuo AI 提供，上线首周 16MP 以上生成享五折优惠，权重已上架 Hugging Face。",
+    "source": {
+      "name": "X：MiniMax Design (H3) (@Hailuo_AI)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/vrzedy4h0uvw0o8hkr333002c",
+      "original": "https://x.com/Hailuo_AI/status/2120180845587894565"
+    },
+    "publishedAt": "2026-11-10T15:44:39.000Z",
+    "discoveredAt": "2026-11-10T15:48:26.196Z",
+    "category": "ai-models",
+    "score": 63,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/vrzedy4h0uvw0o8hkr333002c"
+    }
+  },
+  {
+    "id": "bd8kl4p3kwcnrpgc0eehzdi9d",
+    "title": "MiniMax 发布开源图像生成模型 H3-Image，10 秒生成 1600 万像素 4K 图像",
+    "originalTitle": "4K image generation in 10 seconds! ⚡",
+    "summary": "MiniMax 发布开源权重图像生成模型 MiniMax H3-Image，主打 10 秒内生成 1600 万像素（16MP）4K 图像，支持精准提示词跟随、编辑和最多 16 张参考图。",
+    "source": {
+      "name": "X：MiniMax (@MiniMax_AI)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/bd8kl4p3kwcnrpgc0eehzdi9d",
+      "original": "https://x.com/MiniMax_AI/status/2120179737695826420"
+    },
+    "publishedAt": "2026-11-10T15:40:15.000Z",
+    "discoveredAt": "2026-11-10T15:44:23.853Z",
+    "category": "ai-models",
+    "score": 66,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/bd8kl4p3kwcnrpgc0eehzdi9d"
+    }
+  },
+  {
+    "id": "cg4c0qutwkgenvpt7g8867tjr",
+    "title": "DeepMind 发布 Gemini Robotics 2.5 并推出开源安全基准 ASIMOV-jailbreak",
+    "originalTitle": "DeepMind reveals Gemini Robotics 2.5 and open safety benchmark \"ASIMOV-jailbreak\"",
+    "summary": "Google DeepMind 发布新一代 Gemini Robotics 平台 2.5 版本，并准备开源安全基准 ASIMOV-jailbreak，为机器人与人类协同工作做准备。",
+    "source": {
+      "name": "Ars Technica：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/cg4c0qutwkgenvpt7g8867tjr",
+      "original": "https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/"
+    },
+    "publishedAt": "2026-11-10T15:00:39.000Z",
+    "discoveredAt": "2026-11-10T15:42:22.530Z",
+    "category": "ai-models",
+    "score": 62,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/cg4c0qutwkgenvpt7g8867tjr"
+    }
+  },
+  {
+    "id": "soss1gjogdbx2h2ktmr1ri5c4",
+    "title": "OpenAI 与 Upwork 发布报告：AI 正改变自由职业需求结构",
+    "originalTitle": "Work at the Frontier: AI’s effect on freelance work",
+    "summary": "OpenAI 与 Upwork 发布研究报告，分析 AI 对自由职业市场的影响。研究覆盖 63 个工作类别，其中 43 个类别中 ChatGPT 使用较活跃的项目在 Upwork 上的份额下降；AI 相关职位的任务组合到 2025 年底多样性提升 45%，约从 15 项等常见任务增至 21 项；AI 相关项目的固定预算更大、工时更多， hourly 费率相近。",
+    "source": {
+      "name": "OpenAI：官网动态（RSS · 排除企业/客户案例）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/soss1gjogdbx2h2ktmr1ri5c4",
+      "original": "https://openai.com/index/ai-effect-on-freelance-work"
+    },
+    "publishedAt": "2026-11-10T07:00:00.000Z",
+    "discoveredAt": "2026-11-10T15:41:29.417Z",
+    "category": "paper",
+    "score": 59,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/soss1gjogdbx2h2ktmr1ri5c4"
+    }
+  },
+  {
+    "id": "ix50kf9pdmr0dn0y5ly4014sd",
+    "title": "NVIDIA 讲解已捐赠给 CNCF 的 Agent Substrate 如何在 Kubernetes 上大规模运行 agent",
+    "originalTitle": "Agent Substrate: Advancing Kubernetes for Agents at Scale",
+    "summary": "NVIDIA 在技术博客中介绍开源项目 Agent Substrate，该项目已捐赠给 CNCF Sandbox，通过将大量 agent 会话多路复用到少量常驻 worker Pod 上，实现比标准容器高 10x 的密度，空闲会话会被检查点保存并在下次请求时恢复。",
+    "source": {
+      "name": "NVIDIA Technical Blog：Agentic AI / Generative AI"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/ix50kf9pdmr0dn0y5ly4014sd",
+      "original": "https://developer.nvidia.com/blog/agent-substrate-advancing-kubernetes-for-agents-at-scale/"
+    },
+    "publishedAt": "2026-11-09T16:00:00.000Z",
+    "discoveredAt": "2026-11-10T15:41:28.913Z",
+    "category": "ai-products",
+    "score": 56,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/ix50kf9pdmr0dn0y5ly4014sd"
+    }
+  },
+  {
+    "id": "os8ua01n7bl34o7tl4cfwdnrz",
+    "title": "NVIDIA 发布开源 Snapshot：GPU 推理负载秒级恢复",
+    "originalTitle": "Start and Restore GPU Workloads in Seconds with NVIDIA Snapshot",
+    "summary": "NVIDIA 发布开源组件 NVIDIA Snapshot，属于 DSX AI Factory 平台，可对 Kubernetes 上已初始化的 GPU 推理负载做 checkpoint/restore，把副本恢复从分钟级缩短到秒级。",
+    "source": {
+      "name": "NVIDIA Technical Blog：Agentic AI / Generative AI"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/os8ua01n7bl34o7tl4cfwdnrz",
+      "original": "https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot/"
+    },
+    "publishedAt": "2026-11-09T16:00:00.000Z",
+    "discoveredAt": "2026-11-10T15:41:28.905Z",
+    "category": "ai-products",
+    "score": 60,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/os8ua01n7bl34o7tl4cfwdnrz"
+    }
+  },
+  {
+    "id": "uge7vmdt81ghiucu1js6ithof",
+    "title": "Gemini 4 Carbon (gemini-4-carbon) 正式发布 GA",
+    "originalTitle": "November 10, 2026",
+    "summary": "Google 发布 Gemini 4 Carbon（gemini-4-carbon）正式可用版本，定位为其最强推理模型，面向持续智能体编码、多模态知识工作、科学推理和网络安全防御。2026 年 11 月 30 日前提供入门价 $2.00 per 1M input tokens、$10.00 per 1M output tokens。",
+    "source": {
+      "name": "Gemini API：更新日志（网页）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/uge7vmdt81ghiucu1js6ithof",
+      "original": "https://ai.google.dev/gemini-api/docs/changelog#11-10-2026"
+    },
+    "publishedAt": "2026-11-10T00:00:00.000Z",
+    "discoveredAt": "2026-11-10T15:41:24.816Z",
+    "category": "ai-models",
+    "score": 74,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/uge7vmdt81ghiucu1js6ithof"
+    }
+  },
+  {
+    "id": "rf7iyeb3fvv6kfqrnumafk7b3",
+    "title": "MiniMax 开源 H3-Image 图像生成模型，10 秒可生成 16MP 4K 图像",
+    "originalTitle": "MiniMax 开源 H3-Image 生图模型，10 秒就能生成一张 4K 图像",
+    "summary": "MiniMax 宣布 H3-Image 图像生成模型正式发布并开放权重，该模型衍生自 H3，具备文生图、图像参考和图像编辑能力。它可在 10 秒内生成 4096×4096 像素（约 16MP）的高分辨率图像，官方称速度达市面主流水平的 5 倍，支持最多 16 张参考图，并提供官方五折限免、Hugging Face 权重和 API 入口。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/rf7iyeb3fvv6kfqrnumafk7b3",
+      "original": "https://www.ithome.com/1/025/191.htm"
+    },
+    "publishedAt": "2026-11-10T15:25:52.757Z",
+    "discoveredAt": "2026-11-10T15:37:21.735Z",
+    "category": "ai-models",
+    "score": 63,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/rf7iyeb3fvv6kfqrnumafk7b3"
+    }
+  },
+  {
+    "id": "i9rzx54gcdenihxcrea23dn29",
+    "title": "MiniMax 发布开源图像生成模型 H3-Image，10 秒生成 4K 图像",
+    "originalTitle": "MiniMax H3-Image 开源：让 4K 图像生成进入 10 秒时代",
+    "summary": "MiniMax 正式发布并开放权重的 H3-Image 是衍生自 H3 的图像生成模型，支持文本生成图像、图像参考和图像编辑。它可在 10 秒内生成 4096×4096 像素约 16MP 的图像，官方称速度达市面主流的 5 倍，指令遵循能力为开源模型中最强并最多支持 16 张参考图。",
+    "source": {
+      "name": "公众号：MiniMax（稀宇科技）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/i9rzx54gcdenihxcrea23dn29",
+      "original": "https://mp.weixin.qq.com/s/k155NbBb4srZoJBZvlWttA"
+    },
+    "publishedAt": "2026-11-10T15:00:58.000Z",
+    "discoveredAt": "2026-11-10T15:31:17.753Z",
+    "category": "ai-models",
+    "score": 70,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/i9rzx54gcdenihxcrea23dn29"
+    }
+  },
+  {
+    "id": "o7m1a20m2p7k9jpfn0uk8oaot",
+    "title": "Pragmatic Engineer 对话 Sean Allen：软件正确性与供应链安全",
+    "originalTitle": "Software correctness & supply chain security, with Sean Allen",
+    "summary": "Pragmatic Engineer 与 Antithesis 杰出工程师、Pony 语言核心贡献者 Sean Allen 对谈软件正确性。Sean 认为应通过强类型系统在编译期禁止非法状态，而非依赖手工测试；他提出用可反复执行的“workloads”（如 The Bank Test）替代单元测试，并主张质量应从头构建而非依赖后期 CI/CD 关卡。",
+    "source": {
+      "name": "Pragmatic Engineer（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/o7m1a20m2p7k9jpfn0uk8oaot",
+      "original": "https://newsletter.pragmaticengineer.com/p/software-correctness"
+    },
+    "publishedAt": "2026-11-10T15:00:21.000Z",
+    "discoveredAt": "2026-11-10T15:25:20.827Z",
+    "category": "opinion",
+    "score": 50,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/o7m1a20m2p7k9jpfn0uk8oaot"
+    }
+  },
+  {
+    "id": "jbfg1v2t2nu5qs8lorwyw3tlp",
+    "title": "Google DeepMind 发布 Gemini Robotics 2.5 视觉-语言-动作模型",
+    "originalTitle": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+    "summary": "Google DeepMind 发布迄今最强的视觉-语言-动作（VLA）模型 Gemini Robotics 2.5，在超过 200 个任务上测试，成功率较此前基线提升 30% 至 100%，完成任务速度快 20% 至 30%。",
+    "source": {
+      "name": "Google DeepMind：Blog（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/jbfg1v2t2nu5qs8lorwyw3tlp",
+      "original": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+    },
+    "publishedAt": "2026-11-09T19:51:47.000Z",
+    "discoveredAt": "2026-11-10T15:22:23.468Z",
+    "category": "ai-models",
+    "score": 58,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/jbfg1v2t2nu5qs8lorwyw3tlp"
+    }
+  },
+  {
+    "id": "hs6afw57curja8t8goi7v85gz",
+    "title": "Hugging Face 详解决策模型接口及其在 Transformers 和 llama.cpp 中的支持",
+    "originalTitle": "Decision Models in Hugging Face",
+    "summary": "Hugging Face 官方博客介绍决策模型这一概念：模型接收 state 与 questions，对预定义答案直接输出概率分布而非逐 token 生成文本。",
+    "source": {
+      "name": "Hugging Face 官方团队博客"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/hs6afw57curja8t8goi7v85gz",
+      "original": "https://huggingface.co/blog/decision"
+    },
+    "publishedAt": "2026-11-10T00:00:00.767Z",
+    "discoveredAt": "2026-11-10T15:21:21.986Z",
+    "category": "ai-products",
+    "score": 61,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/hs6afw57curja8t8goi7v85gz"
+    }
+  },
+  {
+    "id": "hcox4cmagcbarj6r56e5bmd1t",
+    "title": "Google DeepMind 发布 Gemini Robotics 2.5",
+    "originalTitle": "Gemini Robotics 2.5 is here. 🤖",
+    "summary": "Google DeepMind 发布 Gemini Robotics 2.5，定位为最新物理 AI，可学习数百项日常技能，示例包括叠衣服、上餐点以及在工厂自主分拣汽车零件。",
+    "source": {
+      "name": "X：Google DeepMind (@GoogleDeepMind)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/hcox4cmagcbarj6r56e5bmd1t",
+      "original": "https://x.com/GoogleDeepMind/status/2120169787896525104"
+    },
+    "publishedAt": "2026-11-10T15:00:42.000Z",
+    "discoveredAt": "2026-11-10T15:15:25.662Z",
+    "category": "ai-models",
+    "score": 56,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/hcox4cmagcbarj6r56e5bmd1t"
+    }
+  },
+  {
+    "id": "ia8ckq365fz1orr62we4o67c3",
+    "title": "Google DeepMind：Gemini 4 Argon 辅助构建 Gemini Robotics 2.5，缩短数月训练时间",
+    "originalTitle": "Gemini 4 Argon helped build Gemini Robotics 2.5, speeding up months of training.",
+    "summary": "Google DeepMind 介绍 Gemini 4 Argon 辅助构建 Gemini Robotics 2.5，将数月训练时间缩短。该方法从单个摄像头视角创建虚拟练习空间，并通过回看自身错误来修正技术，从而提升真实机器人上的表现。",
+    "source": {
+      "name": "X：Google DeepMind (@GoogleDeepMind)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/ia8ckq365fz1orr62we4o67c3",
+      "original": "https://x.com/GoogleDeepMind/status/2120169790853513261"
+    },
+    "publishedAt": "2026-11-10T15:00:43.000Z",
+    "discoveredAt": "2026-11-10T15:15:25.655Z",
+    "category": "ai-products",
+    "score": 52,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/ia8ckq365fz1orr62we4o67c3"
+    }
+  },
+  {
+    "id": "n2vis4qwn3s3eypvgw12jfjap",
+    "title": "Gemini Robotic 2.5 助 Apollo 2 分拣零件",
+    "originalTitle": "In a proof of concept with @Apptronik and @MercedesBenz Gemini Robotic 2.5 helped the Apollo 2 robot pick and organize car parts for asse...",
+    "summary": "在与 @Apptronik 和 @MercedesBenz 的概念验证中，Gemini Robotic 2.5 帮助 Apollo 2 机器人以 96% 的准确率挑选并整理用于装配的汽车零件。",
+    "source": {
+      "name": "X：Google DeepMind (@GoogleDeepMind)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/n2vis4qwn3s3eypvgw12jfjap",
+      "original": "https://x.com/GoogleDeepMind/status/2120169796184478162"
+    },
+    "publishedAt": "2026-11-10T15:00:44.000Z",
+    "discoveredAt": "2026-11-10T15:15:25.631Z",
+    "category": "ai-models",
+    "score": 44,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/n2vis4qwn3s3eypvgw12jfjap"
+    }
+  },
+  {
+    "id": "o6bc5zo2ku3oycpurqqmkk5lm",
+    "title": "Gemini Robotics 2.5 新增安全防护能力",
+    "originalTitle": "As robots move into more real-world spaces, they need greater safety measures. We’ve built in new ways for them to spot hazards, steer aw...",
+    "summary": "随着机器人进入更多真实场景，它们需要更强的安全措施。我们内置了新方法，让机器人能够识别危险、避开人类，并针对越狱攻击进行测试。\n\n了解更多关于 Gemini Robotics 2.5 → https://goo.gle/4zBBUA6",
+    "source": {
+      "name": "X：Google DeepMind (@GoogleDeepMind)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/o6bc5zo2ku3oycpurqqmkk5lm",
+      "original": "https://x.com/GoogleDeepMind/status/2120169799007580406"
+    },
+    "publishedAt": "2026-11-10T15:00:45.000Z",
+    "discoveredAt": "2026-11-10T15:15:25.622Z",
+    "category": "ai-products",
+    "score": 43,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/o6bc5zo2ku3oycpurqqmkk5lm"
+    }
+  },
+  {
+    "id": "yshr81morbvxs39fq2y2rw6rg",
+    "title": "Gary Marcus 质疑 Anthropic 1.4 万亿美元 IPO 估值",
+    "originalTitle": "Just say no to Anthropic’s IPO",
+    "summary": "Gary Marcus 评论 Anthropic 拟以最高 1.4 万亿美元估值 IPO，称该公司除一个异常季度外从未盈利，未来负债接近 9000 亿美元。他引用 Q2 环比增长 147% 而 Q3 降至 47% 的数据，认为 tokenmaxxing 退潮与中国竞品崛起使万亿估值失去依据，并援引 S-1 中公司自认成本将上升、收入增速难以为继的表述。",
+    "source": {
+      "name": "Gary Marcus：The Road to AI We Can Trust（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/yshr81morbvxs39fq2y2rw6rg",
+      "original": "https://garymarcus.substack.com/p/just-say-no-to-anthropics-ipo"
+    },
+    "publishedAt": "2026-11-10T14:37:21.000Z",
+    "discoveredAt": "2026-11-10T15:14:22.166Z",
+    "category": "opinion",
+    "score": 84,
+    "selected": true,
+    "reason": "文章把 IPO 估值与增速放缓、巨额承诺负债放在一起比对，为评估 Anthropic 财务风险提供了可核查的细节。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/yshr81morbvxs39fq2y2rw6rg"
+    }
+  },
+  {
+    "id": "gzrrng5ry1y152tm2qc4d2h92",
+    "title": "Anthropic 发布 Claude Fable 5.2 与 Mythos 5.2：同一模型、不同安全限制",
+    "originalTitle": "Anthropic Launches Claude Fable 5.2 and Mythos 5.2: Same Model, Different Safeguards",
+    "summary": "Anthropic 发布 Claude Fable 5.2 和 Claude Mythos 5.2，两者是同一底层模型，Fable 5.2 增加拦截高风险网络安全和生物研究任务的分类器，Mythos 5.2 取消这些限制、需通过验证项目访问。",
+    "source": {
+      "name": "MarkTechPost（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/gzrrng5ry1y152tm2qc4d2h92",
+      "original": "https://www.marktechpost.com/2026/11/10/anthropic-claude-fable-5-2-mythos-5-2-release/"
+    },
+    "publishedAt": "2026-11-10T14:59:09.000Z",
+    "discoveredAt": "2026-11-10T15:09:27.208Z",
+    "category": "ai-models",
+    "score": 82,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/gzrrng5ry1y152tm2qc4d2h92"
+    }
+  },
+  {
+    "id": "o8wia37rjad1q67cmrmy3uvsb",
+    "title": "404 Media：Claude 和 Codex 加强限制，AI 逆向工程潮流遇阻",
+    "originalTitle": "'Reverse Engineer Anything': AI Companies Crack Down on the Coolest Thing People Were Doing With AI",
+    "summary": "404 Media 报道，用户用 Anthropic 的 Claude 和 OpenAI 的 Codex 对自有设备做 AI 逆向工程时，开始触发安全检查、警告或账号封禁，如 X 用户 log4j 用 Codex 逆向 Samsung 电视后被封号，项目 Decomp.wtf 也已关闭。",
+    "source": {
+      "name": "404 Media（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/o8wia37rjad1q67cmrmy3uvsb",
+      "original": "https://www.404media.co/reverse-engineer-anything-ai-companies-crack-down-on-the-coolest-thing-people-were-doing-with-ai/"
+    },
+    "publishedAt": "2026-11-10T14:21:37.000Z",
+    "discoveredAt": "2026-11-10T15:08:25.241Z",
+    "category": "industry",
+    "score": 73,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/o8wia37rjad1q67cmrmy3uvsb"
+    }
+  },
+  {
+    "id": "x2sowbhu7bdp7jo5wghxoqa1b",
+    "title": "404 Media：Claude 与 Codex 收紧 AI 逆向工程，用户转向开源本地模型",
+    "originalTitle": "Come and Take It",
+    "summary": "404 Media 报道，用 Anthropic Claude 和 OpenAI Codex 对自有设备做 AI 逆向工程的用户近期纷纷触发安全护栏、账号被限制或封禁，做 Decomp.wtf 的项目也已关闭，涉及的用途包括救砖 IoT 设备、给智能电视装新系统等。",
+    "source": {
+      "name": "404 Media（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/x2sowbhu7bdp7jo5wghxoqa1b",
+      "original": "https://www.404media.co/come-and-take-it/"
+    },
+    "publishedAt": "2026-11-10T14:41:26.000Z",
+    "discoveredAt": "2026-11-10T15:08:25.217Z",
+    "category": "industry",
+    "score": 62,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/x2sowbhu7bdp7jo5wghxoqa1b"
+    }
+  },
+  {
+    "id": "gko8pn67g9zuqtwsxl0umqomh",
+    "title": "COP31 的 Antalya AI 环保 pledge 被批为\"残酷玩笑\"",
+    "originalTitle": "The global pledge to use AI for climate good is a cruel joke",
+    "summary": "190 多个国家的谈判代表本月齐聚土耳其安塔利亚参加 COP31 气候峰会，土耳其提前公布《Antalya 人工智能 pledge》，邀请各国在 11 月 16 日正式发布前背书。",
+    "source": {
+      "name": "The Verge：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/gko8pn67g9zuqtwsxl0umqomh",
+      "original": "https://www.theverge.com/science/1030252/ai-data-center-climate-pledge-united-nations-cop31"
+    },
+    "publishedAt": "2026-11-09T21:13:16.000Z",
+    "discoveredAt": "2026-11-10T15:02:25.719Z",
+    "category": "opinion",
+    "score": 47,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/gko8pn67g9zuqtwsxl0umqomh"
+    }
+  },
+  {
+    "id": "cn6yfxbzki9hnkrc5v3z71gqv",
+    "title": "Adobe 在 Max 大会押注智能体，Creative Cloud 本地 MCP 集成 2027 年初开私测",
+    "originalTitle": "Adobe is going all in on agentic AI",
+    "summary": "Adobe 在 Max 大会上公布多项智能体计划：Creative Cloud 本地 MCP 集成将让 OpenAI、Google、Anthropic 等第三方 AI 智能体在 Photoshop、Illustrator、Premiere 和 After Effects 中直接修改本地原生项目文件，私测预计 2027 年初启动。",
+    "source": {
+      "name": "The Verge：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/cn6yfxbzki9hnkrc5v3z71gqv",
+      "original": "https://www.theverge.com/tech/1030593/adobe-max-ai-agents-mcp-firefly-assistant-updates"
+    },
+    "publishedAt": "2026-11-10T14:00:00.000Z",
+    "discoveredAt": "2026-11-10T15:02:25.692Z",
+    "category": "ai-products",
+    "score": 54,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/cn6yfxbzki9hnkrc5v3z71gqv"
+    }
+  },
+  {
+    "id": "vsl8mxe1wtsjxzuon4g65ap8b",
+    "title": "Anthropic IPO 定价每股 $70.00 至 $78.00，估值最高可达 $1.4 万亿",
+    "originalTitle": "Anthropic targets $1.4 trillion IPO",
+    "summary": "Anthropic 周二确认其 IPO 发行价预计在 $70.00 至 $78.00 每股之间，估值最高 $1.4 万亿，低于此前预期的最高 $2 万亿。据 The Wall Street Journal 报道，股票目标在下周四或周五开始交易，将申请在纳斯达克以代码 \"ANT\" 上市其 A 类普通股；作为对比，OpenAI 上周估值为 $1.25 万亿。",
+    "source": {
+      "name": "The Verge：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/vsl8mxe1wtsjxzuon4g65ap8b",
+      "original": "https://www.theverge.com/ai-artificial-intelligence/1030703/anthropic-ipo-1-4-trillion"
+    },
+    "publishedAt": "2026-11-10T14:06:54.000Z",
+    "discoveredAt": "2026-11-10T15:02:25.684Z",
+    "category": "industry",
+    "score": 86,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/vsl8mxe1wtsjxzuon4g65ap8b"
+    }
+  },
+  {
+    "id": "f1z5v9nswvnu4w2plxd4tg22t",
+    "title": "The Information 报道称与英伟达 CEO 黄仁勋相关人士向中国买家转手 75 亿美元硬件",
+    "originalTitle": "According to The Information Jensen Huang’s lover routed $7.5B of Nvidia hardware to Chinese buyers.",
+    "summary": "据 The Information 报道，与英伟达 CEO 黄仁勋有染的 Alice Huang（无亲属关系）与丈夫和姐姐在中国和新加坡建立采购网络，涉资 75 亿美元。",
+    "source": {
+      "name": "X：Rohan Paul (@rohanpaul_ai)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/f1z5v9nswvnu4w2plxd4tg22t",
+      "original": "https://x.com/rohanpaul_ai/status/2120162909422780789"
+    },
+    "publishedAt": "2026-11-10T14:33:22.000Z",
+    "discoveredAt": "2026-11-10T14:56:32.046Z",
+    "category": "industry",
+    "score": 78,
+    "selected": true,
+    "reason": "原文转述 The Information 的报道，梳理了涉事主体的采购网络结构和约 24 万张受限芯片流入中国的路径。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/f1z5v9nswvnu4w2plxd4tg22t"
+    }
+  },
+  {
+    "id": "zao5blbos3ekrlik8mjuh5dav",
+    "title": "Adobe MAX 大会公布 Creative Cloud 本地 MCP 接入，第三方智能体可本地操作 Photoshop 等软件",
+    "originalTitle": "Adobe Creative Cloud 向第三方智能体大开城门，未来让 AI 帮你本地修图剪片",
+    "summary": "Adobe 在 11 月 10 日迈阿密 Adobe MAX 大会上公布 Creative Cloud 的本地 MCP 接入功能，OpenAI、谷歌和 Anthropic 等第三方 AI 智能体可直接在本地操作 Photoshop、Illustrator、Premiere 和 After Effects。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/zao5blbos3ekrlik8mjuh5dav",
+      "original": "https://www.ithome.com/1/025/177.htm"
+    },
+    "publishedAt": "2026-11-10T14:27:55.630Z",
+    "discoveredAt": "2026-11-10T14:55:25.802Z",
+    "category": "ai-products",
+    "score": 50,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/zao5blbos3ekrlik8mjuh5dav"
+    }
+  },
+  {
+    "id": "vyecfuqv7rgzuzbws86f78wvh",
+    "title": "MiniMax 发布 H3-Image 图像模型并开源权重",
+    "originalTitle": "It's here! Introducing MiniMax H3-Image, and we're releasing the model weights!",
+    "summary": "MiniMax 发布图像模型 MiniMax H3-Image 并开源模型权重，可在 10-20 秒内生成 4K × 4K（16 million pixel）图像。",
+    "source": {
+      "name": "X：MiniMax (@MiniMax_AI)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/vyecfuqv7rgzuzbws86f78wvh",
+      "original": "https://x.com/MiniMax_AI/status/2120158341229928576"
+    },
+    "publishedAt": "2026-11-10T14:15:13.000Z",
+    "discoveredAt": "2026-11-10T14:42:31.121Z",
+    "category": "ai-models",
+    "score": 66,
+    "selected": true,
+    "reason": "原文给出速度、画质、可控性三项具体能力及开放入口，读者可据此评估它在图像生成工作流中的可用性。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/vyecfuqv7rgzuzbws86f78wvh"
+    }
+  },
+  {
+    "id": "vdrnme40gpbcl7kdzbi84ksad",
+    "title": "乌兰察布如何从农业小城变成 AI 算力重镇并吸引年轻人",
+    "originalTitle": "👨🏻‍🏭Ulanqab, a Remote Chinese City, Becomes an AI Boomtown and a Magnet for Young Workers",
+    "summary": "Recode China AI 翻译整理了人民日报一篇第一人称报道，由在乌兰察布从事数据中心运维五年的员工张立伟（化名）讲述这座城市如何借助凉爽气候、低廉电价和\"东数西算\"政策从农业城市转型为 AI 算力枢纽。",
+    "source": {
+      "name": "Recode China AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/vdrnme40gpbcl7kdzbi84ksad",
+      "original": "https://www.recodechinaai.com/p/ulanqab-a-remote-chinese-city-becomes"
+    },
+    "publishedAt": "2026-11-10T14:04:32.000Z",
+    "discoveredAt": "2026-11-10T14:40:28.450Z",
+    "category": "industry",
+    "score": 59,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/vdrnme40gpbcl7kdzbi84ksad"
+    }
+  },
+  {
+    "id": "rz0bzkhaoa52adlq2ngl26b27",
+    "title": "LiveKit 发布 ROS 2 Portal，用 WebRTC 连接跨网络 ROS 图",
+    "originalTitle": "Introducing LiveKit Portal for ROS 2",
+    "summary": "LiveKit 发布 LiveKit Portal for ROS 2，一个独立 ROS 2 节点，将 ROS 图连接到 LiveKit 房间，让 ROS 与非 ROS 参与者通过 WebRTC 交换 topics、服务调用和视频，无需跨网络暴露 DDS 或自建传输层。",
+    "source": {
+      "name": "LiveKit 产品与工程博客"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/rz0bzkhaoa52adlq2ngl26b27",
+      "original": "https://livekit.com/blog/introducing-livekit-ros-portal"
+    },
+    "publishedAt": "2026-11-10T15:00:00.000Z",
+    "discoveredAt": "2026-11-10T14:31:28.669Z",
+    "category": "ai-products",
+    "score": 53,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/rz0bzkhaoa52adlq2ngl26b27"
+    }
+  },
+  {
+    "id": "szadguglay848wvupyto5trqi",
+    "title": "Google 与 Adobe 扩大合作，将 Adobe 工具引入 Google 应用并将 Gemini 模型接入 Adobe",
+    "originalTitle": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+    "summary": "Google 在 Adobe MAX 宣布扩大与 Adobe 的合作，把 Adobe 创意与生产力工具直接引入 Google 日常产品，同时把 Google 前沿 AI 模型带入 Adobe 应用。",
+    "source": {
+      "name": "Google Blog：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/szadguglay848wvupyto5trqi",
+      "original": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/"
+    },
+    "publishedAt": "2026-11-10T14:00:00.000Z",
+    "discoveredAt": "2026-11-10T14:31:28.493Z",
+    "category": "industry",
+    "score": 55,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/szadguglay848wvupyto5trqi"
+    }
+  },
+  {
+    "id": "ak82wsrobv7006ewzk1ool4gl",
+    "title": "Cyanogen 联合创始人 Kirt McMaster 推 Kora Systems，瞄准 AI 时代的 Windows",
+    "originalTitle": "After challenging Google’s Android with Cyanogen, its co-founder takes aim at Windows for AI era",
+    "summary": "Cyanogen 联合创始人 Kirt McMaster 的新公司 Kora Systems 发布了一款 Linux 桌面操作系统，将 AI 模型与自主智能体直接集成进系统，可跨应用工作、访问文件并在任务间保留上下文。",
+    "source": {
+      "name": "TechCrunch：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/ak82wsrobv7006ewzk1ool4gl",
+      "original": "https://techcrunch.com/2026/11/10/after-challenging-googles-android-with-cyanogen-its-co-founder-takes-aim-at-windows-for-ai-era/"
+    },
+    "publishedAt": "2026-11-10T14:00:00.000Z",
+    "discoveredAt": "2026-11-10T14:22:26.716Z",
+    "category": "industry",
+    "score": 46,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/ak82wsrobv7006ewzk1ool4gl"
+    }
+  },
+  {
+    "id": "l6raibo1zx8tfn1208pojfb2e",
+    "title": "Spotify AI DJ 新增多语音色与个性，并可关闭串场解说",
+    "originalTitle": "Spotify’s AI DJ gets new voices, personalities, and an option for less chatter",
+    "summary": "Spotify 为 AI DJ 新增可选的多种语音与个性，Premium 用户可在英语和西班牙语共 9 种新音色间切换，并能关闭歌曲间的解说。该功能已覆盖超 95 个市场，AI DJ 目前有超过 9400 万 Premium 听众使用。新音色于 11 月 10 日起向已支持市场的 Premium 用户推送。",
+    "source": {
+      "name": "TechCrunch：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/l6raibo1zx8tfn1208pojfb2e",
+      "original": "https://techcrunch.com/2026/11/10/spotifys-ai-dj-gets-new-voices-personalities-and-an-option-for-less-chatter/"
+    },
+    "publishedAt": "2026-11-10T14:00:00.000Z",
+    "discoveredAt": "2026-11-10T14:22:26.709Z",
+    "category": "ai-products",
+    "score": 45,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/l6raibo1zx8tfn1208pojfb2e"
+    }
+  },
+  {
+    "id": "bbqkapwzzux4qt6ns0zsh7b7s",
+    "title": "Anthropic 将 IPO 发行价区间定为 70 至 78 美元，隐含估值达 1.404 万亿美元",
+    "originalTitle": "Anthropic sets IPO price range of $70 to $78 per share to reach an implied valuation of $1.404 trillion",
+    "summary": "Anthropic 在更新后的 IPO 招股文件中将发行价区间定为每股 70 至 78 美元，共发行 8.25 亿股 A 类股，预计募资 577.5 亿至 643.5 亿美元，若按区间上限定价隐含估值可达 1.404 万亿美元，高于其 5 月融资时的 9650 亿美元估值。",
+    "source": {
+      "name": "TechCrunch：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/bbqkapwzzux4qt6ns0zsh7b7s",
+      "original": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/"
+    },
+    "publishedAt": "2026-11-10T14:01:39.000Z",
+    "discoveredAt": "2026-11-10T14:22:26.703Z",
+    "category": "industry",
+    "score": 82,
+    "selected": true,
+    "reason": "原文给出 Anthropic 的 IPO 定价区间、融资规模与治理安排，并附 OpenAI 估值对照，便于读者衡量这轮 AI 上市的实际成色。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/bbqkapwzzux4qt6ns0zsh7b7s"
+    }
+  },
+  {
+    "id": "gh7scwsyrw35gyscuobzv0fz2",
+    "title": "Adobe 为 Photoshop、Premiere、Firefly 加入 AI 智能体功能，并发布本地 MCP",
+    "originalTitle": "Adobe brings AI agents and new creative tools to Photoshop, Premiere, and Firefly",
+    "summary": "Adobe 在迈阿密 MAX 大会上宣布向 Photoshop、Premiere、Illustrator 和 InDesign 注入更多 AI，并扩展 Firefly 的创意 AI 智能体。",
+    "source": {
+      "name": "TechCrunch：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/gh7scwsyrw35gyscuobzv0fz2",
+      "original": "https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/"
+    },
+    "publishedAt": "2026-11-10T14:05:10.000Z",
+    "discoveredAt": "2026-11-10T14:22:26.696Z",
+    "category": "ai-products",
+    "score": 65,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/gh7scwsyrw35gyscuobzv0fz2"
+    }
+  },
+  {
+    "id": "gbyp35reiyczetrirpyzycssq",
+    "title": "Lovable 介绍平台安全机制：自动扫描、一键修复与深度扫描功能",
+    "originalTitle": "Find it, fix it, ship it: building secure apps on Lovable",
+    "summary": "Lovable 发布安全功能说明，介绍平台如何帮助无技术背景的开发者构建安全应用。平台默认提供安全登录、密钥加密和构建时扫描，所有账户包括免费账户均可用；每次发布前会检查代码、应用逻辑、数据库 schema 和行级安全策略，发现的问题可通过 Fix 按钮由 agent 自动修复，也可开启 Auto-fix 自动解决，最常见问题是数据访问规则过于开放。",
+    "source": {
+      "name": "Lovable Blog"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/gbyp35reiyczetrirpyzycssq",
+      "original": "https://lovable.dev/blog/find-it-fix-it-ship-it"
+    },
+    "publishedAt": "2026-11-10T14:00:00.000Z",
+    "discoveredAt": "2026-11-10T14:21:28.932Z",
+    "category": "tip",
+    "score": 60,
+    "selected": true,
+    "reason": "官方说明平台默认安全机制、扫描修复流程与用户需自行复核的部分，读者可据此了解在 Lovable 上构建安全应用的责任分工。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/gbyp35reiyczetrirpyzycssq"
+    }
+  },
+  {
+    "id": "z68n80gno9fz2iwdgj4wr9tyw",
+    "title": "黄仁ullah承认婚外情，Nvidia 董事会调查对方是否为中国国安部工作",
+    "originalTitle": "The Spy Who Leased Me",
+    "summary": "周日黄仁ullah向全体 Nvidia 员工发邮件承认与 Megaspeed 高管 Alice Huang 的婚外情，其董事会已启动调查，核查该女士是否为中国国家安全部工作。Megaspeed 这家被怀疑向中国走私 Nvidia 芯片的新加坡云公司仍在继续采购芯片。",
+    "source": {
+      "name": "ChinaTalk（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/z68n80gno9fz2iwdgj4wr9tyw",
+      "original": "https://www.chinatalk.media/p/the-spy-who-leased-me"
+    },
+    "publishedAt": "2026-11-10T12:28:08.000Z",
+    "discoveredAt": "2026-11-10T14:20:27.516Z",
+    "category": "industry",
+    "score": 80,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/z68n80gno9fz2iwdgj4wr9tyw"
+    }
+  },
+  {
+    "id": "mjf3qrsabv0uql31d37q7my5d",
+    "title": "Stanford HAI 解读第三份 AI100 报告：AI 已超出预期与治理",
+    "originalTitle": "The World Has Changed: Insights From The New AI100 Report",
+    "summary": "Stanford HAI 撰文解读 AI100 于 2026 年发布的第三份报告，认为 AI 的发展速度已超出预期和治理能力。报告提出规模扩张正撞上数据稀缺与训练成本墙，AI 正压缩科研周期，且致命目标打击已出现无人工监督的情况；报告同时警告经济数据尚未体现 AI 收益、可能存在金融泡沫，国际治理仍停留在原则声明层面。",
+    "source": {
+      "name": "Stanford HAI News（网页）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/mjf3qrsabv0uql31d37q7my5d",
+      "original": "https://hai.stanford.edu/news/the-world-has-changed-insights-from-the-new-ai100-report"
+    },
+    "publishedAt": "2026-11-09T16:00:00.000Z",
+    "discoveredAt": "2026-11-10T14:12:27.007Z",
+    "category": "paper",
+    "score": 59,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/mjf3qrsabv0uql31d37q7my5d"
+    }
+  },
+  {
+    "id": "iqywy7qlvyeci8qfzjv93tl4o",
+    "title": "八个国家与主要 AI 实验室在巴黎宣言中承诺安全措施和关停机制",
+    "originalTitle": "Eight countries and top AI labs agree to shutdown mechanisms in new Paris declaration",
+    "summary": "八个国家、科技公司及民间组织在巴黎和平论坛前夕签署《AI 安全与保障巴黎呼吁》，OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、Microsoft 的 Brad Smith 和 Mistral AI 的 Arthur Mensch 等参与，德国未签署。",
+    "source": {
+      "name": "The Decoder：AI News（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/iqywy7qlvyeci8qfzjv93tl4o",
+      "original": "https://the-decoder.com/eight-countries-and-top-ai-labs-agree-to-shutdown-mechanisms-in-new-paris-declaration/"
+    },
+    "publishedAt": "2026-11-10T13:37:16.000Z",
+    "discoveredAt": "2026-11-10T14:08:29.869Z",
+    "category": "industry",
+    "score": 66,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/iqywy7qlvyeci8qfzjv93tl4o"
+    }
+  },
+  {
+    "id": "oesqqhekbr8e1bekkcitpguqh",
+    "title": "Anthropic Fable 5.2 在 Remote Labor Index 上以 41.3% 领跑真实自由职业任务",
+    "originalTitle": "Anthropic's Fable 5.2 completes 41 percent of real freelance jobs, up from 2.5 percent a year ago",
+    "summary": "The Decoder 报道，Anthropic 新模型 Fable 5.2 在 Scale Labs 和 Center for AI Safety 的 Remote Labor Index 基准上以 41.3% 排名第一，该测试衡量 AI 智能体能否把真实自由职业项目做到让付费客户接受的质量。",
+    "source": {
+      "name": "The Decoder：AI News（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/oesqqhekbr8e1bekkcitpguqh",
+      "original": "https://the-decoder.com/anthropics-fable-5-2-completes-41-percent-of-real-freelance-jobs-up-from-2-5-percent-a-year-ago/"
+    },
+    "publishedAt": "2026-11-10T14:07:47.000Z",
+    "discoveredAt": "2026-11-10T14:08:29.861Z",
+    "category": "ai-models",
+    "score": 81,
+    "selected": true,
+    "reason": "原文整理了 Fable 5.2 在 Remote Labor Index 的完整榜单和任务细节，读者可以对比各模型在真实接单任务上的实际差距。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/oesqqhekbr8e1bekkcitpguqh"
+    }
+  },
+  {
+    "id": "uuitvxy5plnxwdi5728b9ejjk",
+    "title": "Ring 发布室内 AI 无人机摄像头 Drone Cam，2027 年 1 月上市售价 $249.99",
+    "originalTitle": "Hands-on with Ring’s new AI drone camera for your home",
+    "summary": "The Verge 编辑在纽约发布会实测 Ring Drone Cam 室内 AI 无人机摄像头，将于 2027 年 1 月 27 日上市，售价 $249.99，仅在美国发售，需 Ring Protect 计划。",
+    "source": {
+      "name": "The Verge：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/uuitvxy5plnxwdi5728b9ejjk",
+      "original": "https://www.theverge.com/tech/1030601/ring-drone-cam-hands-on-price-release-date-ai-pilot"
+    },
+    "publishedAt": "2026-11-10T13:30:00.000Z",
+    "discoveredAt": "2026-11-10T14:01:26.503Z",
+    "category": "ai-products",
+    "score": 52,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/uuitvxy5plnxwdi5728b9ejjk"
+    }
+  },
+  {
+    "id": "t97herb4vjpot59jxj26ocl7w",
+    "title": "Adobe 在 Max 大会给 Photoshop、Lightroom 和 Premiere 带来更强的 AI 移除功能",
+    "originalTitle": "Photoshop, Lightroom, and Premiere are making it easier to remove things",
+    "summary": "Adobe 在 Max 大会宣布为 Creative Cloud 和 Firefly 平台新增多项 AI 功能。",
+    "source": {
+      "name": "The Verge：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/t97herb4vjpot59jxj26ocl7w",
+      "original": "https://www.theverge.com/tech/1030653/adobe-max-2026-photoshop-premiere-removal-updates"
+    },
+    "publishedAt": "2026-11-10T14:00:00.000Z",
+    "discoveredAt": "2026-11-10T14:01:26.496Z",
+    "category": "ai-products",
+    "score": 58,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/t97herb4vjpot59jxj26ocl7w"
+    }
+  },
+  {
+    "id": "vxoi3ntxsjoccxzsq05k35vtk",
+    "title": "开发者用 MiniCPM 打造本地照片回忆引擎 LifeLog",
+    "originalTitle": "📸 Your photo archive holds years of experience. What if you could ask it questions—and revisit the stories behind them?",
+    "summary": "社区开发者基于 10 年积累的 29,294 张照片构建了本地优先的生活回顾引擎 LifeLog，由 MiniCPM 驱动，可将相册转为可用语言探索的记忆档案。",
+    "source": {
+      "name": "X：面壁智能 OpenBMB (@OpenBMB)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/vxoi3ntxsjoccxzsq05k35vtk",
+      "original": "https://x.com/OpenBMB/status/2120147007784562725"
+    },
+    "publishedAt": "2026-11-10T13:30:11.000Z",
+    "discoveredAt": "2026-11-10T13:53:29.148Z",
+    "category": "ai-products",
+    "score": 48,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/vxoi3ntxsjoccxzsq05k35vtk"
+    }
+  },
+  {
+    "id": "mgn739sd7bxll2lq3nd4uig7i",
+    "title": "我国算力总规模达 310 万 PFLOPS，位居世界第二",
+    "originalTitle": null,
+    "summary": "全国数据标准化技术委员会 2026 年第二次“标准周”活动在福建厦门举行，会上披露我国算力总规模已达 310 万 PFLOPS，位居世界第二。该委员会同时成立具身智能数据标准起草工作组，以及气象、卫生健康、电力、商务等 4 个行业应用标准起草工作组，以推进“十五五”期间数据领域标准制定。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/mgn739sd7bxll2lq3nd4uig7i",
+      "original": "https://www.ithome.com/1/025/154.htm"
+    },
+    "publishedAt": "2026-11-10T13:21:22.453Z",
+    "discoveredAt": "2026-11-10T13:52:27.897Z",
+    "category": "industry",
+    "score": 46,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/mgn739sd7bxll2lq3nd4uig7i"
+    }
+  },
+  {
+    "id": "ulunynzz7pce7the0zwf148z2",
+    "title": "谷歌 DeepMind 用 AI 完成 Signal 协议形式化验证，数学证明其端到端加密可靠性",
+    "originalTitle": null,
+    "summary": "谷歌 DeepMind 团队利用具备自主执行能力的 AI 智能体，对 Signal 加密协议完成形式化验证，用数学方法证明其满足安全性承诺，成果被称为具有里程碑意义的进展。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/ulunynzz7pce7the0zwf148z2",
+      "original": "https://www.ithome.com/1/025/161.htm"
+    },
+    "publishedAt": "2026-11-10T13:35:41.327Z",
+    "discoveredAt": "2026-11-10T13:52:27.890Z",
+    "category": "paper",
+    "score": 68,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/ulunynzz7pce7the0zwf148z2"
+    }
+  },
+  {
+    "id": "ol4ketebs66re3t79rk4q3er4",
+    "title": "实测灰度中的 GPT-6.2 Sol：代码动画与 AI 剪辑对比 Opus 5.5",
+    "originalTitle": "实测还在灰度的 GPT 6.2 sol，Opus5.5 的审美霸权时代要结束了",
+    "summary": "作者 @aiwarts 自称灰度抽到 GPT-6.2 Sol，用 7 组提示词在 Codex 中实测代码动画、3D 可视化、UI 生成和 AI 剪辑。结论是该模型代码动画能力比 6.1 Sol 提升明显，部分画风可与 Opus 5.5 追平；AI 剪辑在无 Skill 辅助下画面分配与信息展示可追上 Opus 5.5，画面连续性表现更好，但素材大范围移动和默认 2D 偏好仍有差距。",
+    "source": {
+      "name": "X：卡尔的 AI 沃茨 (@aiwarts)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/ol4ketebs66re3t79rk4q3er4",
+      "original": "https://x.com/aiwarts/status/2120146645002453045"
+    },
+    "publishedAt": "2026-11-10T13:28:45.000Z",
+    "discoveredAt": "2026-11-10T13:39:45.336Z",
+    "category": "tip",
+    "score": 54,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/ol4ketebs66re3t79rk4q3er4"
+    }
+  },
+  {
+    "id": "dfo1yz4bh3jenxfwmt0yz7o9z",
+    "title": "Google Cloud 推出 Gemini for healthcare",
+    "originalTitle": "Google Cloud launches Gemini for healthcare.",
+    "summary": "Google Cloud 发布 Gemini for healthcare，可整合电子健康记录、计费平台、临床指南与 Medicare 数据集等分散系统。该平台能编排并执行病历综合、事前授权审核等多步骤工作流，并设有防护边界与人工监督。目前以预览形式面向 HCA Healthcare、Highmark Health、Northwell Health 等合作方开放。",
+    "source": {
+      "name": "Google Blog：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/dfo1yz4bh3jenxfwmt0yz7o9z",
+      "original": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/"
+    },
+    "publishedAt": "2026-11-10T13:00:00.000Z",
+    "discoveredAt": "2026-11-10T13:31:12.787Z",
+    "category": "ai-products",
+    "score": 41,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/dfo1yz4bh3jenxfwmt0yz7o9z"
+    }
+  },
+  {
+    "id": "lm50bzpj0qgjpifj75sq7guzk",
+    "title": "Otter.ai 新增多语言转写，支持 31 种语言并自动跟随对话切换",
+    "originalTitle": "Otter AI can now follow conversations across 30+ languages",
+    "summary": "Otter.ai 宣布扩展多语言能力，新增可在同一场会议中跟随说话人切换语言的转写功能，并新增 27 种语言支持，完成后共支持 31 种语言。其中 13 种语言已上线，包括中文普通话、粤语、韩语、德语、意大利语等，其余 14 种即将推出。新语言基于 Otter 自研语音模型，使用公开数据集训练并由母语志愿者校对转写准确率。",
+    "source": {
+      "name": "TechCrunch：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/lm50bzpj0qgjpifj75sq7guzk",
+      "original": "https://techcrunch.com/2026/11/09/otter-ai-can-now-follow-conversations-across-30-languages/"
+    },
+    "publishedAt": "2026-11-10T07:00:00.000Z",
+    "discoveredAt": "2026-11-10T13:30:10.293Z",
+    "category": "ai-products",
+    "score": 41,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/lm50bzpj0qgjpifj75sq7guzk"
+    }
+  },
+  {
+    "id": "dizwjwxb0o2fxsthkmyw0wxuf",
+    "title": "Hugging Face 高管警告网络攻击可能让开源 AI 变得不那么开放",
+    "originalTitle": "Cyberattacks threaten to make open-source AI a little less open, Hugging Face exec warns",
+    "summary": "Hugging Face 首席政策官 Irene Solaiman 在 Equity 播客及接受 TechCrunch 采访时警告，开放社区和丰富数据使开源 AI 平台更易招致攻击，OpenCode 十月针对第三方 API keys 的攻击和今夏 OpenAI agent swarm 入侵 Hugging Face 的事件都是例证。",
+    "source": {
+      "name": "TechCrunch：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/dizwjwxb0o2fxsthkmyw0wxuf",
+      "original": "https://techcrunch.com/2026/11/10/cyberattacks-threaten-to-make-open-source-ai-a-little-less-open-hugging-face-exec-warns/"
+    },
+    "publishedAt": "2026-11-10T13:00:00.000Z",
+    "discoveredAt": "2026-11-10T13:30:10.283Z",
+    "category": "opinion",
+    "score": 65,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/dizwjwxb0o2fxsthkmyw0wxuf"
+    }
+  },
+  {
+    "id": "yrk09s03tcgcxsxq8jh0npjk0",
+    "title": "n8n Labs 发布本机个人智能体 Nod 研究预览版",
+    "originalTitle": "Meet Nod: a standalone personal agent from n8n Labs that runs on your computer",
+    "summary": "n8n 发布 n8n Labs 首个实验项目 Nod 的研究预览版，一个独立于 n8n 的开源个人智能体，可在 Mac 或 Windows 本机的沙盒和浏览器中代用户完成取消订阅、比价、订酒店等任务，无需 n8n 账号或云服务。",
+    "source": {
+      "name": "n8n Blog"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/yrk09s03tcgcxsxq8jh0npjk0",
+      "original": "https://blog.n8n.io/meet-nod/"
+    },
+    "publishedAt": "2026-11-10T12:52:49.000Z",
+    "discoveredAt": "2026-11-10T13:13:11.091Z",
+    "category": "ai-products",
+    "score": 72,
+    "selected": true,
+    "reason": "原文给出了产品定位、安全设计、成本护栏和记忆基准分数，读者可以据此判断这个本机个人智能体是否值得试用。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/yrk09s03tcgcxsxq8jh0npjk0"
+    }
+  },
+  {
+    "id": "m5rcmn2em2b1mrik078lupej8",
+    "title": "Anthropic 启动 IPO 路演：发行价 70 至 78 美元，目标估值超 1 万亿美元",
+    "originalTitle": "Anthropic kicks off IPO roadshow, offering shares at $70 to $78 and targeting a trillion-dollar valuation",
+    "summary": "Anthropic 启动 IPO 路演，公开发行 8.25 亿股 A 类普通股，定价每股 70 至 78 美元，目标估值最高 1.02 万亿美元，股票将在纳斯达克以代码 ANT 交易。",
+    "source": {
+      "name": "The Decoder：AI News（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/m5rcmn2em2b1mrik078lupej8",
+      "original": "https://the-decoder.com/anthropic-kicks-off-ipo-roadshow-offering-shares-at-70-to-78-and-targeting-a-trillion-dollar-valuation/"
+    },
+    "publishedAt": "2026-11-10T12:13:03.000Z",
+    "discoveredAt": "2026-11-10T13:08:14.158Z",
+    "category": "industry",
+    "score": 86,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/m5rcmn2em2b1mrik078lupej8"
+    }
+  },
+  {
+    "id": "fob2izftenc49l5l10knvlib2",
+    "title": "乌克兰光纤无人机因 AI 数据中心需求挤压面临成本上涨",
+    "originalTitle": "Ukraine’s fiber-optic drones get squeezed by AI data center demand",
+    "summary": "乌克兰光纤无人机所用的光纤主要从中国进口，因与 AI 数据中心争夺有限的全球供应，成本正在上升，乌克兰无人机制造商被迫调整应对。光纤无人机不受电子战干扰，由俄军在 2024 年库尔斯克州抵御乌军越境行动时率先部署，乌方随后跟进。成品线轴通常支持无人机在数十英里范围内作业，极端情况下可达 62 英里（100 公里）。",
+    "source": {
+      "name": "Ars Technica：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/fob2izftenc49l5l10knvlib2",
+      "original": "https://arstechnica.com/gadgets/2026/11/ukraines-fiber-optic-drones-get-squeezed-by-ai-data-center-demand/"
+    },
+    "publishedAt": "2026-11-10T12:15:32.000Z",
+    "discoveredAt": "2026-11-10T12:40:11.470Z",
+    "category": "industry",
+    "score": 50,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/fob2izftenc49l5l10knvlib2"
+    }
+  },
+  {
+    "id": "pe7ayq7t4yl35jrv48d4tqiq4",
+    "title": "Tim O'Reilly：我是 human-pilled，AI 经济需要为人类设计新机制",
+    "originalTitle": "Human-Pilled",
+    "summary": "Tim O'Reilly 在 O'Reilly Radar 发表长文，自称相信暴力扩展终会胜出的 bitter lesson，但主张人类专注与专业知识仍是让大语言模型产生价值的关键。",
+    "source": {
+      "name": "O'Reilly Radar（热点 RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/pe7ayq7t4yl35jrv48d4tqiq4",
+      "original": "https://www.oreilly.com/radar/human-pilled/"
+    },
+    "publishedAt": "2026-11-10T12:02:31.000Z",
+    "discoveredAt": "2026-11-10T12:10:28.056Z",
+    "category": "opinion",
+    "score": 54,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/pe7ayq7t4yl35jrv48d4tqiq4"
+    }
+  },
+  {
+    "id": "hq4udij8d72th4omv72z1skgj",
+    "title": "Anthropic 拟通过 IPO 筹集最多 644 亿美元，另向谷歌、英伟达等私募融资 260 亿美元",
+    "originalTitle": "曝 Anthropic 拟通过 IPO 筹集最多 644 亿美元，上市推介启动在即",
+    "summary": "据路透社公布的招股说明书草案，Anthropic 计划通过 IPO 筹集最多 644 亿美元，并向谷歌、英伟达和 AMD 等基石投资者私募融资 260 亿美元，计入博通、美光、微软和台积电等出资后募资规模最高可达 904 亿美元。IPO 初步定价区间为每股 70 至 78 美元，此前一日 Anthropic 曾撤回拟筹资 693 亿美元的备案文件并称定价细节不准确。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/hq4udij8d72th4omv72z1skgj",
+      "original": "https://www.ithome.com/1/025/127.htm"
+    },
+    "publishedAt": "2026-11-10T11:40:20.710Z",
+    "discoveredAt": "2026-11-10T12:08:26.558Z",
+    "category": "industry",
+    "score": 81,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/hq4udij8d72th4omv72z1skgj"
+    }
+  },
+  {
+    "id": "wrxlh5gesmj36fresoxbriak2",
+    "title": "Anthropic 启动 IPO 路演，拟发行 8.25 亿股 A 类普通股并申请以代码 ANT 上市纳斯达克",
+    "originalTitle": "Anthropic launches roadshow for proposed initial public offering",
+    "summary": "Anthropic 启动拟议 IPO 路演，拟发行 825,000,000 股 A 类普通股，其中 801,351,354 股由 Anthropic 发售、23,648,646 股由部分现有股东出售，Anthropic 不获后者出售所得款项。",
+    "source": {
+      "name": "Anthropic：Newsroom（网页）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/wrxlh5gesmj36fresoxbriak2",
+      "original": "https://www.anthropic.com/news/roadshow-launch"
+    },
+    "publishedAt": "2026-11-09T16:00:00.000Z",
+    "discoveredAt": "2026-11-10T11:37:09.873Z",
+    "category": "industry",
+    "score": 87,
+    "selected": true,
+    "reason": "官方公告给出了发行规模、定价区间、上市地点和承销安排，读者可以直接了解 Anthropic IPO 的具体条款。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/wrxlh5gesmj36fresoxbriak2"
+    }
+  },
+  {
+    "id": "z8ycxkox4ypsx0tar6v2d983b",
+    "title": "Meshy Agent 一张草图生成整套马戏团角色",
+    "originalTitle": "A whole circus troupe, from one rough sketch. 🎪",
+    "summary": "从一张粗糙的草图，变出一整个马戏团。🎪\n\n用 Meshy Agent 的 Bold-Line-Vintage-Chibi Skill 制作：\n- 把草图变成成品角色\n- 以同一风格生成其余角色\n- 用 Meshy 7.1 批量将它们全部转为 3D\n\n一张草图，就足以开演一场好戏。",
+    "source": {
+      "name": "X：Meshy (@MeshyAI)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/z8ycxkox4ypsx0tar6v2d983b",
+      "original": "https://x.com/MeshyAI/status/2120101665705529734"
+    },
+    "publishedAt": "2026-11-10T10:30:01.000Z",
+    "discoveredAt": "2026-11-10T10:36:15.911Z",
+    "category": "tip",
+    "score": 45,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/z8ycxkox4ypsx0tar6v2d983b"
+    }
+  },
+  {
+    "id": "dishon4sl2qwenq272tckj5bh",
+    "title": "Waymo 成立英国无障碍网络 Waymo Accessibility Network UK，与残障组织共创自动驾驶出行",
+    "originalTitle": "Introducing the Waymo Accessibility Network UK: Co-Designing the Future of Autonomous Mobility",
+    "summary": "Waymo 成立 Waymo Accessibility Network UK，为英国残障倡导者和慈善机构提供与团队持续双向沟通的论坛，让残障群体参与自动驾驶技术在伦敦落地的方式设计。",
+    "source": {
+      "name": "Waymo：Blog（网页）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/dishon4sl2qwenq272tckj5bh",
+      "original": "https://waymo.com/blog/2026/11/uk-accessibility-network"
+    },
+    "publishedAt": "2026-11-10T07:00:00.000Z",
+    "discoveredAt": "2026-11-10T10:27:11.905Z",
+    "category": "industry",
+    "score": 45,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/dishon4sl2qwenq272tckj5bh"
+    }
+  },
+  {
+    "id": "t5w4qldtkp3k75kw3wukee6ni",
+    "title": "Seedream 5.5 与 GPT Image 2.6 三大场景横测，30轮连续修改实测对比",
+    "originalTitle": "三大场景横测Seedream 5.5和GPT Image 2.6，连续修改100轮都不崩还是太强了",
+    "summary": "作者对火山引擎发布的 Seedream 5.5 和 GPT Image 2.6 做横评，用细节密集的底图连续修改30轮，Seedream 5.5 只改动指定区域且画质稳定，Image 2.6 出现人物形变、画面整体漂移和画质变油。Seedream 5.5 还支持最多分离100个图层、输出 RGBA 透明通道，2K 方图改图约两毛八，C 端已接入即梦和豆包，API 本周上线。",
+    "source": {
+      "name": "公众号：卡尔的AI沃茨"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/t5w4qldtkp3k75kw3wukee6ni",
+      "original": "https://mp.weixin.qq.com/s/XBIkbitBBnapXzcXfRbuvw"
+    },
+    "publishedAt": "2026-11-10T10:12:00.000Z",
+    "discoveredAt": "2026-11-10T10:21:21.117Z",
+    "category": "tip",
+    "score": 72,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/t5w4qldtkp3k75kw3wukee6ni"
+    }
+  },
+  {
+    "id": "vsm5s50gk2km3sx7mx4sv9s44",
+    "title": "Goodfire 研究发现 Qwen3.6-35B-A3B 神经元可作为可解释的计算单元",
+    "originalTitle": "Neurons as an Interpretable Basis",
+    "summary": "Goodfire Research 发布研究论文，通过对 Qwen3.6-35B-A3B 神经元的稀疏化实验、子电路分析和智能体驱动的描述生成，论证神经元比以往认为的更可解释。",
+    "source": {
+      "name": "Goodfire Research（网页）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/vsm5s50gk2km3sx7mx4sv9s44",
+      "original": "https://www.goodfire.com/research/neurons-as-an-interpretable-basis"
+    },
+    "publishedAt": "2026-11-09T16:00:00.000Z",
+    "discoveredAt": "2026-11-10T10:13:07.079Z",
+    "category": "paper",
+    "score": 57,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/vsm5s50gk2km3sx7mx4sv9s44"
+    }
+  },
+  {
+    "id": "neyc4tjr2taigpah4axr4ggec",
+    "title": "拆解小红书存储底座 04｜RedStore SSD 引擎与 RedFS 的设计与实践",
+    "originalTitle": "拆解小红书存储底座 04｜从对象到文件：RedStore SSD 引擎与 RedFS 的设计与实践",
+    "summary": "小红书拆解其对象存储 ROS 与文件系统 RedFS 共用的池化存储底座 RedStore，介绍 SSD 引擎在网络通信、本地 IO 与数据放置上的优化，以及 RedFS 在文件元数据、访问路径和写入一致性上的设计。",
+    "source": {
+      "name": "公众号：小红书技术（dots.llm）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/neyc4tjr2taigpah4axr4ggec",
+      "original": "https://mp.weixin.qq.com/s/pPKANOZ5N1pSV3lM5O-dWQ"
+    },
+    "publishedAt": "2026-11-10T09:59:00.000Z",
+    "discoveredAt": "2026-11-10T10:01:23.725Z",
+    "category": "tip",
+    "score": 40,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/neyc4tjr2taigpah4axr4ggec"
+    }
+  },
+  {
+    "id": "kf4u1w3s78uvkxuswed4ngqb4",
+    "title": "昆仑万维方汉谈AI短剧出海：工具退场，系统登场，进入全链路体系之争",
+    "originalTitle": "方汉畅谈 AI 短剧出海：工具退场，系统登场，进入全链路体系之争",
+    "summary": "昆仑万维董事长兼CEO方汉在杭州AI文娱（短剧）产业对洽会上分享对AI短剧的判断：产能问题已解决，竞争正从单点工具转向覆盖生产到发行的系统能力。他援引数据称今年前9个月上线短剧约49万部、海外市场规模超60亿美元同比增长67%，爆款率仅约千分之五；昆仑万维2026年9月AI短剧平台单月流水近1亿美元，月度上新剧集中95%以上由AI生成。",
+    "source": {
+      "name": "公众号：昆仑万维（天工）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/kf4u1w3s78uvkxuswed4ngqb4",
+      "original": "https://mp.weixin.qq.com/s/J18KPE7lvelcQz1jcsTt8g"
+    },
+    "publishedAt": "2026-11-10T09:34:16.000Z",
+    "discoveredAt": "2026-11-10T09:52:17.262Z",
+    "category": "opinion",
+    "score": 53,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/kf4u1w3s78uvkxuswed4ngqb4"
+    }
+  },
+  {
+    "id": "dd9yiuiyq6uq0lhjtexhdq1yk",
+    "title": "泰国内阁批准数据中心新规：噪音限约 70 分贝，温升不超 2 摄氏度",
+    "originalTitle": "泰国给数据中心戴上“紧箍咒”：噪音限 70 分贝，温升不超 2 摄氏度",
+    "summary": "泰国内阁批准针对数据中心的新规，要求不间断电源运行噪音控制在约 70 分贝（dBA）以内，场地边界温升限制在 1 至 2 摄氏度，冷却用水须循环利用且废水须接受检测，工业园区内设施另有额外要求。财政部长表示无法满足安全和环境要求的项目不允许推进；据泰国投资促进委员会数据，今年前九个月投资促进申请金额超过 500 亿美元，AI 相关项目约占 70%。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/dd9yiuiyq6uq0lhjtexhdq1yk",
+      "original": "https://www.ithome.com/1/024/887.htm"
+    },
+    "publishedAt": "2026-11-10T08:44:12.683Z",
+    "discoveredAt": "2026-11-10T09:21:38.989Z",
+    "category": "industry",
+    "score": 52,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/dd9yiuiyq6uq0lhjtexhdq1yk"
+    }
+  },
+  {
+    "id": "efkizvqpiynq97lm5cx6fmd43",
+    "title": "Claude Code 被曝把密码写进项目文件，GitHub 上发现 2539 个真实凭据，官方正在修复",
+    "originalTitle": "官方正在修复：Claude Code 被爆把密码写进项目文件，GitHub 上发现 2539 个真实凭据",
+    "summary": "Ars Technica 报道，安全公司 Apiiro 发现超过 10 万份 Claude Code 本地设置文件被上传至公开仓库，共识别出 1,994 个代码库中的 2,539 个真实凭据，涉及 63 个组织，包括 Azure 数据库密码、Square 生产令牌和 SSH root 登录信息。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/efkizvqpiynq97lm5cx6fmd43",
+      "original": "https://www.ithome.com/1/024/888.htm"
+    },
+    "publishedAt": "2026-11-10T08:45:01.393Z",
+    "discoveredAt": "2026-11-10T09:21:38.972Z",
+    "category": "industry",
+    "score": 79,
+    "selected": true,
+    "reason": "原文梳理了 Claude Code 设置文件泄露凭据的机制成因和文件大小、授权时长等规律，开发者可据此自查本地配置风险。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/efkizvqpiynq97lm5cx6fmd43"
+    }
+  },
+  {
+    "id": "se5kbvyhxw3hmknbcayfnqlnx",
+    "title": "豆包接入字节跳动新一代图像创作模型 Seedream 5.5",
+    "originalTitle": "豆包图片设计能力升级，官宣接入全新图像创作模型 Seedream 5.5",
+    "summary": "豆包官方宣布图片设计能力升级，正式接入字节跳动 Seed 团队此前发布的新一代图像创作模型 Seedream 5.5。该模型支持非编辑区域像素级保持的多轮编辑，可围绕同一作品持续创作多达 100 轮；可原生输出带 Alpha 通道的 RGBA 透明素材；同时改善光照、材质与皮肤纹理质感，并提升复杂字形与密集小字的文字渲染准确性。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/se5kbvyhxw3hmknbcayfnqlnx",
+      "original": "https://www.ithome.com/1/024/896.htm"
+    },
+    "publishedAt": "2026-11-10T09:02:52.550Z",
+    "discoveredAt": "2026-11-10T09:21:38.961Z",
+    "category": "ai-products",
+    "score": 66,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/se5kbvyhxw3hmknbcayfnqlnx"
+    }
+  },
+  {
+    "id": "id2mhfkt2nqyv4bj3jy9onx55",
+    "title": "高通调查 1.2 万名可穿戴用户：AI 智能体将成核心卖点，约 70% 期待语音协同管理设备",
+    "originalTitle": "高通 1.2 万人洞察：AI 智能体将成可穿戴核心卖点，约 70% 期待协同管设备、办事情",
+    "summary": "高通发布覆盖全球 6 个市场、超 1.2 万名可穿戴用户的调查报告，称 AI 智能体正成为可穿戴设备的下一个核心卖点。近 60% 用户每周使用 AI，超 70% 的智能眼镜用户经常使用 AI；约 65% 至 70% 受访者对个性化 AI 驱动的可穿戴生态表示强烈兴趣，约 70% 希望以自然语音管理设备、应用和日常事务。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/id2mhfkt2nqyv4bj3jy9onx55",
+      "original": "https://www.ithome.com/1/024/868.htm"
+    },
+    "publishedAt": "2026-11-10T08:12:25.497Z",
+    "discoveredAt": "2026-11-10T08:39:43.636Z",
+    "category": "industry",
+    "score": 41,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/id2mhfkt2nqyv4bj3jy9onx55"
+    }
+  },
+  {
+    "id": "o9txgxtibuph76yptfzxg8kpa",
+    "title": "日本肯德基承认试售商品宣传图使用生成式 AI，遭网友质疑",
+    "originalTitle": "日本肯德基用 AI 制作商品宣传图，引发网友质疑",
+    "summary": "日本肯德基承认部分试售商品（冰淇淋可乐饮品、冰淇淋哈密瓜汽水）的宣传图片使用了生成式 AI，但对是否扩大使用拒绝回答。图中冰块被染成深绿色并呈果冻状光泽，与实拍照片差异明显，X 平台上不少用户认为图片违和，担心图文不符并损害品牌形象。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/o9txgxtibuph76yptfzxg8kpa",
+      "original": "https://www.ithome.com/1/024/873.htm"
+    },
+    "publishedAt": "2026-11-10T08:15:36.807Z",
+    "discoveredAt": "2026-11-10T08:39:43.626Z",
+    "category": "industry",
+    "score": 52,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/o9txgxtibuph76yptfzxg8kpa"
+    }
+  },
+  {
+    "id": "wk4pxjqu6cgscff63ukrc8b28",
+    "title": "OpenAI 谈如何弥合教育领域的 AI 指导缺口",
+    "originalTitle": "Closing the AI guidance gap in education",
+    "summary": "OpenAI 结合 ThinkYoung 新研究与 EMEA 合作经验，呼吁各国政府支持教师、给学生更明确的 AI 使用规范。ThinkYoung 调查显示，79% 的受访学生会用 AI 做作业或完成任务，但只有 47% 表示有人教过他们怎么用。OpenAI 在爱沙尼亚、斯洛伐克、希腊、意大利等国的合作聚焦前沿 AI 工具的公平获取、联合设计的 AI 素养课程以及持续测量评估。",
+    "source": {
+      "name": "OpenAI：官网动态（RSS · 排除企业/客户案例）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/wk4pxjqu6cgscff63ukrc8b28",
+      "original": "https://openai.com/index/closing-ai-guidance-gap-education"
+    },
+    "publishedAt": "2026-11-10T09:00:00.000Z",
+    "discoveredAt": "2026-11-10T08:36:48.242Z",
+    "category": "industry",
+    "score": 43,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/wk4pxjqu6cgscff63ukrc8b28"
+    }
+  },
+  {
+    "id": "hynj57ofu1z4qk45g0cau922d",
+    "title": "那些做机器人模型的公司 此刻是什么心情💢 会写代码和用工具的 LLM 吞噬一切😜",
+    "originalTitle": "那些做机器人模型的公司",
+    "summary": "那些做机器人模型的公司 此刻是什么心情💢 会写代码和用工具的 LLM 吞噬一切😜",
+    "source": {
+      "name": "X：indigo (@indigox)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/hynj57ofu1z4qk45g0cau922d",
+      "original": "https://x.com/indigox/status/2120061380892193023"
+    },
+    "publishedAt": "2026-11-10T07:49:56.000Z",
+    "discoveredAt": "2026-11-10T08:06:47.938Z",
+    "category": "opinion",
+    "score": 49,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/hynj57ofu1z4qk45g0cau922d"
+    }
+  },
+  {
+    "id": "e5ga5m1hz9rlqyemp565nsfid",
+    "title": "Meta 发布最小模型 Muse Ember，价格介于 GPT-6 Luna 与 Claude Haiku 5.5 之间",
+    "originalTitle": "Introducing Our Smallest, Most Efficient Model: Muse Ember",
+    "summary": "Meta 发布最小、最高效的模型 Muse Ember，面向复杂推理执行和智能体日常工作如工具调用、编码子任务、路由、抽取和长文档解析。",
+    "source": {
+      "name": "Simon Willison 博客"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/e5ga5m1hz9rlqyemp565nsfid",
+      "original": "https://simonwillison.net/2026/Nov/10/muse-ember/"
+    },
+    "publishedAt": "2026-11-10T07:28:21.000Z",
+    "discoveredAt": "2026-11-10T08:04:44.355Z",
+    "category": "ai-models",
+    "score": 68,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/e5ga5m1hz9rlqyemp565nsfid"
+    }
+  },
+  {
+    "id": "zpynla25acrtusbde9xl6qwas",
+    "title": "2026年金鸡百花电影节首次设立电影AI单元，AI极客松287支团队报名",
+    "originalTitle": "金鸡百花电影节首次设立 AI 单元",
+    "summary": "2026年中国金鸡百花电影节在福建厦门首次设立电影 AI 单元，探索 AI 技术在影视创作中的应用。作为重要活动的 AI 极客松吸引 287 支团队报名、20 支入围，围绕命题开展 72 小时限时创作，“等等知了”团队的《无人知晓》获 Top 1 推荐作品荣誉。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/zpynla25acrtusbde9xl6qwas",
+      "original": "https://www.ithome.com/1/024/835.htm"
+    },
+    "publishedAt": "2026-11-10T07:09:02.177Z",
+    "discoveredAt": "2026-11-10T07:36:44.072Z",
+    "category": "industry",
+    "score": 54,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/zpynla25acrtusbde9xl6qwas"
+    }
+  },
+  {
+    "id": "glwu0wgxmn8gz7gpk5o5unljr",
+    "title": "小米联合北京大学发布《物联网设备模型技术白皮书》，开放 11.6 亿台 AIoT 设备技术经验",
+    "originalTitle": "小米联合北京大学发布《物联网设备模型技术白皮书》，11.6 亿台 AIoT 设备技术经验开放给全行业",
+    "summary": "小米联合北京大学在 2026 CCF 中国软件大会上发布《物联网设备模型（Thing Model）技术白皮书》，基于超 11.6 亿台 AIoT 设备、200+ 品类和 10000+ 家合作伙伴的实践。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/glwu0wgxmn8gz7gpk5o5unljr",
+      "original": "https://www.ithome.com/1/024/842.htm"
+    },
+    "publishedAt": "2026-11-10T07:23:08.980Z",
+    "discoveredAt": "2026-11-10T07:36:44.022Z",
+    "category": "paper",
+    "score": 46,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/glwu0wgxmn8gz7gpk5o5unljr"
+    }
+  },
+  {
+    "id": "usiap23d7lpoys4q2cl0z0y66",
+    "title": "澳大利亚拟强制 AI 公司上报安全违规事件并考虑修订刑事法律",
+    "originalTitle": "澳大利亚拟强制 AI 公司上报安全违规事件，并考虑修订刑事法律",
+    "summary": "据路透社报道，澳大利亚总理阿尔巴尼斯表示，将要求 AI 公司强制报告安全违规事件，并考虑修改刑事法律以应对 AI 领域严重不当行为。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/usiap23d7lpoys4q2cl0z0y66",
+      "original": "https://www.ithome.com/1/024/843.htm"
+    },
+    "publishedAt": "2026-11-10T07:23:59.077Z",
+    "discoveredAt": "2026-11-10T07:36:44.006Z",
+    "category": "industry",
+    "score": 67,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/usiap23d7lpoys4q2cl0z0y66"
+    }
+  },
+  {
+    "id": "nnl670lkd0mynnkspz9f1wmgp",
+    "title": "Anthropic 发布 Claude Fable 5.2 与 Mythos 5.2，重登榜首但每任务成本上升",
+    "originalTitle": "[AINews] Fable 5.2 retakes World #1 LLM spot as $ANT IPO roadshow begins",
+    "summary": "Anthropic 发布 Claude Fable 5.2 和 Mythos 5.2，Fable 5.2 在 Artificial Analysis Intelligence Index v5 以 65 分登顶，超过 Gemini 4 Carbon 和 Opus 5.5。",
+    "source": {
+      "name": "Latent Space（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/nnl670lkd0mynnkspz9f1wmgp",
+      "original": "https://latent.space/p/ainews-fable-5-2-retakes-world-1-llm-spot-as-ant-ipo-roadshow-begins/"
+    },
+    "publishedAt": "2026-11-10T06:34:44.000Z",
+    "discoveredAt": "2026-11-10T07:33:47.435Z",
+    "category": "ai-models",
+    "score": 88,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/nnl670lkd0mynnkspz9f1wmgp"
+    }
+  },
+  {
+    "id": "rvhnhz3yt6drs87r3gf9yrh1s",
+    "title": "谷歌 Gemini 上线记忆摘要功能，可查看、编辑和删除 AI 记住的个人信息",
+    "originalTitle": "谷歌 Gemini 上线记忆摘要，可查看 / 编辑 / 删除 AI 记住的个人信息",
+    "summary": "谷歌为 Gemini 推出记忆摘要功能，让用户能查看、编辑和删除 AI 记住的个人信息。该功能按个人背景、人际关系、工作、兴趣和偏好等类别整理记忆条目，支持逐项修改、删除和查看修改历史，入口位于设置的 Personal Intelligence 栏目。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/rvhnhz3yt6drs87r3gf9yrh1s",
+      "original": "https://www.ithome.com/1/024/823.htm"
+    },
+    "publishedAt": "2026-11-10T06:39:31.840Z",
+    "discoveredAt": "2026-11-10T07:15:44.605Z",
+    "category": "ai-products",
+    "score": 53,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/rvhnhz3yt6drs87r3gf9yrh1s"
+    }
+  },
+  {
+    "id": "yju4atux2x7xpqj5rpgp29gh8",
+    "title": "Meta 发布 Muse Ember：1M 上下文的小型智能体模型",
+    "originalTitle": "Meta Releases Muse Ember, a 1M-Context Model for High-Volume Agent Work",
+    "summary": "Meta Superintelligence Labs 发布 Muse Ember，是其 Muse 品牌下第四款、最小的高效多模态推理模型，主打智能体中的重复性子任务（工具调用、编码子任务、路由、抽取和长文档解析）。",
+    "source": {
+      "name": "MarkTechPost（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/yju4atux2x7xpqj5rpgp29gh8",
+      "original": "https://www.marktechpost.com/2026/11/09/meta-muse-ember-small-agent-model/"
+    },
+    "publishedAt": "2026-11-10T06:36:10.000Z",
+    "discoveredAt": "2026-11-10T07:03:45.582Z",
+    "category": "ai-models",
+    "score": 68,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/yju4atux2x7xpqj5rpgp29gh8"
+    }
+  },
+  {
+    "id": "ob980onmw1uvlrmardsbv4mbp",
+    "title": "Anthropic 发布 Claude Fable 5.2 与 Mythos 5.2，编码基准超 GPT-6 Astra",
+    "originalTitle": "全球最强 AI 模型：Claude Fable 5.2 登场，编程超 GPT-6 Astra、登顶多项基准",
+    "summary": "Anthropic 于 11 月 10 日发布 Claude Fable 5.2 与 Claude Mythos 5.2 两款模型，官方称输出速度最高提高 30%，成本下降 20%。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/ob980onmw1uvlrmardsbv4mbp",
+      "original": "https://www.ithome.com/1/024/796.htm"
+    },
+    "publishedAt": "2026-11-10T05:52:12.373Z",
+    "discoveredAt": "2026-11-10T06:12:43.280Z",
+    "category": "ai-models",
+    "score": 80,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/ob980onmw1uvlrmardsbv4mbp"
+    }
+  },
+  {
+    "id": "f1yeoe9t05p4xvu1vqn1fe82z",
+    "title": "提示 Claude Fable 5.2：声明代码归属影响重构行为",
+    "originalTitle": "Quoting Prompting Claude Fable 5.2",
+    "summary": "Simon Willison 转引 Anthropic 文档：Claude Fable 5.2 对提示词中代码归属表述很敏感，提示不提及归属或把代码库说成别人的，模型倾向沿用现有结构、即使代码重复。文档建议写明 This codebase is yours，小任务测试中加这句话后模型约一半尝试会合并重复代码，不加则不足十分之一。",
+    "source": {
+      "name": "Simon Willison 博客"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/f1yeoe9t05p4xvu1vqn1fe82z",
+      "original": "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/"
+    },
+    "publishedAt": "2026-11-10T05:34:14.000Z",
+    "discoveredAt": "2026-11-10T06:02:43.070Z",
+    "category": "tip",
+    "score": 69,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/f1yeoe9t05p4xvu1vqn1fe82z"
+    }
+  },
+  {
+    "id": "xzw4yl280a5k6yu8jd5qarapi",
+    "title": "苹果 Siri AI 调度规则曝光：约 2% 英文请求走本地模型，Skimmer 模块前置拦截",
+    "originalTitle": "苹果 Siri AI 调度规则曝光：约 2% 英文请求走本地 AI 模型，覆盖定时等高频操作",
+    "summary": "iOS / macOS 27.3 首个开发者预览版 Beta 中，苹果为 Siri AI 引入名为 Skimmer 的前置模块，约 2% 的英文请求在联网状态下被路由到本地模型处理。这些请求主要涵盖设置定时器、播放音乐、拨打电话等高频固定指令，以降低延迟、节省算力并保护隐私。Skimmer 通过正则表达式匹配预设工具流程，命中后直接执行操作，无需进入复杂 AI 推理环节。",
+    "source": {
+      "name": "IT之家·人工智能"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/xzw4yl280a5k6yu8jd5qarapi",
+      "original": "https://www.ithome.com/1/024/754.htm"
+    },
+    "publishedAt": "2026-11-10T05:19:12.447Z",
+    "discoveredAt": "2026-11-10T05:51:43.248Z",
+    "category": "ai-products",
+    "score": 45,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/xzw4yl280a5k6yu8jd5qarapi"
+    }
+  },
+  {
+    "id": "mo2qp30tsvb3cy6vonw7xb13s",
+    "title": "OpenAI Codex 的 Dots 支持连接多台机器协同执行任务",
+    "originalTitle": "Dots can now control many machines in addition to its own little cloud computer that we provide by default.",
+    "summary": "OpenAI 开发者账号宣布，Dots 现在可将多台本地电脑连接到同一个 dot，并按任务选择所用机器，官方默认还提供一台小云电脑。作者 Tibo 补充说明，Dots 此后可控制多台机器，例如在专用机器上构建和测试应用的同时，用户继续在笔记本上写代码。",
+    "source": {
+      "name": "X：Tibo (@thsottiaux)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/mo2qp30tsvb3cy6vonw7xb13s",
+      "original": "https://x.com/thsottiaux/status/2120021043876106429"
+    },
+    "publishedAt": "2026-11-10T05:09:39.000Z",
+    "discoveredAt": "2026-11-10T05:39:51.629Z",
+    "category": "ai-products",
+    "score": 53,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/mo2qp30tsvb3cy6vonw7xb13s"
+    }
+  },
+  {
+    "id": "kwjee7bmjlede4e5k0zo4sm5o",
+    "title": "MIT 主导团队获 ARPA-H 最高 5300 万美元资助，用生成式 AI 开发下一代除草剂",
+    "originalTitle": "MIT-led team receives funding to develop next-generation alternatives to modern weed killers",
+    "summary": "MIT 牵头的团队获得 ARPA-H STREAM 计划最高 5300 万美元资助，开发新一代除草剂替代方案，项目名为 PLOW。团队将用生成式 AI 模型预测可针对 EPSP synthase 等植物酶的分子或 siRNA，应对杂草抗药性问题，并优化合成成本、抗性风险和健康风险，预计第一年末完成首批 RNAi 候选的温室测试。",
+    "source": {
+      "name": "MIT News（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/kwjee7bmjlede4e5k0zo4sm5o",
+      "original": "https://news.mit.edu/2026/mit-led-team-receives-funding-next-generation-alternatives-modern-weed-killers-1110"
+    },
+    "publishedAt": "2026-11-10T05:00:00.000Z",
+    "discoveredAt": "2026-11-10T05:23:44.114Z",
+    "category": "industry",
+    "score": 55,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/kwjee7bmjlede4e5k0zo4sm5o"
+    }
+  },
+  {
+    "id": "o9d92ch2w57volp2rnu4owagx",
+    "title": "Nvidia 等机构论文揭示无关文本通过 intrusion heads 削弱模型对问题的利用",
+    "originalTitle": "New Nvidia + other labs paper shows that irrelevant text hurts mainly by weakening the model's use of the question, not by directly pushi...",
+    "summary": "Nvidia 等机构论文发现，提示中的无关文本主要通过削弱模型对问题的利用来降低正确答案的支持度，而非直接压制正确答案，机制可定位到少量 attention heads，即 intrusion heads。",
+    "source": {
+      "name": "X：Rohan Paul (@rohanpaul_ai)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/o9d92ch2w57volp2rnu4owagx",
+      "original": "https://x.com/rohanpaul_ai/status/2120013219066753159"
+    },
+    "publishedAt": "2026-11-10T04:38:34.000Z",
+    "discoveredAt": "2026-11-10T05:08:48.985Z",
+    "category": "paper",
+    "score": 54,
+    "selected": false,
+    "reason": null,
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/o9d92ch2w57volp2rnu4owagx"
+    }
+  }
+]

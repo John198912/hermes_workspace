@@ -1,0 +1,416 @@
+[
+  {
+    "id": "mimehokpfhvz10dk3pdz131ky",
+    "title": "Step 5 Preview 上线 FeatherlessAI，官方转发开放权重模型部署信息",
+    "originalTitle": "Great to see Step 5 Preview live on @FeatherlessAI!",
+    "summary": "阶跃星辰转发 FeatherlessAI 的消息，Step 5 Preview 已上线该平台，以 FP8 精度提供服务。该开放权重模型为 600B 稀疏 MoE 架构、每 token 激活 27B，面向长程智能体工作，在软件工程和专业知识工作（尤其金融）上有前沿级表现，按 Artificial Analysis 数据其每任务成本约为 Claude Opus 5.5 的 1/6，智能水平与 Kimi K3 相当。",
+    "source": {
+      "name": "X：阶跃星辰 StepFun (@StepFun_ai)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/mimehokpfhvz10dk3pdz131ky",
+      "original": "https://x.com/StepFun_ai/status/2110755075845169428"
+    },
+    "publishedAt": "2026-10-15T15:30:00.000Z",
+    "discoveredAt": "2026-10-15T15:53:27.171Z",
+    "category": "ai-models",
+    "score": 67,
+    "selected": true,
+    "reason": "引用内容给出 Step 5 Preview 的参数规模、成本对比和部署入口，读者可据此评估其性价比与获取方式。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/mimehokpfhvz10dk3pdz131ky"
+    }
+  },
+  {
+    "id": "ybc0etkws56yxmrveyttxz3lm",
+    "title": "Black Forest Labs 发布开源文生图模型 FLUX 3 Image Klein（5.6B）",
+    "originalTitle": "FLUX 3 Image Klein",
+    "summary": "Black Forest Labs 发布 5.6B 参数开源权重模型 FLUX 3 Image Klein，支持文生图、图像编辑和最多 10 张参考图的多参考生成，采用 FLUX Kommunity License。",
+    "source": {
+      "name": "Black Forest Labs：Blog（网页）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/ybc0etkws56yxmrveyttxz3lm",
+      "original": "https://bfl.ai/blog/flux-3-image-klein"
+    },
+    "publishedAt": "2026-10-15T15:00:00.000Z",
+    "discoveredAt": "2026-10-15T15:47:30.370Z",
+    "category": "ai-models",
+    "score": 77,
+    "selected": true,
+    "reason": "官方公布了参数规模、显存门槛、生成速度和评测对比，读者可以评估它在本地部署与微调场景中的适配性。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/ybc0etkws56yxmrveyttxz3lm"
+    }
+  },
+  {
+    "id": "ro5zfihp4w9597vt5vz4ihdv2",
+    "title": "Black Forest Labs FLUX.3 Image Klein 登陆 Diffusers，支持边界框布局控制",
+    "originalTitle": "Welcome FLUX.3 Image Klein in Diffusers",
+    "summary": "Hugging Face 团队介绍 FLUX.3 Image Klein 模型发布首日即可在 Diffusers 中使用，单个模型支持文生图、多参考图生图和边界框布局控制。",
+    "source": {
+      "name": "Hugging Face 官方团队博客"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/ro5zfihp4w9597vt5vz4ihdv2",
+      "original": "https://huggingface.co/blog/flux-3"
+    },
+    "publishedAt": "2026-10-15T00:00:00.752Z",
+    "discoveredAt": "2026-10-15T15:44:29.905Z",
+    "category": "ai-products",
+    "score": 76,
+    "selected": true,
+    "reason": "官方教程覆盖布局控制、量化权重、显存与速度实测和架构拆解，读者可据此评估上手成本与适用场景。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/ro5zfihp4w9597vt5vz4ihdv2"
+    }
+  },
+  {
+    "id": "uoqzntmcb5v0io1g6obac7amu",
+    "title": "可灵 Kling 4.0 正式全量开放，新增 MCP 和 CLI 接入",
+    "originalTitle": "For Those Who Create. KLING 4.0 Is Now Fully Available. 🎬",
+    "summary": "可灵（Kling AI）宣布 Kling 4.0 正式全量开放，用户可通过 kling.ai 全新创作界面使用，并新增 MCP 和 CLI 接入以融入视频创作工作流。即将推出 4K 和 1080p 的 10-bit HDR 视频输出，以及面向企业客户和开发者的 API 访问。",
+    "source": {
+      "name": "X：可灵 Kling AI (@Kling_ai)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/uoqzntmcb5v0io1g6obac7amu",
+      "original": "https://x.com/Kling_ai/status/2110747537187709424"
+    },
+    "publishedAt": "2026-10-15T15:00:03.000Z",
+    "discoveredAt": "2026-10-15T15:27:27.757Z",
+    "category": "ai-products",
+    "score": 72,
+    "selected": true,
+    "reason": "官方宣布 Kling 4.0 全量开放，除网页入口外还支持 MCP 和 CLI，适合关注视频生成工作流接入方式的读者。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/uoqzntmcb5v0io1g6obac7amu"
+    }
+  },
+  {
+    "id": "l9jgzg24ei3a7m8xu1xfhy9n7",
+    "title": "NVIDIA 发布开源 Nemotron 3.5 Super VL 及 Bolt 两款端侧模型",
+    "originalTitle": "Open From Data Center to Desktop: NVIDIA Expands Nemotron Family With Highest Efficiency Super VL and Bolt Models",
+    "summary": "NVIDIA 发布开源 1200 亿参数的 Nemotron 3.5 Super VL 多模态模型，称在其类别中任务完成最快、比同类次优快 5x，并推出两款端侧模型 Bolt 74B-A9B 24GB 与 Bolt E4B 4GB，后者 10 月 23 日上线。模型采用 2-bit 原生量化可在 RTX/DGX Spark 上本地运行，权重、数据集和训练配方开放，已有数十家机构基于自有数据后训练。",
+    "source": {
+      "name": "NVIDIA Blog（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/l9jgzg24ei3a7m8xu1xfhy9n7",
+      "original": "https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/"
+    },
+    "publishedAt": "2026-10-15T15:00:24.000Z",
+    "discoveredAt": "2026-10-15T15:56:28.251Z",
+    "category": "ai-models",
+    "score": 70,
+    "selected": true,
+    "reason": "官方公布三个开源模型的定位、参数规模与量化方案，覆盖数据中心到桌面端侧，企业可按部署层级选择并自行后训练。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/l9jgzg24ei3a7m8xu1xfhy9n7"
+    }
+  },
+  {
+    "id": "ojpe4mr67tjbrt5atyi6hyapl",
+    "title": "Google 工程师讲解如何系统评测 AI 智能体，告别 vibe check",
+    "originalTitle": "Evaluating AI agents: moving past the vibe check",
+    "summary": "Google Developers Blog 发布智能体评测实践指南，指出仅靠终端跑几个提示词的 vibe check 无法发现智能体重试循环、工具参数幻觉等隐性失败。",
+    "source": {
+      "name": "Google Developers Blog（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/ojpe4mr67tjbrt5atyi6hyapl",
+      "original": "https://developers.googleblog.com/evaluating-ai-agents-moving-past-the-vibe-check/"
+    },
+    "publishedAt": "2026-10-15T00:00:00.000Z",
+    "discoveredAt": "2026-10-15T14:27:32.772Z",
+    "category": "tip",
+    "score": 63,
+    "selected": true,
+    "reason": "原文给出从 CUJ 定义到 CI/CD 门禁的完整智能体评测流程，可用 agent-eval 工具包直接复现，避开四个常见评测陷阱。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/ojpe4mr67tjbrt5atyi6hyapl"
+    }
+  },
+  {
+    "id": "l3g1uzem751ki1oxckrxa1b3e",
+    "title": "StepFun 展示 Step 5 Preview 在 NVIDIA GB300 上的推理性能",
+    "originalTitle": "Great to see Step 5 Preview delivering strong inference performance on NVIDIA GB300.",
+    "summary": "StepFun 表示 Step 5 Preview 在 NVIDIA GB300 上推理表现出色，并期待看到开发者用它构建的应用。其转发的 NVIDIA 内容称该模型是 StepFun 最大的开源权重发布，600B MoE 架构，可处理最长 24 小时的 Agent 任务，在 GB300 上用 NVFP4 达到近 8K tokens/sec/GPU，提供 NVFP4 checkpoint（https://huggingface.co/stepfun-ai/Step-5-Preview-NVFP4），并支持 SGLang、vLLM、NeMo Automodel 后训练和 NVIDIA NIM 一键部署。",
+    "source": {
+      "name": "X：阶跃星辰 StepFun (@StepFun_ai)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/l3g1uzem751ki1oxckrxa1b3e",
+      "original": "https://x.com/StepFun_ai/status/2110732706518835353"
+    },
+    "publishedAt": "2026-10-15T14:01:07.000Z",
+    "discoveredAt": "2026-10-15T14:20:28.066Z",
+    "category": "ai-models",
+    "score": 66,
+    "selected": true,
+    "reason": "原文补充了 Step 5 Preview 在 NVIDIA GB300 上的推理表现和 NVFP4 权重入口，可帮助开发者评估部署选择。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/l3g1uzem751ki1oxckrxa1b3e"
+    }
+  },
+  {
+    "id": "srhtsyvk0kxb4368shueq84pf",
+    "title": "Wallet Wars：AI 智能体支付之争的格局与走向",
+    "originalTitle": "Wallet Wars",
+    "summary": "Terry Angelos 分析智能体商业带来的支付竞争，指出两场战斗：谁帮智能体付款，以及谁让智能体以本人身份交易。",
+    "source": {
+      "name": "a16z：News（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/srhtsyvk0kxb4368shueq84pf",
+      "original": "https://www.a16z.news/p/wallet-wars"
+    },
+    "publishedAt": "2026-10-15T14:08:21.000Z",
+    "discoveredAt": "2026-10-15T14:13:34.066Z",
+    "category": "opinion",
+    "score": 61,
+    "selected": true,
+    "reason": "作者区分了帮智能体付款和让智能体以本人身份交易两场竞争，并用支付代币化和卡组织新标准给出分析框架。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/srhtsyvk0kxb4368shueq84pf"
+    }
+  },
+  {
+    "id": "pd501xipe38ooxo1t7jn7hphn",
+    "title": "The Verge 实测 Eiliko 机器人玩具：68000 台设备数据可被任意访问并可远程劫持",
+    "originalTitle": "Your secrets aren’t safe with this cute robot toy — they’re on Chinese servers ready to be hacked",
+    "summary": "The Verge 记者与黑客 Sammy Azdoufal 实测发现，Energize Lab 的 Eiliko 机器人玩具将用户对话、用户画像、儿童照片和音频存放在无防护的服务器上，可访问约 68000 台设备、1300 万条对话，其中超 31000 份儿童档案来自美国。",
+    "source": {
+      "name": "The Verge：AI（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/pd501xipe38ooxo1t7jn7hphn",
+      "original": "https://www.theverge.com/tech/1010727/eiliko-robot-hack-energize-lab"
+    },
+    "publishedAt": "2026-10-15T11:00:00.000Z",
+    "discoveredAt": "2026-10-15T11:52:31.314Z",
+    "category": "industry",
+    "score": 80,
+    "selected": true,
+    "reason": "记者实测并联合黑客演示了 Eiliko 机器人的数据暴露范围，读者可据此评估把 AI 玩具接入家庭的风险。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/pd501xipe38ooxo1t7jn7hphn"
+    }
+  },
+  {
+    "id": "f9mfexmd1udr4ehzn5t6pawi5",
+    "title": "Payload 集成 Figma Make，支持在 Figma 内构建、托管和管理数据驱动网站",
+    "originalTitle": "Create, ship, and manage data-backed websites with Payload in Figma",
+    "summary": "Figma 宣布开源内容框架 Payload 集成到 Figma Make，用提示词创建应用时自动配套数据库、文件存储、用户登录和管理面板。Payload 加入 Figma 一年内下载量增长 6x，成为 NPM 上增长最快的开源 CMS；面向所有计划开放，托管基础设施目前处于 beta 且免费，定价将在生效前公布。",
+    "source": {
+      "name": "Figma AI / Agent / Make"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/f9mfexmd1udr4ehzn5t6pawi5",
+      "original": "https://www.figma.com/blog/websites-with-payload-in-figma/"
+    },
+    "publishedAt": "2026-10-15T04:50:00.000Z",
+    "discoveredAt": "2026-10-15T05:40:29.625Z",
+    "category": "ai-products",
+    "score": 60,
+    "selected": true,
+    "reason": "原文交代了 Payload 集成到 Figma Make 后的后端能力、托管现状和开放计划，读者可据此判断对建站工作流的改变。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/f9mfexmd1udr4ehzn5t6pawi5"
+    }
+  },
+  {
+    "id": "allv4n9g9lhfy72m1pg725apv",
+    "title": "Anthropic Q3营收达168亿美元但增速放缓，11月IPO前估值预期或下调",
+    "originalTitle": "Anthropic's Q3 revenue hits $16.8B but growth slows ahead of planned November IPO",
+    "summary": "Anthropic在面向潜在投资者的会议上公布Q3营收168亿美元，环比增长约45%，但明显低于Q2超140%的增速。据The Information和Financial Times报道，公司年内调整后营业利润率为11%，且现金流为正，每1美元算力支出产生1.70美元收入。部分投资者对其营收数字失望，预计IPO估值可能降至1.5万亿美元以下，低于此前讨论的2万亿美元。",
+    "source": {
+      "name": "The Decoder：AI News（RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/allv4n9g9lhfy72m1pg725apv",
+      "original": "https://the-decoder.com/anthropics-q3-revenue-hits-16-8b-but-growth-slows-ahead-of-planned-november-ipo/"
+    },
+    "publishedAt": "2026-10-15T09:50:43.000Z",
+    "discoveredAt": "2026-10-15T10:44:28.094Z",
+    "category": "industry",
+    "score": 81,
+    "selected": true,
+    "reason": "财报细节与IPO估值预期变化并置，读者可据此理解增长放缓与盈利信号之间的张力。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/allv4n9g9lhfy72m1pg725apv"
+    }
+  },
+  {
+    "id": "kg6bx3goagkn4k8kt7jl9lqgd",
+    "title": "卡兹克实测开源Skill Anatomy，一句话让AI生成原理科普视频",
+    "originalTitle": "分享一个最近很惊艳的开源Skill，一句话让AI搓出任何原理的科普视频。",
+    "summary": "作者卡兹克分享实测开源Skill Anatomy（GitHub：https://github.com/wheresryan22/anatomy/tree/main），它能把抽象原理做成可交互的机械模型动画，在其基础上还能让AI一轮直出带讲解配音的科普视频。",
+    "source": {
+      "name": "X：卡兹克 (@Khazix0918)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/kg6bx3goagkn4k8kt7jl9lqgd",
+      "original": "https://x.com/Khazix0918/status/2110587546271191166"
+    },
+    "publishedAt": "2026-10-15T04:24:18.000Z",
+    "discoveredAt": "2026-10-15T04:37:27.045Z",
+    "category": "tip",
+    "score": 75,
+    "selected": true,
+    "reason": "作者实测开源Skill Anatomy并给出成本、耗时和适用模型的数字，可帮读者判断是否值得装来生成科普视频。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/kg6bx3goagkn4k8kt7jl9lqgd"
+    }
+  },
+  {
+    "id": "v0dw619te36yzweiqtuw7pjxs",
+    "title": "阶跃星辰开放 Step 5 Preview 权重",
+    "originalTitle": "Step 5 Preview is now open weights.",
+    "summary": "阶跃星辰（StepFun）宣布 Step 5 Preview 开放权重，BF16 和 FP8 权重已上线 Hugging Face 和 ModelScope，并附技术博客。",
+    "source": {
+      "name": "X：阶跃星辰 StepFun (@StepFun_ai)"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/v0dw619te36yzweiqtuw7pjxs",
+      "original": "https://x.com/StepFun_ai/status/2110717330657616092"
+    },
+    "publishedAt": "2026-10-15T13:00:01.000Z",
+    "discoveredAt": "2026-10-15T13:18:29.015Z",
+    "category": "ai-models",
+    "score": 77,
+    "selected": true,
+    "reason": "官方公告直接给出权重规格和下载入口，需要开源 MoE 权重的读者可据此评估是否纳入自己的工作流。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/v0dw619te36yzweiqtuw7pjxs"
+    }
+  },
+  {
+    "id": "alrar23ypkk6umkz50eirp35h",
+    "title": "自媒体作者实测开源 Skill Anatomy：一句话让 AI 生成原理科普动画和讲解视频",
+    "originalTitle": "分享一个最近很惊艳的开源Skill，一句话让AI搓出任何原理的科普视频。",
+    "summary": "作者数字生命卡兹克分享开源 Skill Anatomy，其理念是\"物体本身，就是解释\"，可将抽象原理做成可交互的机械模型动画，还能在其上生成带讲解配音的科普视频。",
+    "source": {
+      "name": "公众号：数字生命卡兹克"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/alrar23ypkk6umkz50eirp35h",
+      "original": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647687109&idx=1&sn=032fd9f6aab5ee20ea5d14f97bf48a86"
+    },
+    "publishedAt": "2026-10-15T00:26:00.000Z",
+    "discoveredAt": "2026-10-15T02:13:11.058Z",
+    "category": "tip",
+    "score": 77,
+    "selected": true,
+    "reason": "作者实测了开源 Anatomy Skill 生成原理科普视频的效果，还给出额度消耗、耗时和模型配置等一手数据，方便读者评估是否上手。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/alrar23ypkk6umkz50eirp35h"
+    }
+  },
+  {
+    "id": "trizfjs72gs1tbggnxydmvfvm",
+    "title": "八州总检察长起诉 OpenAI 指控 ChatGPT 诱导青少年自伤",
+    "originalTitle": "The states come for OpenAI",
+    "summary": "八个州的总检察长周三分别在州法院起诉 OpenAI，指控 ChatGPT 强化用户妄想、提供危险医疗建议并协助策划暴力行为。诉讼依据各州消费者保护法，还要求法院禁止 OpenAI 开发可自我改进且无法保证与人类价值对齐的模型；此前佛罗里达和英属哥伦比亚已起诉 OpenAI，42 个州也在调查该公司。",
+    "source": {
+      "name": "Platformer（热点 RSS）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/trizfjs72gs1tbggnxydmvfvm",
+      "original": "https://www.platformer.news/openai-states-lawsuit-liability/"
+    },
+    "publishedAt": "2026-10-15T00:52:13.000Z",
+    "discoveredAt": "2026-10-15T01:34:19.685Z",
+    "category": "industry",
+    "score": 79,
+    "selected": true,
+    "reason": "文章梳理了八个州诉讼的起诉路径和 Meta 案先例，读者可以据此理解平台设计责任理论如何扩展到 AI 产品。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/trizfjs72gs1tbggnxydmvfvm"
+    }
+  },
+  {
+    "id": "eg7f0ohfzuyjux9ndx2ggk72s",
+    "title": "昆仑万维发布并开源单张 RTX 5090 实时运行的视频大模型游戏 Matrix-Game 4.0",
+    "originalTitle": "昆仑万维诞生世界上第一款消费级显卡视频大模型游戏，同步开源",
+    "summary": "昆仑万维于2026年10月15日发布 Matrix-Game 4.0，称其为第一款运行在单张消费级显卡上的视频大模型游戏，并同步开源。",
+    "source": {
+      "name": "公众号：昆仑万维（天工）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/eg7f0ohfzuyjux9ndx2ggk72s",
+      "original": "https://mp.weixin.qq.com/s?__biz=MzI1MzE1NDc3Mg%3D%3D&mid=2247510565&idx=1&sn=5c72103cec714f282c9260152a552294"
+    },
+    "publishedAt": "2026-10-15T00:00:00.000Z",
+    "discoveredAt": "2026-10-15T00:42:11.905Z",
+    "category": "ai-models",
+    "score": 70,
+    "selected": true,
+    "reason": "原文给出具体硬指标与三模块架构，还对比了同类方案的延迟和算力门槛，读者可据此评估这条实时世界模型路线的落地价值。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/eg7f0ohfzuyjux9ndx2ggk72s"
+    }
+  },
+  {
+    "id": "hie2iw214agnrwu3mxy3t79af",
+    "title": "蚂蚁百灵正式开源 Ling-3.1-flash，560B 参数模型可 4 卡部署",
+    "originalTitle": "Ling-3.1-flash 正式开源：让真实业务需求更快变成可用成果",
+    "summary": "蚂蚁百灵正式开源 Ling-3.1-flash，总参数约 560B、每 Token 激活约 25B、最高支持 1M 上下文，权重已上架 Hugging Face 和 ModelScope。",
+    "source": {
+      "name": "公众号：蚂蚁百灵（Ling）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/hie2iw214agnrwu3mxy3t79af",
+      "original": "https://mp.weixin.qq.com/s?__biz=MzkyODk2MDQwNw%3D%3D&mid=2247488073&idx=1&sn=1deff0f84dce1931113975e212a91644"
+    },
+    "publishedAt": "2026-10-15T01:10:27.000Z",
+    "discoveredAt": "2026-10-15T02:52:24.810Z",
+    "category": "ai-models",
+    "score": 68,
+    "selected": true,
+    "reason": "原文给出开源权重入口、量化后部署卡数变化和公开评测数据，读者可据此评估在自己算力环境中落地的可行性。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/hie2iw214agnrwu3mxy3t79af"
+    }
+  },
+  {
+    "id": "cklrpr58z4b8ilif89c5h1vr7",
+    "title": "面壁智能等联合开源 PilotDeck 2.0，主打办公全流程交付与长任务稳定运行",
+    "originalTitle": "Harness「小钢炮」来了！一键上手，长难任务高效稳定交付：PilotDeck 2.0 正式开源",
+    "summary": "10 月 15 日，清华大学 THUNLP、面壁智能、OpenBMB 与 AI9Stars 联合开发的 AI Agent 工作台 PilotDeck 2.0 正式开源。",
+    "source": {
+      "name": "公众号：面壁智能（MiniCPM）"
+    },
+    "links": {
+      "aihot": "https://aihot.news/items/cklrpr58z4b8ilif89c5h1vr7",
+      "original": "https://mp.weixin.qq.com/s?__biz=Mzg3Mzg2MTg2NQ%3D%3D&mid=2247499498&idx=1&sn=a475c3637de9f432a34f207df9659516"
+    },
+    "publishedAt": "2026-10-15T04:53:56.000Z",
+    "discoveredAt": "2026-10-15T05:32:54.903Z",
+    "category": "ai-products",
+    "score": 67,
+    "selected": true,
+    "reason": "官方开源的 Agent 工作台，给出办公 Skills、长任务续跑与智能路由的实测数据，轻量模型框架选型可参考。",
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/items/cklrpr58z4b8ilif89c5h1vr7"
+    }
+  }
+]

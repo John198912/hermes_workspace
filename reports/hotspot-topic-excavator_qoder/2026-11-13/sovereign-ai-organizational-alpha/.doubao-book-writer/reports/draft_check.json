@@ -1,0 +1,53 @@
+{
+  "status": "pass",
+  "stage": "write",
+  "code": 0,
+  "workspace": "/Users/jiang/Desktop/qoder_workspace/hotspot/reports/hotspot-topic-excavator_qoder/2026-11-13/sovereign-ai-organizational-alpha",
+  "layout": "short",
+  "layoutSource": "filesystem",
+  "checkedFiles": [
+    "manuscript.md"
+  ],
+  "result": {
+    "writingShape": {
+      "status": "pass",
+      "failureCount": 0,
+      "warningCount": 0
+    },
+    "wordCount": {
+      "status": "pass",
+      "results": [
+        {
+          "id": "total-length",
+          "route": null,
+          "phase": "final",
+          "files": [
+            "manuscript.md"
+          ],
+          "actual": 14573,
+          "before": null,
+          "added": null,
+          "target": 12500,
+          "tolerancePercent": 20,
+          "toleranceValid": true,
+          "minimum": 10000,
+          "maximum": 15000,
+          "minimumAdded": null,
+          "maximumAdded": null
+        }
+      ]
+    },
+    "ledger": null,
+    "statusTruth": null,
+    "inventory": [
+      {
+        "file": "manuscript.md",
+        "chars": 14573,
+        "bytes": 31862,
+        "sha256": "fd6a6f75aafeff069d632a940574a544ffc549997bcdb0dd47265887e39421e0"
+      }
+    ]
+  },
+  "failures": [],
+  "warnings": []
+}

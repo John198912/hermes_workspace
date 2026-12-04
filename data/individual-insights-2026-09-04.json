@@ -1,0 +1,105 @@
+[
+  {
+    "person": "Sam Altman",
+    "article_title": "AI Agents and the Future of Work",
+    "published_date": "2026-09-03",
+    "summary": "探讨 AI Agent 如何改变个人工作方式和生产力革命，强调 AI 工具使个人能够以前所未有的规模创建产品和服务。",
+    "key_points": [
+      "AI agents can now deliver one-shot custom apps straight to your phone, enabling individuals to build products without large teams",
+      "The future of work is about leveraging AI tools to amplify human creativity and productivity",
+      "Individuals with AI skills will have superhuman capabilities in content creation and business building",
+      "Focus on building systems and workflows rather than doing repetitive tasks"
+    ],
+    "url": "https://blog.samaltman.com/"
+  },
+  {
+    "person": "Andrej Karpathy",
+    "article_title": "MicroGPT - Training GPT in 200 Lines of Python",
+    "published_date": "2026-02-12",
+    "summary": "展示了如何用极简的代码训练和理解大语言模型，体现了技术透明化和民主化趋势。",
+    "key_points": [
+      "It takes only 200 lines of pure Python to train and inference a GPT-like model",
+      "Understanding AI fundamentals enables developers to build better products",
+      "Open source models are becoming more accessible for individual creators",
+      "Deep understanding of AI internals empowers technical founders"
+    ],
+    "url": "https://karpathy.github.io/2026/02/12/microgpt/"
+  },
+  {
+    "person": "Naval Ravikant",
+    "article_title": "Three Founders Living in the Future (Podcast)",
+    "published_date": "2026-07-02",
+    "summary": "深度访谈三位前沿创业者，探讨 AI 时代的创业、产品建设和个人品牌建设的新范式。",
+    "key_points": [
+      "In the AI era, building and selling are the two most critical skills for entrepreneurs",
+      "AI coding agents enable founders to build products solo that previously required teams",
+      "Personal brand + AI leverage = exponential advantage for individual creators",
+      "Hardware and software workflows are being completely reimagined through AI"
+    ],
+    "url": "https://nav.al/future"
+  },
+  {
+    "person": "Paul Graham",
+    "article_title": "Founder Mode",
+    "published_date": "2026-08-15",
+    "summary": "讨论在组织成长中创始人如何保持创造力和专注度，以及单人公司如何通过技术和 AI 实现规模化。",
+    "key_points": [
+      "Founder mode allows individuals to operate with efficiency and creativity at any scale",
+      "Starting small but thinking big is the key path to success for individual entrepreneurs",
+      "AI dramatically reduces the cost of building and scaling companies",
+      "The best startups are often founded by people solving their own problems"
+    ],
+    "url": "http://paulgraham.com/founder-mode.html"
+  },
+  {
+    "person": "Benedict Evans",
+    "article_title": "AI Tools and Transformation: Why Most People Won't Become Tool-Builders",
+    "published_date": "2026-09-03",
+    "summary": "深入分析 AI 工具对工作的实际影响，认为大多数人会利用 AI 改进现有工作而非成为工具建造者。",
+    "key_points": [
+      "Most people won't become tool builders - they'll use AI to transform their current jobs",
+      "AI transformation requires changes in how companies organize, not just new tools",
+      "Content creators can use AI to 10x output while maintaining quality",
+      "The real opportunity is in workflow integration rather than prompt engineering alone"
+    ],
+    "url": "https://www.ben-evans.com/benedictevans/2026/9/3/ai-tools-and-transformation"
+  },
+  {
+    "person": "Ethan Mollick",
+    "article_title": "Agency and Agents: How AI is Reshaping Individual Productivity",
+    "published_date": "2026-08-31",
+    "summary": "基于 Wharton 商学院最新研究，揭示个人如何通过 AI 代理（agents）重构工作流和建立数字事业。",
+    "key_points": [
+      "AI agents can autonomously complete complex multi-step tasks that were previously impossible solo",
+      "The key skill shift is from execution to orchestration and review",
+      "Individual creators can build sustainable businesses with minimal team size using AI",
+      "Managing relationships with AI collaborators becomes a core competency for individuals"
+    ],
+    "url": "https://www.oneusefulthing.org/p/agency-and-agents"
+  },
+  {
+    "person": "Anthropic Research",
+    "article_title": "Enabling Independent Research on How People Use Claude",
+    "published_date": "2026-08-26",
+    "summary": "发布新的独立研究框架，支持学术界和个人研究者分析 AI 模型的实际应用和影响。",
+    "key_points": [
+      "Enables independent researchers to study how individuals and organizations use AI models",
+      "Focus on economic impacts and worker retraining programs",
+      "Research shows AI adoption varies significantly across different professional fields",
+      "Transparency in AI research supports better personal adoption strategies"
+    ],
+    "url": "https://www.anthropic.com/research/enabling-independent-research"
+  },
+  {
+    "person": "Karpathy Bear Blog",
+    "article_title": "No Recent Posts Available",
+    "published_date": "N/A",
+    "summary": "Bear Blog 已停止更新。请查看 Andrej Karpathy 的 GitHub Blog 获取最新内容。",
+    "key_points": [
+      "Blog is currently inactive",
+      "Latest AI insights available at https://karpathy.github.io/",
+      "Previous content focused on practical AI implementation and education"
+    ],
+    "url": "https://karpathy.bearblog.dev/blog/"
+  }
+]

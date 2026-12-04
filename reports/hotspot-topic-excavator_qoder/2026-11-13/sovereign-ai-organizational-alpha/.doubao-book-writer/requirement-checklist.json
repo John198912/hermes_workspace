@@ -1,0 +1,25 @@
+{
+  "topic": "主权 AI 与组织 Alpha：Alex Karp 的论述、闭源智能体的知识吸收边界及竞争优势治理",
+  "contentProfile": {
+    "id": "research-report",
+    "genreGuide": "research-report",
+    "audience": "希望深入理解 AI、组织创新与竞争优势的中文读者；兼顾企业负责人和超级个体",
+    "purpose": "形成可核验、可反驳的深度研究报告，供用户阅读后继续思想碰撞，而非营销文稿"
+  },
+  "structureRules": {"headingPolicy": "chinese-publication", "maxContentFilesPerBatch": 1},
+  "sourcePolicy": {"mode": "search-before-writing", "minimumDirections": 3, "requireGapReview": true},
+  "sourceInputs": [],
+  "delivery": {
+    "mode": "markdown-only",
+    "requireReadBack": false,
+    "userExplicitlyRequested": true,
+    "requestEvidence": "用户选择：深度研究版，约1万至1.5万字；本地Markdown，只保存在工作区，不上传飞书。"
+  },
+  "requirements": [
+    {"id": "R1", "requirement": "核验 Palantir CEO Karp 关于主权AI、组织差异化与Alpha的原话", "priority": "main", "in_scope": "yes", "carrier": "事实校准与第一部分", "resolution": "第二章逐条核验 CNBC 2026-07-01 专访、Q3 2026 股东信、POLITICO 2026-05-13、联合新闻稿与官方 X 宣言原话，区分 Karp 个人言论与公司白皮书论述，第一章设证据分级与事实校准表"},
+    {"id": "R2", "requirement": "深度分析闭源AI和智能体是否及如何吸收组织创新知识并消融竞争优势", "priority": "main", "in_scope": "yes", "carrier": "技术机制、经济机制与证据分级", "resolution": "第四章核验推理与训练边界、记忆提取攻击（Carlini 604 条、Nasr 逾万条）、保留灰色地带与智能体攻击链；第六章以 QJE/Cliqz/亚马逊/NBER 研究论证技能收敛、token 抽成与平台进入三条稀释路径；结论判定假说部分成立但机制不同于直觉"},
+    {"id": "R3", "requirement": "比较供应商政策、国家主权与企业控制权，并纳入反方和中国视角", "priority": "main", "in_scope": "yes", "carrier": "条款比较、反方论证与治理建议", "resolution": "第五章七厂商政策矩阵与蒸馏禁令；第二章区分黄仁勋国家主权谱系与 Karp 机构控制权谱系；第七章网信办暂行办法、深圳指引与孙某案；第八章五节反方论证；第九章治理工具链"},
+    {"id": "R4", "requirement": "交付附可点击真实来源的本地深度研究报告，保留后续讨论问题", "priority": "main", "in_scope": "yes", "carrier": "全文与参考资料、讨论议程", "resolution": "28 条参考文献全部为可点击一手来源链接并存档 sources/ 目录；第十章设六条后续讨论问题清单；本地 Markdown 交付，不上传飞书（用户明确选择）"}
+  ],
+  "wordCountRules": [{"id": "total-length", "target": 12500, "minimum": 10000, "maximum": 15000, "tolerancePercent": 20}]
+}

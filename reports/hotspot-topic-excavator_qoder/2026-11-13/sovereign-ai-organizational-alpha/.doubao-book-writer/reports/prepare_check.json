@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "stage": "prepare",
+  "code": 0,
+  "workspace": "/Users/jiang/Desktop/qoder_workspace/hotspot/reports/hotspot-topic-excavator_qoder/2026-11-13/sovereign-ai-organizational-alpha",
+  "layout": "short",
+  "layoutSource": "filesystem",
+  "checklistPath": ".doubao-book-writer/requirement-checklist.json",
+  "outline": null,
+  "failures": []
+}
