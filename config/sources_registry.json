@@ -1,0 +1,398 @@
+{
+  "version": "3.0.0",
+  "updated_at": "2026-11-17",
+  "description": "全景热点与名人关键演讲多维信源注册表（双时钟架构：24h 快讯脉冲 + 7d 演讲与深度思想雷达）",
+  "windows": {
+    "fast_pulse_hours": 24,
+    "fast_pulse_retro_hours": 48,
+    "fast_pulse_drop_hours": 72,
+    "speech_radar_days": 7,
+    "weekly_speech_radar_days": 14
+  },
+  "vip_thinkers": [
+    {
+      "id": "harari",
+      "name": "Yuval Noah Harari（尤瓦尔·赫拉利）",
+      "category": "civilization_macro",
+      "aliases": ["Yuval Noah Harari", "Yuval Harari", "Harari", "尤瓦尔·赫拉利", "赫拉利"],
+      "focus": "AI 从工具向自主 Agent 跃迁、人类叙事与制度信任重构、官僚/金融/宗教系统演进",
+      "recommended_structures": ["D3 ATOM（概念重定义）", "D1 PRISM（机制推演）", "T2 TIDE（历史周期对照）"],
+      "search_queries": [
+        "\"Yuval Noah Harari\" (speech OR keynote OR lecture OR interview OR AI) 2026",
+        "尤瓦尔 赫拉利 最新演讲 OR 访谈 AI 2026"
+      ]
+    },
+    {
+      "id": "dalio",
+      "name": "Ray Dalio（瑞·达利欧 / 桥水创始人）",
+      "category": "civilization_macro",
+      "aliases": ["Ray Dalio", "Dalio", "Bridgewater", "瑞·达利欧", "达利欧", "达里奥", "桥水"],
+      "focus": "长短债务周期、AI 资本与循环融资泡沫、大国秩序更替、原则化系统决策与个体反脆弱",
+      "recommended_structures": ["T2 TIDE（历史周期结构差异）", "D2 ROOT（纵挖锁链）", "S1 DECIDE（决策框架）"],
+      "search_queries": [
+        "\"Ray Dalio\" (speech OR interview OR AI OR debt OR bubble OR forum) 2026",
+        "达利欧 OR 达里奥 最新演讲 债务周期 AI 泡沫 2026"
+      ]
+    },
+    {
+      "id": "marks",
+      "name": "Howard Marks（霍华德·马克斯 / 橡树资本）",
+      "category": "civilization_macro",
+      "aliases": ["Howard Marks", "Oaktree", "霍华德·马克斯", "橡树资本"],
+      "focus": "市场钟摆、信贷信用收缩、二阶思维（Second-Level Thinking）、AI 估值与债务风险",
+      "recommended_structures": ["P2 AUDIT（账本审计）", "T2 TIDE（周期对照）", "S1 DECIDE"]
+    },
+    {
+      "id": "amodei",
+      "name": "Dario Amodei（Anthropic CEO）",
+      "category": "ai_frontier",
+      "aliases": ["Dario Amodei", "Amodei"],
+      "focus": "前沿模型能力边界、算力资本承诺两难、AI 安全与对齐机制、经济与科学生产力冲击",
+      "recommended_structures": ["D1 PRISM", "D2 ROOT", "P0 RIVET"]
+    },
+    {
+      "id": "altman",
+      "name": "Sam Altman（OpenAI CEO）",
+      "category": "ai_frontier",
+      "aliases": ["Sam Altman", "Altman"],
+      "focus": "AGI 路线图、算力基建、Agent 商业化生态与一人独角兽预判",
+      "recommended_structures": ["P0 RIVET", "T2 TIDE"]
+    },
+    {
+      "id": "karpathy",
+      "name": "Andrej Karpathy",
+      "category": "ai_frontier",
+      "aliases": ["Andrej Karpathy", "Karpathy"],
+      "focus": "LLM 本质科普、Software 3.0、人机协作认知范式、AI 原生教育",
+      "recommended_structures": ["D3 ATOM", "S0 LADDER"]
+    },
+    {
+      "id": "hinton",
+      "name": "Geoffrey Hinton（杰弗里·辛顿）",
+      "category": "ai_frontier",
+      "aliases": ["Geoffrey Hinton", "Hinton", "辛顿"],
+      "focus": "数字智能演化、生存与制度安全预警、就业结构冲击",
+      "recommended_structures": ["D2 ROOT", "P0 RIVET"]
+    },
+    {
+      "id": "nadella",
+      "name": "Satya Nadella（微软 CEO）",
+      "category": "tech_strategy",
+      "aliases": ["Satya Nadella", "Nadella", "纳德拉"],
+      "focus": "软件工厂重构、验证债务（Verification Debt）、Agent 吞噬传统 SaaS/IDE、Token 经济学",
+      "recommended_structures": ["D1 PRISM", "P2 AUDIT"]
+    },
+    {
+      "id": "feifei",
+      "name": "Fei-Fei Li（李飞飞）",
+      "category": "ai_frontier",
+      "aliases": ["Fei-Fei Li", "李飞飞", "World Labs"],
+      "focus": "空间智能（Spatial Intelligence）、世界模型、软硬协同与以人为本 AI",
+      "recommended_structures": ["D3 ATOM", "D1 PRISM"]
+    },
+    {
+      "id": "hassabis",
+      "name": "Demis Hassabis（Google DeepMind CEO）",
+      "category": "ai_frontier",
+      "aliases": ["Demis Hassabis", "Hassabis", "哈萨比斯"],
+      "focus": "科学发现型 AGI、世界模型、多模态推理演进",
+      "recommended_structures": ["D1 PRISM", "T0 QUEST"]
+    },
+    {
+      "id": "huang_su",
+      "name": "Jensen Huang / Lisa Su（黄仁勋 / 苏姿丰）",
+      "category": "tech_strategy",
+      "aliases": ["Jensen Huang", "Lisa Su", "黄仁勋", "苏姿丰"],
+      "focus": "算力工厂基础设施、物理 AI、芯片生态格局重构",
+      "recommended_structures": ["P2 AUDIT", "T2 TIDE"]
+    },
+    {
+      "id": "solopreneur_thinkers",
+      "name": "Naval Ravikant / Paul Graham / Dan Koe / Ethan Mollick",
+      "category": "super_individual",
+      "aliases": ["Naval Ravikant", "Naval", "Paul Graham", "Dan Koe", "Ethan Mollick"],
+      "focus": "代码与媒体无许可杠杆、一人企业商业闭环、协同智能（Co-Intelligence）工作流",
+      "recommended_structures": ["S0 LADDER", "P1 MYTH", "D3 ATOM"]
+    }
+  ],
+  "youtube_speech_channels": [
+    {
+      "name": "Yuval Noah Harari Official",
+      "channel_id": "UC2m77KGMIKZCD0Kw35-4shQ",
+      "handle": "@YuvalNoahHarari",
+      "tier": "S",
+      "category": "thinker_keynote",
+      "always_vip": true,
+      "tags": ["名人演讲", "文明与制度", "赫拉利"]
+    },
+    {
+      "name": "Principles by Ray Dalio",
+      "channel_id": "UCqvaXJ1K3HheTPNjH-KpwXQ",
+      "handle": "@principlesbyraydalio",
+      "tier": "S",
+      "category": "thinker_keynote",
+      "always_vip": true,
+      "tags": ["名人演讲", "宏观债务周期", "达利欧"]
+    },
+    {
+      "name": "Dwarkesh Patel Podcast",
+      "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
+      "handle": "@DwarkeshPatel",
+      "tier": "S",
+      "category": "deep_dialogue",
+      "always_vip": true,
+      "tags": ["深度长访谈", "AI前沿思想"]
+    },
+    {
+      "name": "Lex Fridman Podcast",
+      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+      "handle": "@lexfridman",
+      "tier": "S",
+      "category": "deep_dialogue",
+      "always_vip": true,
+      "tags": ["深度长访谈", "跨学科思想"]
+    },
+    {
+      "name": "Andrej Karpathy",
+      "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
+      "handle": "@AndrejKarpathy",
+      "tier": "S",
+      "category": "thinker_keynote",
+      "always_vip": true,
+      "tags": ["技术思想家", "AI教育"]
+    },
+    {
+      "name": "Stanford HAI",
+      "channel_id": "UChugFTK0KyrES9terTid8vA",
+      "handle": "@StanfordHAI",
+      "tier": "S",
+      "category": "summit_stage",
+      "always_vip": false,
+      "tags": ["学术峰会演讲", "AI治理与社会"]
+    },
+    {
+      "name": "World Economic Forum (Davos)",
+      "channel_id": "UCw-kH-Od73XDAt7qtH9uBYA",
+      "handle": "@wef",
+      "tier": "S",
+      "category": "summit_stage",
+      "always_vip": false,
+      "tags": ["达沃斯演讲", "全球宏观治理"]
+    },
+    {
+      "name": "TED Talks",
+      "channel_id": "UCAuUUnT6oDeKwE6v1NGQxug",
+      "handle": "@TED",
+      "tier": "A",
+      "category": "summit_stage",
+      "always_vip": false,
+      "tags": ["TED演讲", "前沿观念"]
+    },
+    {
+      "name": "No Priors: AI, ML & Tech",
+      "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
+      "handle": "@NoPriorsPodcast",
+      "tier": "A",
+      "category": "deep_dialogue",
+      "always_vip": false,
+      "tags": ["硅谷AI访谈", "创始人对谈"]
+    },
+    {
+      "name": "Latent Space Podcast",
+      "channel_id": "UCvi5jNRoRVm436TVAXet1kQ",
+      "handle": "@LatentSpaceTV",
+      "tier": "A",
+      "category": "deep_dialogue",
+      "always_vip": false,
+      "tags": ["AI工程前沿", "Agent架构"]
+    },
+    {
+      "name": "Y Combinator",
+      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+      "handle": "@ycombinator",
+      "tier": "A",
+      "category": "startup_solo",
+      "always_vip": false,
+      "tags": ["创业风向", "AI应用落地"]
+    },
+    {
+      "name": "All-In Podcast",
+      "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
+      "handle": "@allin",
+      "tier": "A",
+      "category": "macro_tech",
+      "always_vip": false,
+      "tags": ["硅谷创投", "宏观政经"]
+    },
+    {
+      "name": "a16z",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "handle": "@a16z",
+      "tier": "A",
+      "category": "macro_tech",
+      "always_vip": false,
+      "tags": ["硅谷创投", "技术趋势"]
+    },
+    {
+      "name": "Acquired Podcast",
+      "channel_id": "UCyFqFYfTW2VoIQKylJ04Rtw",
+      "handle": "@AcquiredFM",
+      "tier": "A",
+      "category": "macro_tech",
+      "always_vip": true,
+      "tags": ["商业史深剖", "巨头战略"]
+    },
+    {
+      "name": "Dan Koe Talks",
+      "channel_id": "UCWXYDYv5STLk-zoxMP2I1Lw",
+      "handle": "@DanKoeTalks",
+      "tier": "A",
+      "category": "startup_solo",
+      "always_vip": true,
+      "tags": ["超级个体", "一人企业哲学"]
+    }
+  ],
+  "rss_atom_feeds": [
+    {
+      "name": "Ray Dalio (Substack)",
+      "url": "https://raydalio.substack.com/feed",
+      "tier": "S",
+      "clock": "7d_speech_radar",
+      "tags": ["达利欧长文", "宏观债务周期", "S级思想家"]
+    },
+    {
+      "name": "Ethan Mollick (One Useful Thing)",
+      "url": "https://www.oneusefulthing.org/feed",
+      "tier": "S",
+      "clock": "7d_speech_radar",
+      "tags": ["AI工作与教育", "实证研究", "S级思想家"]
+    },
+    {
+      "name": "The Pragmatic Engineer (Gergely Orosz)",
+      "url": "https://newsletter.pragmaticengineer.com/feed",
+      "tier": "S",
+      "clock": "7d_speech_radar",
+      "tags": ["软件工程范式", "科技领袖深访"]
+    },
+    {
+      "name": "Import AI (Jack Clark)",
+      "url": "https://importai.substack.com/feed",
+      "tier": "S",
+      "clock": "7d_speech_radar",
+      "tags": ["AI政策与对齐", "前沿研究"]
+    },
+    {
+      "name": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/feed",
+      "tier": "A",
+      "clock": "7d_speech_radar",
+      "tags": ["技术经济周期", "算力资本分析"]
+    },
+    {
+      "name": "Noahpinion (Noah Smith)",
+      "url": "https://www.noahpinion.blog/feed",
+      "tier": "A",
+      "clock": "7d_speech_radar",
+      "tags": ["宏观经济学", "产业地缘"]
+    },
+    {
+      "name": "SemiAnalysis (Dylan Patel)",
+      "url": "https://newsletter.semianalysis.com/feed",
+      "tier": "S",
+      "clock": "7d_speech_radar",
+      "tags": ["算力供应链", "芯片经济学"]
+    },
+    {
+      "name": "Interconnects (Nathan Lambert)",
+      "url": "https://www.interconnects.ai/feed",
+      "tier": "A",
+      "clock": "7d_speech_radar",
+      "tags": ["开源大模型", "RL与后训练"]
+    },
+    {
+      "name": "Latent Space (AINews & Essays)",
+      "url": "https://www.latent.space/feed",
+      "tier": "A",
+      "clock": "24h_pulse",
+      "tags": ["AI工程日报", "Agent生态"]
+    },
+    {
+      "name": "Simon Willison Weblog",
+      "url": "https://simonwillison.net/atom/everything/",
+      "tier": "A",
+      "clock": "24h_pulse",
+      "tags": ["LLM工具实战", "独立开发者"]
+    },
+    {
+      "name": "Benedict Evans",
+      "url": "http://ben-evans.com/benedictevans?format=rss",
+      "tier": "S",
+      "clock": "7d_speech_radar",
+      "tags": ["科技产业宏观趋势", "S级思想家"]
+    }
+  ],
+  "apple_podcasts": [
+    {
+      "name": "张小珺Jùn｜商业访谈录",
+      "collection_id": 1634356920,
+      "tier": "S",
+      "tags": ["中文深度访谈", "AI创始人一手口述"]
+    },
+    {
+      "name": "十字路口Crossing",
+      "collection_id": 1729552193,
+      "tier": "S",
+      "tags": ["中文AI创业", "新一代科技叙事"]
+    },
+    {
+      "name": "硅谷101",
+      "collection_id": 1498541229,
+      "tier": "S",
+      "tags": ["硅谷深度观察", "硬科技与创投"]
+    },
+    {
+      "name": "Radio Davos (World Economic Forum)",
+      "collection_id": 1504682164,
+      "tier": "A",
+      "tags": ["达沃斯音频专访", "全球经济风险"]
+    }
+  ],
+  "jina_watch_pages": [
+    {
+      "name": "Anthropic Research",
+      "url": "https://www.anthropic.com/research",
+      "tier": "S",
+      "tags": ["Anthropic研究", "对齐与安全"]
+    },
+    {
+      "name": "Dario Amodei Essays",
+      "url": "https://darioamodei.com/",
+      "tier": "S",
+      "tags": ["名人长文", "AI文明影响"]
+    },
+    {
+      "name": "Yuval Noah Harari Official Site",
+      "url": "https://www.ynharari.com/",
+      "tier": "S",
+      "tags": ["赫拉利专栏与日程", "宏观思想家"]
+    },
+    {
+      "name": "Howard Marks Oaktree Memos",
+      "url": "https://www.oaktreecapital.com/insights",
+      "tier": "S",
+      "tags": ["橡树备忘录", "信贷与泡沫周期"]
+    },
+    {
+      "name": "Sam Altman Blog",
+      "url": "https://blog.samaltman.com/",
+      "tier": "S",
+      "tags": ["OpenAI战略", "AGI预测"]
+    },
+    {
+      "name": "Karpathy Bear Blog",
+      "url": "https://karpathy.bearblog.dev/blog/",
+      "tier": "S",
+      "tags": ["Karpathy随笔", "技术认知"]
+    }
+  ]
+}

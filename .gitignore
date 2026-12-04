@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Transient caches & editor locks
+.qoder-office-docx-locks/
+reports/hotspot/speeches/.extract_cache/

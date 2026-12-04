@@ -1,21 +1,38 @@
-# 关键词体系 (Keywords) — 更新版 v2.0
+# 关键词与检索算子体系 (Keywords & Search Operators) — v3.0
 
-## 1. 国内平台基础关键词
+> **加载时机**：执行 `Step 1` 交互式 `search_web` 深度补采时按需读取。
 
-**【AI技术与产品类】**
-大模型、AI Agent、多模态AI、AI编程、Prompt工程、AI工作流、AI搜索、具身智能、AI+教育、AI+创作、DeepSeek、Kimi、文心一言、通义千问、AI视频生成、AI工具测评、AI副业、AI取代人类、AI时代生存、用AI做副业、ChatGPT使用技巧、人工智能焦虑、AI改变工作、AI裁员、大模型应用、AI创业、物理AI、世界模型、Agent Swarm、智能体集群、氛围编程、vibe coding
+---
 
-**【超级个体/一人公司类】**
-超级个体、一人企业、一人公司、个人品牌、内容创业、知识付费、私域运营、IP打造、自媒体变现、创作者经济、数字游民、副业赚钱、离职创业、自由职业、SOHO、斜杠青年、一人公司年入百万、AI赋能个体、单人成军、轻资产创业
+## 1. 名人关键演讲与闭门峰会精准检索式（7d 演讲雷达专用）
 
-**【职场转型/人生议题类】**
-35岁危机、职场焦虑、躺平、gap year、职业转型、打工人、裁员、降本增效、AI替代人工、996、35岁被裁、内容创业重生、中年转型
+使用 Antigravity 原生 `search_web` 工具时，避免宽泛单字，优先组合「人名 + 场合/体裁 + 年份」：
 
-**【认知/哲学/成长类】**
-认知升级、底层逻辑、第一性原理、心理模型、元认知、存在主义、意义感、精神自由、反脆弱、长期主义、认知觉醒
+- **文明与制度视角（赫拉利等）**：
+  - `"Yuval Noah Harari" (speech OR keynote OR lecture OR interview OR Davos OR AI) 2026`
+  - `尤瓦尔 赫拉利 最新演讲 OR 对谈 数字附庸 OR 智能体 2026`
+- **宏观债务周期与 AI 资本泡沫（达利欧、霍华德·马克斯等）**：
+  - `"Ray Dalio" (speech OR forum OR interview OR Substack) (debt OR bubble OR AI OR cycle) 2026`
+  - `"Howard Marks" memo OR interview (AI OR credit OR bubble) 2026`
+  - `桥水 达利欧 OR 达里奥 最新演讲 债务周期 AI 泡沫 2026`
+- **科技掌门人炉边谈话（Amodei / Nadella / Altman / 李飞飞）**：
+  - `("Dario Amodei" OR "Satya Nadella" OR "Fei-Fei Li") (fireside chat OR interview OR transcript) 2026`
 
-**【内容创作方法类】**
-选题策略、爆款公式、流量密码、算法逻辑、涨粉方法、变现路径、内容矩阵、个人IP、粉丝运营、爆款笔记公式
+---
 
-## 2. 海外平台基础关键词
-AI agents, future of work, solopreneur AI, personal brand AI, one-person business, AGI timeline, AI job displacement, AI creativity, prompt engineering, AI side hustle, creator economy AI, digital nomad AI, AI 2026, solo AI business, million dollar solopreneur, AI agent business, vibe coding, agentic AI, AI orchestrator, build with AI no code, AI content creation automation, Zoom Solopreneur 50, business of one, solo founder, AI-powered solopreneur
+## 2. 国内平台高敏关键词矩阵（24h 快讯与情绪场）
+
+- **【AI 架构、成本账本与工程护栏】**：
+  大模型价格战、KV Cache 压缩、稀疏激活 MoE、Token 调用量、MaaS 财报、Agent 权限网关、验证债务、AI 代码审查、本地端侧大模型、480P 样片工作流、AIGC 合规罚单
+- **【超级个体与一人企业实战】**：
+  超级个体、一人公司、AI 工作流变现、独立开发者出海、Vibe Coding 翻车与安全沙盒、个人知识库本地化、多模型分层路由、数字资产沉淀
+- **【职场转型与结构性焦虑镜像】**：
+  初级岗位收缩、AI 软件工厂、自愿离职计划、35岁转型、去杠杆周期、认知重构、从执行者到验收者（Verifier）
+
+---
+
+## 3. 海外社区与独立开发者关键词（配合 `search_web`）
+
+- **工程与验证危机**：`verification debt AI coding`, `agent security sandbox guardrails`, `LLM evaluation harness production outage`
+- **算力与宏观账本**：`AI circular financing debt`, `GPU capex credit limit`, `inference economics KV cache`
+- **超级个体商业闭环**：`AI solopreneur workflow 2026`, `one-person business agent stack`, `claude code cursor production workflow`
