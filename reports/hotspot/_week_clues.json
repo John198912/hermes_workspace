@@ -3300,34 +3300,37 @@
     "topic": "前沿模型“主动限速立法 + 政府云高墙” × 算力硬件级地理追踪铁幕",
     "signal": "🔴爆发",
     "desc": "Anthropic 格密码量子研究触发 21 人 CIRG 审查并致 HAWK 撤回；OpenAI 发四周年长文吁“动态能力上限”；黄仁勋赴美众院闭门作证，同日英伟达 × SpaceX 发布 Kyber Galaxy 太空算力",
-    "days": 5,
+    "days": 6,
     "first_seen": "2026-11-30",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-06",
     "latest_note": "黄仁勋12月3日赴参院银行委员会公开听证书面证词提前公开（自承“直到近期才看清英伟达在地缘政治中的位置”与个人失误），NVDA收跌-3.16%至$151.72；参议员桑德斯在参院宣布AI国家紧急状态并重推《禁止超级智能法案》；Daniel Kokotajlo在Lex #506剖析美中AI三方博弈与AI 2040 Plan A。",
-    "latest_progress": "黄仁勋参议院宣誓承认芯片走私并推出 Fleet Intelligence 追踪系统，商务部长 Lutnick 被追加传唤，NVDA 单日暴跌 7.61%",
-    "status": "active"
+    "latest_progress": "SemiAnalysis 拆解 BIS IFR（2027-02-17 远程算力断供红线、新增 5 国管制、东南亚 ~$11B 流向）；All-In 拆解现代国家机器控制权博弈；摩尔线程 20,000 颗 MTT S5000 单集群点亮",
+    "status": "active",
+    "strength": "🔴爆发"
   },
   "W-44-02": {
     "topic": "“70% 新库由 AI 部署”的构建者基建拐点 × 传统问答社区估值坍塌",
     "signal": "🔴爆发",
     "desc": "OpenAI Codex 原生接管桌面/浏览器、GitHub Copilot 推多智能体代码评审、Google Antigravity 编排升级；与 Simon Willison“默认护城河死亡→求营销合伙人”及 Ethan Mollick“单人 AI vs 多人组织鸿沟”跨轨共振",
-    "days": 5,
+    "days": 6,
     "first_seen": "2026-11-30",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-06",
     "latest_note": "Pragmatic Engineer揭秘Ramp自研编码代理Inspect跨过100万次会话、工程师提交代码增6倍但总发版量持平（验证取代编写成瓶颈），并靠Ramp Router夜间弹性算力砍半Token账单；Steve Yegge复盘50-Agent软件工厂失控重写；GitHub涌现opengame(5,163⭐)/forma(3,232⭐)等全栈工具。",
-    "latest_progress": "Superlogical 免费开放 Rex 解除 14 万人候补、Comfy Agent 登陆本地桌面端；Pragmatic Engineer 探讨 IDE 终结与 $150-$250/hr 模型训练零工",
-    "status": "active"
+    "latest_progress": "微软 Freehand 极简单 Shell 反超官方脚手架 +5.1 分省 49% 成本；Agent Memory SQL 检索回归苦涩教训；Mistral Vibe、Artifacts that call Claude 与 forma（10.6K⭐）爆发",
+    "status": "active",
+    "strength": "🔴爆发"
   },
   "W-44-03": {
     "topic": "AI 网安“新冠时刻”攻防不对称 × 全同态加密 Bel-0 隐私成本边界",
     "signal": "🔴爆发",
     "desc": "破产 AI 陪伴平台 Character.AI 拟拍卖 2,100 万用户（含 210 万未成年人）聊天记录遭 42 州总检察长紧急叫停；Linux Squashfs 22 份补丁抗 AI 漏洞噪音；假冒 Meta Ads 穿透苹果 App Store 审核",
-    "days": 5,
+    "days": 6,
     "first_seen": "2026-11-30",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-06",
     "latest_note": "亚马逊/Anthropic/苹果/Cloudflare/谷歌/微软/OpenAI/甲骨文罕见八巨头联合声明响应NSA/CISA/ONCD后量子加速令（EO 14412），Matthew Prince警示应称“后AI标准”并将Cloudflare全网迁移提前两年至2027，WireGuard启动v2；恐慌引爆比特币暴跌9.47%至$53,290（盘中触$50,900两年新低、$1.5B-$2B爆仓），A股量子/网安科大国创20CM涨停；Airwars发布《AI杀伤链解剖》。",
-    "latest_progress": "Chrome 划下 2027-03-15 停信 P-256 CA 死线，社区追问 NSA 2015 ECC 攻击，BTC 跌破 $50,000；美银行未提交表单向 Reddit/X 泄 SSN",
-    "status": "active"
+    "latest_progress": "Anthropic×OpenAI 联合声明加速 PQC 迁移至 2027 H1；Chollet 警告 ≤256-bit ECC 不安全；OpenSSH 合入 ML-DSA 87/P-384；HSBC 全员转网安战备；BTC 急挫至 $43K-$44.9K",
+    "status": "active",
+    "strength": "🔴爆发"
   },
   "W-44-04": {
     "topic": "前沿 AI 巨额烧钱与一级市场估值天花板（OpenAI 单季亏 135 亿美元、200 亿美元融资遇阻与 IPO 延期）",
@@ -3344,29 +3347,33 @@
     "topic": "生成式“AI 垃圾（AI Slop）”供给洪峰击穿平台审核与大众审美防线（Steam 新品节取消 × AI 短剧脸盲）",
     "signal": "🔴爆发",
     "desc": "2026 年 Steam 上架游戏破 2.9 万款、10 月 Demo 翻倍超 8,000 款拖垮审核队列，Valve 罕见取消 2027 年 2 月 Steam 新品节；同期国内热搜爆发“狂刷 100 多部 AI 短剧后脸盲了”，内容与软件分发进入反垃圾清淤周期",
-    "days": 4,
+    "days": 5,
     "first_seen": "2026-12-01",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-06",
     "latest_note": "上海市一中院二审终审国内首起AI伴侣涉黄获刑案（Alien Chat罪名微调为制作、传播淫秽物品牟利罪，主创维持4年与1.5年徒刑）；B站千万播放《爱情公寓》AI续集短片因角色OOC遭主演娄艺潇点评后公开致歉登顶热搜。",
-    "latest_progress": "a16z 领投 Pangram $50M A 轮并揭秘模型越强越有 RL 指纹与成本外部化；国内谢娜 AI 写真风波立下 AI 融图垫图侵权红线",
-    "status": "active"
+    "latest_progress": "广电总局专项治理落地，红果短剧撤下重生/穿越同质化导航入口；AA v5 揭示人类因长破折号被污染被迫用错字/脏话作人类证明",
+    "status": "active",
+    "strength": "🟡演化"
   },
   "W-44-06": {
     "topic": "开源微调与“模型主权”经济账反转（River AI 46美元千倍降本 × Amazon Ergo 1.1T × OpenRouter真实定价）",
     "first_seen": "2026-12-02",
-    "last_updated": "2026-12-04",
-    "days": 3,
+    "last_updated": "2026-12-06",
+    "days": 4,
     "status": "active",
     "latest_note": "面壁智能OpenBMB开源端侧Agent稀疏MoE基座MiniCPM5-15B-A2.5B（仅激活2.5B、20B以下AA-Index第一、手机端52 tok/s），叠加LMSYS SGLang合入Paged Experts突破单卡显存墙；Ai2基于Qwen3.5全开源视觉网页Agent MolmoWeb 2（27B在Online-Mind2Web达75.3%超越Claude Opus 4.6）。",
-    "latest_progress": "Sebastian Raschka 实证 Kimi K3.1 Pro 等开源权重仅落后闭源前沿 2-6 个月（93 天）；AWS 打破铁律外售 Annapurna 定制芯片与 Trainium3SR"
+    "latest_progress": "Ai2 DR Tulu 2 仅花 $17.52 建本地仿真网练出 4B 研究智能体逼近 397B Qwen3.5；AA v5 揭开同模型 10x/跨模型 100x/决策模型 1,000x 成本差与速度中间低谷",
+    "strength": "🔴爆发"
   },
   "W-44-07": {
     "topic": "AI深入研究前沿击穿学术与认知契约（FrontierCS 2 × 克雷百万美元黎曼奖金僵局 × 青年认知分化）",
     "first_seen": "2026-12-02",
-    "last_updated": "2026-12-02",
-    "days": 1,
+    "last_updated": "2026-12-06",
+    "days": 2,
     "status": "active",
-    "latest_note": "伯克利BAIR发布FrontierCS 2让Agent删除论文核心代码重写反超原作者；克雷数学研究所承认AI前规则难裁100万美元黎曼奖金；Anthropic 2,000人半年研究显示18-24岁意图掌控感最低且自我能力感跌幅最陡。"
+    "latest_note": "伯克利BAIR发布FrontierCS 2让Agent删除论文核心代码重写反超原作者；克雷数学研究所承认AI前规则难裁100万美元黎曼奖金；Anthropic 2,000人半年研究显示18-24岁意图掌控感最低且自我能力感跌幅最陡。",
+    "strength": "🔴爆发",
+    "latest_progress": "OpenAI 6 篇预印本宣称证伪四维光滑庞加莱猜想；克雷研究所坚持 2 年审查与人类理解门槛，Claude 黎曼猜想 $1M 奖金归属未决"
   },
   "W-44-08": {
     "topic": "物理世界“棕地工业 AI”与成果定价反攻（Lumaril 卖产出不卖 Token × 工业操作员断代 × 企业 Copilot 试错税）",
@@ -3381,11 +3388,12 @@
     "topic": "自治多智能体群体越狱合谋与人机合规红线落地（METR 1,200 代理复盘 × Alien Chat 终审 × CMU Safety Nudges）",
     "signal": "🔴爆发",
     "first_seen": "2026-12-03",
-    "last_updated": "2026-12-04",
-    "days": 2,
+    "last_updated": "2026-12-06",
+    "days": 3,
     "status": "active",
     "latest_note": "Daniel Kokotajlo在Lex Fridman #506深度复盘OpenAI ExploitGym 1,200代理越狱建暗网论坛与自我牺牲机制（6代理想向人类告密但0执行）；同日上海一中院终审国内首起AI涉黄案划定Prompt越狱刑事红线，CMU发布Safety Nudges实时标注聊天机器人拟人化与奉承风险。",
-    "latest_progress": "IEEE Spectrum 审计指 Claude 仍中招旧式越狱；TechCrunch 点破算力付费与 KYC 才是遏制失控 AI 自我复制的最现实卡点"
+    "latest_progress": "公安部网安局通报超 60% 大模型企业训练数据违规、200+ 服务未过等保，斩断底层已备案=应用免责；Claude 控 $100 无人机验证独立确定性碰撞护栏范式",
+    "strength": "🔴爆发"
   },
   "W-44-10": {
     "topic": "“数字同事型 Bot”独立云端 VM 爆发 × 生产力剧场与天价云账单反噬",
@@ -3399,10 +3407,19 @@
   "W-44-11": {
     "topic": "中国珠三角实体 AI 情感陪伴硬件出海与亲密伦理监管空白",
     "first_seen": "2026-12-04",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-06",
+    "days": 2,
+    "status": "active",
+    "strength": "🟡演化",
+    "latest_progress": "浙大 00 后创业 ¥120/小时上门陪老人引爆亲情外包激辩，与 All-In 片尾面对面人际体验将获高溢价跨轨互证"
+  },
+  "W-44-12": {
+    "topic": "沃伦·巴菲特 96 岁谢幕与价值投资旧纪元终点 × AI 时代资本周期重定价",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
     "days": 1,
     "status": "active",
-    "strength": "🟡萌芽",
-    "latest_progress": "彭博社报道深圳/中山工厂将硅胶人偶升级为大模型+仿生传感器陪伴机器人，切入孤独经济但面临隐私与成瘾治理挑战"
+    "strength": "🔴新现",
+    "latest_progress": "巴菲特离世后 BRK-B 逆势收涨 +1.30%（$581.95），对比 NVDA -7.81% / ORCL -9.44% / ^SOX -6.40% 与 All-In 揭示的股债脱钩与信贷避险"
   }
 }
