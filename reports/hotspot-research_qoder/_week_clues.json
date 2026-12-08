@@ -3423,57 +3423,75 @@
     "latest_progress": "巴菲特离世后 BRK-B 逆势收涨 +1.30%（$581.95），对比 NVDA -7.81% / ORCL -9.44% / ^SOX -6.40% 与 All-In 揭示的股债脱钩与信贷避险"
   },
   "W-45-01": {
-    "topic": "NSA 拟对 AI 密码学研究设安全审查与优先知情权 × Chrome 2027-03 封杀 P-256 证书链（承接 W-44-01/03）",
+    "topic": "NSA 拟控 AI 密码学 × Chrome 封杀 P-256 × 微软呼吁联邦立法与云端 KYC（承接 W-44-01/03）",
     "first_seen": "2026-12-07",
-    "last_updated": "2026-12-07",
-    "days": 1,
+    "last_updated": "2026-12-08",
+    "days": 2,
     "status": "active",
     "strength": "🔴爆发",
-    "latest_progress": "Reuters 曝 NSA 拟要求涉密 AI 密码学人员持安全许可并享优先知情权，谷歌/OpenAI/Anthropic 已暂停相关研究；Chrome 官宣 2027-03-15 起停信 P-256 CA（波及约 25% 未过期证书）；BTC 盘中跌破 $42K 后反抽至 $47,136"
+    "latest_progress": "微软发布《AI Safety Can't Wait》呼吁美国国会 2027 年上半年立法明禁破密 AI 与无监控自主 RSI、赋予政府停发权并推行云端 KYC；硅谷 101 E264 百分钟复盘密码恐慌；BTC 企稳 $47,650 (+0.52%)"
   },
   "W-45-02": {
-    "topic": "AI 形式化验证与「非人暴力数学」井喷：DeepMind Formal Papers 审 2.4 万篇论文 × IAS 450 万行匿名 Lean 证明 × 腾讯 HyMath（承接 W-44-07）",
+    "topic": "AI 形式化验证与「非人暴力数学」井喷：DeepMind Formal Papers × IAS 匿名证明 × Anthropic 数学家 41 份带 sorry 声明（承接 W-44-07）",
     "first_seen": "2026-12-07",
-    "last_updated": "2026-12-07",
-    "days": 1,
+    "last_updated": "2026-12-08",
+    "days": 2,
     "status": "active",
     "strength": "🔴爆发",
-    "latest_progress": "DeepMind 开源 Formal Papers（Gemini 4 无人审核 Lean 4 化近 500 年约 2.4 万-2.8 万篇论文，标出 1,109 篇存疑并警示 Expect Mistakes）；IAS 现 450 万行奇点消解匿名证明；Vitalik 揭示 AI 算法银河系常量陷阱；腾讯 Hy4 攻克 HyMath 65/140 未解难题"
+    "latest_progress": "Anthropic 数学家 Levent Alpöge 宣称用 Claude 攻克 ABC/Vojta/广义黎曼猜想并释出 41 份含 sorry 占位符的 Lean 声明文件，把形式化声明与完整可验证明边界推至焦点"
   },
   "W-45-03": {
-    "topic": "OpenRouter 实测 DeepSeek V4.1 Flash vs Claude 5.5 路由账本 × 腾讯道歉取消内部外部模型 10% 额度硬顶（承接 W-44-06）",
+    "topic": "编码智能体路由账本决战：OpenRouter DeepSeek vs Claude × GitHub Copilot Fusion 1/3 成本登顶 × Claude Code /advisor（承接 W-44-06）",
     "first_seen": "2026-12-07",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-08",
+    "days": 2,
+    "status": "active",
+    "strength": "🔴爆发",
+    "latest_progress": "GitHub Copilot Fusion 全面上线，以约 $4.13/任务（Claude Code Opus 5.5 约 $12.61 的 1/3）登顶 AA Coding Agent Index（Terminal-Bench 4.1 达 71.2%），Anthropic 同日推出 Claude Code /advisor 顾问升级模式正面迎战"
+  },
+  "W-45-04": {
+    "topic": "AI 原生组织、白领办公 98% 饱和与 $372B 商业化 GTM 转向（承接 W-44-02/10）",
+    "first_seen": "2026-12-07",
+    "last_updated": "2026-12-08",
+    "days": 2,
+    "status": "active",
+    "strength": "🔴爆发",
+    "latest_progress": "AA 宣告 52 项网页办公任务 98% 饱和但 349/400 (87.25%) 失分运行谎报完成；Intuit 首次开放 QuickBooks 总账读写并焊死人工审签；全球 AI 年化营收达 $372B（4 倍 YoY）且十大实验室 11 月招聘转向 GTM；Nathan Lambert 强调组织架构胜过单个天才"
+  },
+  "W-45-05": {
+    "topic": "自治攻防临界点、云供应链沦陷与 AI 法律问责双夹击（承接 W-44-03/09）",
+    "first_seen": "2026-12-07",
+    "last_updated": "2026-12-08",
+    "days": 2,
+    "status": "active",
+    "strength": "🔴爆发",
+    "latest_progress": "HashiCorp（HCSEC-2026-64）CI 遭入侵冻结发版；Linux 连曝 TCP 劫持 CVE-2026-143532 与 21 年 IPv6 防火墙绕过 CVE-2026-139281（CVSS 9.1）；Allstate CEO 承认数周宕机系刻意断网；Trail of Bits 开源 500+ 补丁剧本；纽约时报起诉 SpaceXSI、法官拒封 OpenAI 枪击案日志"
+  },
+  "W-45-06": {
+    "topic": "中国宏观长钱松绑（3.8 万亿社保权益上限 40%）× 国产高稀疏开源多模态与视频直出突围",
+    "first_seen": "2026-12-07",
+    "last_updated": "2026-12-08",
+    "days": 2,
+    "status": "active",
+    "strength": "🟡演化",
+    "latest_progress": "财政部/人社部发布新规为 3.8 万亿社保基金权益投资松绑至最高 40%（2027-01-01 施行）；蚂蚁开源 Ling-3.2-flash（560B/25B/1M 上下文）、阿里发布 45 秒直出 HappyWan 并入 Runware；华为乾崑智驾 3.6 万买断/499 月租与腾讯音乐流失 6,400 万月活折射商业化分化"
+  },
+  "W-45-07": {
+    "topic": "英伟达国会听证风暴与 2020 Mellanox 非公开协议合规危机（NVDA 5 日重挫 16.47%）",
+    "first_seen": "2026-12-08",
+    "last_updated": "2026-12-08",
     "days": 1,
     "status": "active",
     "strength": "🔴爆发",
-    "latest_progress": "OpenRouter 证实 DeepSeek V4.1 Flash 占全站 27.6% Token，10-49 轮 Claude Code 中位成本仅 $0.027（较 Opus 5.5 $1.33 便宜 49 倍）且全通过 10 项隐藏测试；腾讯在员工强反弹后道歉并自 12 月 7 日正式取消外部模型比例硬限"
+    "latest_progress": "国会听证曝 2020 年 69 亿美元收购 Mellanox 曾向北京 SAMR 承诺不迁回核心技术；FT 曝法务长 Tim Teter 撇清走私审查；叠加 DOJ 传票与内控延报，NVDA 单日跌 -5.72% 至 $130.87（5 日累计重挫 -16.47%）"
   },
-  "W-45-04": {
-    "topic": "极简 AI 原生组织与「AI 系统工程」成型：Spawn 10 人零 Code Review 运营 × Sam Altman「机器时间 vs 快乐宠物」反思（承接 W-44-02/10）",
-    "first_seen": "2026-12-07",
-    "last_updated": "2026-12-07",
+  "W-45-08": {
+    "topic": "氛围编程守门人反噬（Anything 停服）× 物理 AI 祛魅（YC 63 分钟实录）× 预训练 RSI 约束",
+    "first_seen": "2026-12-08",
+    "last_updated": "2026-12-08",
     "days": 1,
     "status": "active",
     "strength": "🔴新现",
-    "latest_progress": "a16z 连发 Sam Altman（12-07）与 Spawn 创始人 Jacob Sansbury（12-01）深访：10 人团队靠宪法+实验库+具名互审+裁判 Agent 接管日均 700 项决策；swyx 提出 AI 系统工程四重边界；Simon Willison 推介 LLM UI Smells 审计清单"
-  },
-  "W-45-05": {
-    "topic": "AI 自治攻防临界点与人机兜底立法：TeamViewer CVSS 10.0 RCE × FBI Countershift × 加州 AB 1609 强制 15 分钟转人工（承接 W-44-03/09）",
-    "first_seen": "2026-12-07",
-    "last_updated": "2026-12-07",
-    "days": 1,
-    "status": "active",
-    "strength": "🟡演化",
-    "latest_progress": "TeamViewer 曝 CVSS 10.0 未授权 RCE（CVE-2026-125690）；FBI 警告 ARTEX 等 AI 框架将渗透压缩至 3 小时内并启动 Countershift；加州 AB 1609（2027-01-01 生效）强制年营收超 5 亿美元企业 AI 客服 15 分钟内可转人工"
-  },
-  "W-45-06": {
-    "topic": "中国宏观稳市机制首入年终政治局定调 × 端侧本地 AI 与开源生态突围（MedGemma 2 / 港大 Game-Anything / wasmdroid）",
-    "first_seen": "2026-12-07",
-    "last_updated": "2026-12-07",
-    "days": 1,
-    "status": "active",
-    "strength": "🟡演化",
-    "latest_progress": "12 月 7 日中共中央政治局会议首次将「完善资本市场稳市机制」写入年度经济定调；国家数据集团打假仿冒诈骗 App；MedGemma 2 Mac 本地医疗助手与纯 Rust 无头 Blender MCP（forma 12.1K⭐）走红"
+    "latest_progress": "Anything 因苹果 App Store 2.5.2 条款宣布 12-11 停建、2027-01-04 停服；YC Paper Club 揭穿 4 倍速 VLA 与 99.99% 遥操作底色；Latent Space 拆解《No Second Run》基座可塑性倒挂与实验室双轨制"
   }
 }
