@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-08T21:38:06.483256+08:00",
+  "generated_at": "2026-12-10T00:24:58.234985+08:00",
   "window_days": 7,
-  "total_found": 57,
+  "total_found": 54,
   "new_signals": 0,
-  "vip_hits": 9,
+  "vip_hits": 6,
   "items": [
     {
       "id": "yt:oXqDllZfe5g",
       "video_id": "oXqDllZfe5g",
-      "title": "OpenAI CEO on Why The Future is Getting Harder to Predict",
+      "title": "OpenAI CEO on Where AI Takes Us Next",
       "source": "YouTube · a16z",
       "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
       "published_at": "2026-12-07T00:13:59+08:00",
       "published_cst": "2026-12-07 00:13 CST",
-      "age_hours": 45.4,
+      "age_hours": 72.2,
       "tier": "S",
       "medium": "video_speech",
       "is_short": false,
@@ -33,38 +33,79 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract oXqDllZfe5g",
       "is_new_to_radar": false,
-      "seen_count": 4
+      "seen_count": 6
     },
     {
-      "id": "yt:f-D4266zN_U",
-      "video_id": "f-D4266zN_U",
-      "title": "Mr. Amodei, tear down this wall",
-      "source": "YouTube · Dwarkesh Patel Podcast",
-      "url": "https://www.youtube.com/watch?v=f-D4266zN_U",
-      "published_at": "2026-12-03T03:25:15+08:00",
-      "published_cst": "2026-12-03 03:25 CST",
-      "age_hours": 138.2,
+      "id": "40fabe52fe8065",
+      "video_id": "",
+      "title": "What’s a “software factory” anyway?",
+      "source": "The Pragmatic Engineer (Gergely Orosz)",
+      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "published_at": "2026-12-09T00:59:28+08:00",
+      "published_cst": "2026-12-09 00:59 CST",
+      "age_hours": 23.4,
+      "tier": "S",
+      "medium": "essay_newsletter",
+      "clock": "7d_speech_radar",
+      "vip_hit": false,
+      "matched_thinkers": [],
+      "recommended_structures": [],
+      "snippet": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tried decades before: will things be different this time?",
+      "tags": [
+        "软件工程范式",
+        "科技领袖深访"
+      ],
+      "transcript_cmd": "",
+      "is_new_to_radar": false,
+      "seen_count": 2
+    },
+    {
+      "id": "yt:2DQAoRv5Irc",
+      "video_id": "2DQAoRv5Irc",
+      "title": "The Blue Miracle",
+      "source": "YouTube · World Economic Forum (Davos)",
+      "url": "https://www.youtube.com/watch?v=2DQAoRv5Irc",
+      "published_at": "2026-12-08T23:10:17+08:00",
+      "published_cst": "2026-12-08 23:10 CST",
+      "age_hours": 25.2,
       "tier": "S",
       "medium": "video_speech",
       "is_short": false,
-      "vip_hit": true,
-      "matched_thinkers": [
-        "Dario Amodei（Anthropic CEO）"
-      ],
-      "recommended_structures": [
-        "D1 PRISM",
-        "D2 ROOT",
-        "P0 RIVET"
-      ],
-      "snippet": "Read the essay here: https://www.dwarkesh.com/p/no-internal-external-gap (00:00:00) – Too dangerous for the public, too dangerous for RSI (00:04:02) – By default, the gap between the best internal and external models will increase (00:06:55) – The real world is the only alignment eval we have (00:11",
+      "vip_hit": false,
+      "matched_thinkers": [],
+      "recommended_structures": [],
+      "snippet": "'Water doesn’t just determine what we drink. It determines how we live our lives.' It’s what grows our food, what keeps our cities running and what makes every economy possible. For too long, fresh and ocean water systems have been treated separately — and water itself treated as an unlimited resour",
       "tags": [
-        "深度长访谈",
-        "AI前沿思想",
-        "VIP名人命中"
+        "达沃斯演讲",
+        "全球宏观治理"
       ],
-      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract f-D4266zN_U",
+      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract 2DQAoRv5Irc",
       "is_new_to_radar": false,
-      "seen_count": 11
+      "seen_count": 2
+    },
+    {
+      "id": "yt:KNZw_ey5WWo",
+      "video_id": "KNZw_ey5WWo",
+      "title": "The 10 Books Top Leaders Recommend in 2026",
+      "source": "YouTube · World Economic Forum (Davos)",
+      "url": "https://www.youtube.com/watch?v=KNZw_ey5WWo",
+      "published_at": "2026-12-08T22:00:17+08:00",
+      "published_cst": "2026-12-08 22:00 CST",
+      "age_hours": 26.4,
+      "tier": "S",
+      "medium": "video_speech",
+      "is_short": false,
+      "vip_hit": false,
+      "matched_thinkers": [],
+      "recommended_structures": [],
+      "snippet": "Looking for a new read? Look no further than our annual books roundup, an episode collecting book recommendations from top global leaders. These are books that have helped CEOs, founders and more manage teams, get inspired, shift mindsets and make progress. This year’s recommendations include intrig",
+      "tags": [
+        "达沃斯演讲",
+        "全球宏观治理"
+      ],
+      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract KNZw_ey5WWo",
+      "is_new_to_radar": false,
+      "seen_count": 2
     },
     {
       "id": "pod:1000806267596",
@@ -74,7 +115,7 @@
       "url": "https://podcasts.apple.com/us/podcast/e264-%E5%AF%86%E7%A0%81%E7%A0%B4%E8%AF%91-%E6%A8%A1%E5%9E%8B%E6%88%90%E7%B2%BE-%E6%93%8D%E6%8E%A7%E4%BA%BA%E7%B1%BB-%E8%81%8A%E8%81%8Aai%E5%AE%89%E5%85%A8%E4%B8%8E%E4%BA%BA%E6%9C%BA%E5%85%B1%E5%AD%98%E7%9A%84%E6%9C%AA%E6%9D%A5/id1498541229?i=1000806267596&uo=4",
       "published_at": "2026-12-08T07:00:00+08:00",
       "published_cst": "2026-12-08 07:00 CST",
-      "age_hours": 14.6,
+      "age_hours": 41.4,
       "tier": "S",
       "medium": "podcast_dialogue",
       "vip_hit": false,
@@ -87,7 +128,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 2
+      "seen_count": 4
     },
     {
       "id": "3107547c11158f",
@@ -97,7 +138,7 @@
       "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
       "published_at": "2026-12-07T22:02:45+08:00",
       "published_cst": "2026-12-07 22:02 CST",
-      "age_hours": 23.6,
+      "age_hours": 50.4,
       "tier": "S",
       "medium": "essay_newsletter",
       "clock": "7d_speech_radar",
@@ -111,7 +152,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 2
+      "seen_count": 4
     },
     {
       "id": "yt:_QXWuJ3D3Q0",
@@ -121,7 +162,7 @@
       "url": "https://www.youtube.com/watch?v=_QXWuJ3D3Q0",
       "published_at": "2026-12-05T20:00:18+08:00",
       "published_cst": "2026-12-05 20:00 CST",
-      "age_hours": 73.6,
+      "age_hours": 100.4,
       "tier": "S",
       "medium": "video_speech",
       "is_short": false,
@@ -135,7 +176,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract _QXWuJ3D3Q0",
       "is_new_to_radar": false,
-      "seen_count": 6
+      "seen_count": 8
     },
     {
       "id": "40734275b37339",
@@ -145,7 +186,7 @@
       "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
       "published_at": "2026-12-05T06:19:30+08:00",
       "published_cst": "2026-12-05 06:19 CST",
-      "age_hours": 87.3,
+      "age_hours": 114.1,
       "tier": "S",
       "medium": "essay_newsletter",
       "clock": "7d_speech_radar",
@@ -159,7 +200,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 6
+      "seen_count": 8
     },
     {
       "id": "46a5182c1afb84",
@@ -169,7 +210,7 @@
       "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
       "published_at": "2026-12-04T12:01:50+08:00",
       "published_cst": "2026-12-04 12:01 CST",
-      "age_hours": 105.6,
+      "age_hours": 132.4,
       "tier": "S",
       "medium": "essay_newsletter",
       "clock": "7d_speech_radar",
@@ -183,7 +224,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 7
+      "seen_count": 9
     },
     {
       "id": "ba318cf7bcdeee",
@@ -193,7 +234,7 @@
       "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
       "published_at": "2026-12-04T01:20:57+08:00",
       "published_cst": "2026-12-04 01:20 CST",
-      "age_hours": 116.3,
+      "age_hours": 143.1,
       "tier": "S",
       "medium": "essay_newsletter",
       "clock": "7d_speech_radar",
@@ -207,7 +248,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 6
+      "seen_count": 8
     },
     {
       "id": "pod:1000805421874",
@@ -217,7 +258,7 @@
       "url": "https://podcasts.apple.com/us/podcast/%E5%B9%B4%E7%BB%88%E5%A4%8D%E7%9B%98-%E5%AF%B9%E8%AF%9D%E5%8D%A1%E5%85%B9%E5%85%8B-%E4%BC%9F%E5%A4%A7%E7%9A%84%E4%B9%90%E8%B6%A3-%E6%83%8A%E9%AD%82%E7%9A%84%E4%B8%89%E5%A4%A9-%E7%89%B9%E5%88%AB%E7%9A%84%E5%8D%81%E4%B8%AA%E7%9E%AC%E9%97%B4/id1729552193?i=1000805421874&uo=4",
       "published_at": "2026-12-03T14:25:23+08:00",
       "published_cst": "2026-12-03 14:25 CST",
-      "age_hours": 127.2,
+      "age_hours": 154.0,
       "tier": "S",
       "medium": "podcast_dialogue",
       "vip_hit": false,
@@ -230,7 +271,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 7
+      "seen_count": 9
     },
     {
       "id": "8579fe658af41c",
@@ -240,7 +281,7 @@
       "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
       "published_at": "2026-12-03T00:56:36+08:00",
       "published_cst": "2026-12-03 00:56 CST",
-      "age_hours": 140.7,
+      "age_hours": 167.5,
       "tier": "S",
       "medium": "essay_newsletter",
       "clock": "7d_speech_radar",
@@ -254,78 +295,319 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 10
+      "seen_count": 12
     },
     {
-      "id": "pod:1000805146940",
-      "video_id": "",
-      "title": "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉 (55min)",
-      "source": "播客 · 硅谷101",
-      "url": "https://podcasts.apple.com/us/podcast/e263-%E6%95%B0%E6%8D%AE%E6%88%90%E4%B8%BAai%E6%8A%95%E8%B5%84%E6%96%B0%E7%84%A6%E7%82%B9-%E6%95%B0%E6%8D%AE%E5%BA%93%E5%A6%82%E4%BD%95%E8%A2%ABagent%E9%87%8D%E5%81%9A-%E5%AF%B9%E8%AF%9Doceanbase-cto-%E6%9D%A8%E4%BC%A0%E8%BE%89/id1498541229?i=1000805146940&uo=4",
-      "published_at": "2026-12-02T07:00:00+08:00",
-      "published_cst": "2026-12-02 07:00 CST",
-      "age_hours": 158.6,
-      "tier": "S",
-      "medium": "podcast_dialogue",
-      "vip_hit": false,
-      "matched_thinkers": [],
-      "recommended_structures": [],
-      "snippet": "就在本期节目播出前后，OceanBase刚刚完成一个商业里程碑：首轮融资接近尾声，总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录，投后估值有望超过240亿元。在模型和算力之后，数据正在成为AI产业新的投资焦点。 说到AI基础设施，大家首先想到的可能是芯片、算力和数据中心。其实，企业每天都在用的数据库，也在经历一轮变化。当Agent开始替你比较商品、查库存，再调用工具下单时，它需要看懂多模态数据，储存上下文记忆。这些任务涉及的数据，过去往往分散在不同的系统里。现在，越来越多的厂商开始把这些能力整合起来。 做大数据分析的Databricks推出了在线数据库Lakebase；Snowf",
-      "tags": [
-        "硅谷深度观察",
-        "硬科技与创投"
-      ],
-      "transcript_cmd": "",
-      "is_new_to_radar": false,
-      "seen_count": 11
-    },
-    {
-      "id": "yt:69lmLakvDdE",
-      "video_id": "69lmLakvDdE",
-      "title": "Threat of AI Superintelligence | Lex Fridman Podcast #506",
-      "source": "YouTube · Lex Fridman Podcast",
-      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
-      "published_at": "2026-12-02T04:53:53+08:00",
-      "published_cst": "2026-12-02 04:53 CST",
-      "age_hours": 160.7,
-      "tier": "S",
+      "id": "yt:Hctv7c0tqoc",
+      "video_id": "Hctv7c0tqoc",
+      "title": "How Amca Is Bringing the SpaceX Playbook to American Manufacturing",
+      "source": "YouTube · a16z",
+      "url": "https://www.youtube.com/watch?v=Hctv7c0tqoc",
+      "published_at": "2026-12-10T00:00:48+08:00",
+      "published_cst": "2026-12-10 00:00 CST",
+      "age_hours": 0.4,
+      "tier": "A",
       "medium": "video_speech",
       "is_short": false,
       "vip_hit": false,
       "matched_thinkers": [],
       "recommended_structures": [],
-      "snippet": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-s",
+      "snippet": "America’s industrial bottleneck is not always a lack of factories. Sometimes the problem is a decades-old component that was never designed to be made quickly or at scale. a16z’s Elena Burger and Connor Love sit down with Amca co-founder and CEO Jai Malik to explain the difference between adding man",
       "tags": [
-        "深度长访谈",
-        "跨学科思想"
+        "硅谷创投",
+        "技术趋势"
       ],
-      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract 69lmLakvDdE",
+      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract Hctv7c0tqoc",
       "is_new_to_radar": false,
-      "seen_count": 11
+      "seen_count": 2
     },
     {
-      "id": "08d65238b86e64",
+      "id": "bba61b8fa0c391",
       "video_id": "",
-      "title": "Inside Ramp's AI Transformation",
-      "source": "The Pragmatic Engineer (Gergely Orosz)",
-      "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
-      "published_at": "2026-12-02T00:17:11+08:00",
-      "published_cst": "2026-12-02 00:17 CST",
-      "age_hours": 165.3,
-      "tier": "S",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "source": "Latent Space (AINews & Essays)",
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "published_at": "2026-12-09T20:07:44+08:00",
+      "published_cst": "2026-12-09 20:07 CST",
+      "age_hours": 4.3,
+      "tier": "A",
+      "medium": "essay_newsletter",
+      "clock": "24h_pulse",
+      "vip_hit": false,
+      "matched_thinkers": [],
+      "recommended_structures": [],
+      "snippet": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+      "tags": [
+        "AI工程日报",
+        "Agent生态"
+      ],
+      "transcript_cmd": "",
+      "is_new_to_radar": false,
+      "seen_count": 2
+    },
+    {
+      "id": "e172193d34b2d8",
+      "video_id": "",
+      "title": "datasette 1.0a48",
+      "source": "Simon Willison Weblog",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "published_at": "2026-12-09T13:52:48+08:00",
+      "published_cst": "2026-12-09 13:52 CST",
+      "age_hours": 10.5,
+      "tier": "A",
+      "medium": "essay_newsletter",
+      "clock": "24h_pulse",
+      "vip_hit": false,
+      "matched_thinkers": [],
+      "recommended_structures": [],
+      "snippet": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated",
+      "tags": [
+        "LLM工具实战",
+        "独立开发者"
+      ],
+      "transcript_cmd": "",
+      "is_new_to_radar": false,
+      "seen_count": 2
+    },
+    {
+      "id": "3d9ae77434c6da",
+      "video_id": "",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "source": "Simon Willison Weblog",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "published_at": "2026-12-09T12:01:29+08:00",
+      "published_cst": "2026-12-09 12:01 CST",
+      "age_hours": 12.4,
+      "tier": "A",
+      "medium": "essay_newsletter",
+      "clock": "24h_pulse",
+      "vip_hit": false,
+      "matched_thinkers": [],
+      "recommended_structures": [],
+      "snippet": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as ",
+      "tags": [
+        "LLM工具实战",
+        "独立开发者"
+      ],
+      "transcript_cmd": "",
+      "is_new_to_radar": false,
+      "seen_count": 2
+    },
+    {
+      "id": "245796589fa2fd",
+      "video_id": "",
+      "title": "America needs safe subways",
+      "source": "Noahpinion (Noah Smith)",
+      "url": "https://www.noahpinion.blog/p/america-needs-safe-subways",
+      "published_at": "2026-12-09T08:36:57+08:00",
+      "published_cst": "2026-12-09 08:36 CST",
+      "age_hours": 15.8,
+      "tier": "A",
       "medium": "essay_newsletter",
       "clock": "7d_speech_radar",
       "vip_hit": false,
       "matched_thinkers": [],
       "recommended_structures": [],
-      "snippet": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI era? Deepdive",
+      "snippet": "It’s not about race, it’s about public spaces that work for everyone.",
       "tags": [
-        "软件工程范式",
-        "科技领袖深访"
+        "宏观经济学",
+        "产业地缘"
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 10
+      "seen_count": 2
+    },
+    {
+      "id": "164f8fbebc7bc2",
+      "video_id": "",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "source": "Simon Willison Weblog",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "published_at": "2026-12-09T07:58:28+08:00",
+      "published_cst": "2026-12-09 07:58 CST",
+      "age_hours": 16.4,
+      "tier": "A",
+      "medium": "essay_newsletter",
+      "clock": "24h_pulse",
+      "vip_hit": false,
+      "matched_thinkers": [],
+      "recommended_structures": [],
+      "snippet": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of",
+      "tags": [
+        "LLM工具实战",
+        "独立开发者"
+      ],
+      "transcript_cmd": "",
+      "is_new_to_radar": false,
+      "seen_count": 2
+    },
+    {
+      "id": "yt:kVrbqGu1NQM",
+      "video_id": "kVrbqGu1NQM",
+      "title": "How Ollama Stays Lean While Serving 10 Million Developers",
+      "source": "YouTube · Y Combinator",
+      "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
+      "published_at": "2026-12-09T07:00:12+08:00",
+      "published_cst": "2026-12-09 07:00 CST",
+      "age_hours": 17.4,
+      "tier": "A",
+      "medium": "video_speech",
+      "is_short": false,
+      "vip_hit": false,
+      "matched_thinkers": [],
+      "recommended_structures": [],
+      "snippet": "Ollama (W21) makes it easy to run open-source AI models locally and in the cloud. At Startup School Taipei, co-founder Michael Chiang sat down with YC Managing Partner Diana Hu to share how a Kubernetes infrastructure startup became Ollama. They discuss Michael's path from hardware engineering to bu",
+      "tags": [
+        "创业风向",
+        "AI应用落地"
+      ],
+      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract kVrbqGu1NQM",
+      "is_new_to_radar": false,
+      "seen_count": 2
+    },
+    {
+      "id": "63f575c7deb4d7",
+      "video_id": "",
+      "title": "Earshot: speech to text that stays on your device",
+      "source": "Simon Willison Weblog",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "published_at": "2026-12-09T06:38:00+08:00",
+      "published_cst": "2026-12-09 06:38 CST",
+      "age_hours": 17.8,
+      "tier": "A",
+      "medium": "essay_newsletter",
+      "clock": "24h_pulse",
+      "vip_hit": false,
+      "matched_thinkers": [],
+      "recommended_structures": [],
+      "snippet": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert W",
+      "tags": [
+        "LLM工具实战",
+        "独立开发者"
+      ],
+      "transcript_cmd": "",
+      "is_new_to_radar": false,
+      "seen_count": 2
+    },
+    {
+      "id": "0481f2e8c11c25",
+      "video_id": "",
+      "title": "Quoting Anthropic",
+      "source": "Simon Willison Weblog",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "published_at": "2026-12-09T03:17:25+08:00",
+      "published_cst": "2026-12-09 03:17 CST",
+      "age_hours": 21.1,
+      "tier": "A",
+      "medium": "essay_newsletter",
+      "clock": "24h_pulse",
+      "vip_hit": false,
+      "matched_thinkers": [],
+      "recommended_structures": [],
+      "snippet": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude ",
+      "tags": [
+        "LLM工具实战",
+        "独立开发者"
+      ],
+      "transcript_cmd": "",
+      "is_new_to_radar": false,
+      "seen_count": 2
+    },
+    {
+      "id": "yt:K3XG7ndEq74",
+      "video_id": "K3XG7ndEq74",
+      "title": "Can the Sun Power Your Entire Life? | Actually Possible | TED",
+      "source": "YouTube · TED Talks",
+      "url": "https://www.youtube.com/watch?v=K3XG7ndEq74",
+      "published_at": "2026-12-09T00:00:28+08:00",
+      "published_cst": "2026-12-09 00:00 CST",
+      "age_hours": 24.4,
+      "tier": "A",
+      "medium": "video_speech",
+      "is_short": false,
+      "vip_hit": false,
+      "matched_thinkers": [],
+      "recommended_structures": [],
+      "snippet": "Author and environmentalist Bill McKibben sits down with three curious kids to answer a big question: Can the sun power everything? Together they explore how solar power became the cheapest energy source ever, how batteries keep the lights on after dark and why we’re all better off with a world that",
+      "tags": [
+        "TED演讲",
+        "前沿观念"
+      ],
+      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract K3XG7ndEq74",
+      "is_new_to_radar": false,
+      "seen_count": 2
+    },
+    {
+      "id": "86c0ee60b5a9d8",
+      "video_id": "",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "source": "Latent Space (AINews & Essays)",
+      "url": "https://latent.space/p/apify/",
+      "published_at": "2026-12-09T00:00:00+08:00",
+      "published_cst": "2026-12-09 00:00 CST",
+      "age_hours": 24.4,
+      "tier": "A",
+      "medium": "essay_newsletter",
+      "clock": "24h_pulse",
+      "vip_hit": false,
+      "matched_thinkers": [],
+      "recommended_structures": [],
+      "snippet": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+      "tags": [
+        "AI工程日报",
+        "Agent生态"
+      ],
+      "transcript_cmd": "",
+      "is_new_to_radar": false,
+      "seen_count": 2
+    },
+    {
+      "id": "yt:ly7cXmnB1-Y",
+      "video_id": "ly7cXmnB1-Y",
+      "title": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
+      "source": "YouTube · a16z",
+      "url": "https://www.youtube.com/watch?v=ly7cXmnB1-Y",
+      "published_at": "2026-12-08T23:30:06+08:00",
+      "published_cst": "2026-12-08 23:30 CST",
+      "age_hours": 24.9,
+      "tier": "A",
+      "medium": "video_speech",
+      "is_short": false,
+      "vip_hit": false,
+      "matched_thinkers": [],
+      "recommended_structures": [],
+      "snippet": "When Jeffrey Katzenberg first saw Pixar’s Luxo Jr., he saw a new creative medium. Decades later, an AI-generated animated scene gave him the same feeling. Katzenberg looks back at the resistance Pixar faced inside Hollywood, including the fight to get Toy Story made, and argues that today’s backlash",
+      "tags": [
+        "硅谷创投",
+        "技术趋势"
+      ],
+      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract ly7cXmnB1-Y",
+      "is_new_to_radar": false,
+      "seen_count": 2
+    },
+    {
+      "id": "592e6aaa90ac5f",
+      "video_id": "",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "source": "Latent Space (AINews & Essays)",
+      "url": "https://latent.space/p/time-travel/",
+      "published_at": "2026-12-08T23:00:00+08:00",
+      "published_cst": "2026-12-08 23:00 CST",
+      "age_hours": 25.4,
+      "tier": "A",
+      "medium": "essay_newsletter",
+      "clock": "24h_pulse",
+      "vip_hit": false,
+      "matched_thinkers": [],
+      "recommended_structures": [],
+      "snippet": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "tags": [
+        "AI工程日报",
+        "Agent生态"
+      ],
+      "transcript_cmd": "",
+      "is_new_to_radar": false,
+      "seen_count": 2
     },
     {
       "id": "3bc8a8bfecf388",
@@ -335,7 +617,7 @@
       "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
       "published_at": "2026-12-08T12:26:52+08:00",
       "published_cst": "2026-12-08 12:26 CST",
-      "age_hours": 9.2,
+      "age_hours": 36.0,
       "tier": "A",
       "medium": "essay_newsletter",
       "clock": "24h_pulse",
@@ -349,24 +631,24 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 2
+      "seen_count": 4
     },
     {
-      "id": "4557ed6f2d5e84",
+      "id": "7ffb7c8c48dfd4",
       "video_id": "",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "title": "datasette 0.65.7",
       "source": "Simon Willison Weblog",
-      "url": "https://simonwillison.net/2026/Dec/7/llm/",
-      "published_at": "2026-12-08T07:57:32+08:00",
-      "published_cst": "2026-12-08 07:57 CST",
-      "age_hours": 13.7,
+      "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+      "published_at": "2026-12-08T11:34:43+08:00",
+      "published_cst": "2026-12-08 11:34 CST",
+      "age_hours": 36.8,
       "tier": "A",
       "medium": "essay_newsletter",
       "clock": "24h_pulse",
       "vip_hit": false,
       "matched_thinkers": [],
       "recommended_structures": [],
-      "snippet": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land i",
+      "snippet": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
       "tags": [
         "LLM工具实战",
         "独立开发者"
@@ -383,7 +665,7 @@
       "url": "https://latent.space/p/multiply/",
       "published_at": "2026-12-08T06:44:03+08:00",
       "published_cst": "2026-12-08 06:44 CST",
-      "age_hours": 14.9,
+      "age_hours": 41.7,
       "tier": "A",
       "medium": "essay_newsletter",
       "clock": "24h_pulse",
@@ -397,7 +679,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 2
+      "seen_count": 4
     },
     {
       "id": "145ab014d41151",
@@ -407,7 +689,7 @@
       "url": "https://www.interconnects.ai/p/rsis-human-factors",
       "published_at": "2026-12-08T06:01:39+08:00",
       "published_cst": "2026-12-08 06:01 CST",
-      "age_hours": 15.6,
+      "age_hours": 42.4,
       "tier": "A",
       "medium": "essay_newsletter",
       "clock": "7d_speech_radar",
@@ -421,31 +703,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 2
-    },
-    {
-      "id": "15dc7360f54782",
-      "video_id": "",
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "source": "Simon Willison Weblog",
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "published_at": "2026-12-08T05:46:56+08:00",
-      "published_cst": "2026-12-08 05:46 CST",
-      "age_hours": 15.9,
-      "tier": "A",
-      "medium": "essay_newsletter",
-      "clock": "24h_pulse",
-      "vip_hit": false,
-      "matched_thinkers": [],
-      "recommended_structures": [],
-      "snippet": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new m",
-      "tags": [
-        "LLM工具实战",
-        "独立开发者"
-      ],
-      "transcript_cmd": "",
-      "is_new_to_radar": false,
-      "seen_count": 2
+      "seen_count": 4
     },
     {
       "id": "yt:qzcpdqdxeKo",
@@ -455,7 +713,7 @@
       "url": "https://www.youtube.com/watch?v=qzcpdqdxeKo",
       "published_at": "2026-12-08T01:00:24+08:00",
       "published_cst": "2026-12-08 01:00 CST",
-      "age_hours": 20.6,
+      "age_hours": 47.4,
       "tier": "A",
       "medium": "video_speech",
       "is_short": false,
@@ -469,7 +727,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract qzcpdqdxeKo",
       "is_new_to_radar": false,
-      "seen_count": 2
+      "seen_count": 4
     },
     {
       "id": "ea2356b2c4f112",
@@ -479,7 +737,7 @@
       "url": "https://www.exponentialview.co/p/monday-data-7-dec-2026",
       "published_at": "2026-12-07T23:40:04+08:00",
       "published_cst": "2026-12-07 23:40 CST",
-      "age_hours": 22.0,
+      "age_hours": 48.7,
       "tier": "A",
       "medium": "essay_newsletter",
       "clock": "7d_speech_radar",
@@ -493,7 +751,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 2
+      "seen_count": 4
     },
     {
       "id": "yt:JPt21ArQ8Ec",
@@ -503,7 +761,7 @@
       "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
       "published_at": "2026-12-07T23:00:29+08:00",
       "published_cst": "2026-12-07 23:00 CST",
-      "age_hours": 22.6,
+      "age_hours": 49.4,
       "tier": "A",
       "medium": "video_speech",
       "is_short": false,
@@ -517,31 +775,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract JPt21ArQ8Ec",
       "is_new_to_radar": false,
-      "seen_count": 2
-    },
-    {
-      "id": "2229ac6d45c4e2",
-      "video_id": "",
-      "title": "datasette-llm 0.3a0",
-      "source": "Simon Willison Weblog",
-      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-      "published_at": "2026-12-07T15:03:41+08:00",
-      "published_cst": "2026-12-07 15:03 CST",
-      "age_hours": 30.6,
-      "tier": "A",
-      "medium": "essay_newsletter",
-      "clock": "24h_pulse",
-      "vip_hit": false,
-      "matched_thinkers": [],
-      "recommended_structures": [],
-      "snippet": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history",
-      "tags": [
-        "LLM工具实战",
-        "独立开发者"
-      ],
-      "transcript_cmd": "",
-      "is_new_to_radar": false,
-      "seen_count": 2
+      "seen_count": 4
     },
     {
       "id": "yt:1F9aMrQKhA0",
@@ -551,7 +785,7 @@
       "url": "https://www.youtube.com/watch?v=1F9aMrQKhA0",
       "published_at": "2026-12-07T14:15:39+08:00",
       "published_cst": "2026-12-07 14:15 CST",
-      "age_hours": 31.4,
+      "age_hours": 58.2,
       "tier": "A",
       "medium": "video_speech",
       "is_short": false,
@@ -565,31 +799,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract 1F9aMrQKhA0",
       "is_new_to_radar": false,
-      "seen_count": 4
-    },
-    {
-      "id": "7426f265bf8636",
-      "video_id": "",
-      "title": "LLM UI Smells & How to Avoid Them",
-      "source": "Simon Willison Weblog",
-      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "published_at": "2026-12-07T13:33:18+08:00",
-      "published_cst": "2026-12-07 13:33 CST",
-      "age_hours": 32.1,
-      "tier": "A",
-      "medium": "essay_newsletter",
-      "clock": "24h_pulse",
-      "vip_hit": false,
-      "matched_thinkers": [],
-      "recommended_structures": [],
-      "snippet": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Tayl",
-      "tags": [
-        "LLM工具实战",
-        "独立开发者"
-      ],
-      "transcript_cmd": "",
-      "is_new_to_radar": false,
-      "seen_count": 4
+      "seen_count": 6
     },
     {
       "id": "8c453a4e439a87",
@@ -599,7 +809,7 @@
       "url": "https://latent.space/p/aisys/",
       "published_at": "2026-12-07T05:52:58+08:00",
       "published_cst": "2026-12-07 05:52 CST",
-      "age_hours": 39.8,
+      "age_hours": 66.5,
       "tier": "A",
       "medium": "essay_newsletter",
       "clock": "24h_pulse",
@@ -613,31 +823,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 4
-    },
-    {
-      "id": "b846de15568a8e",
-      "video_id": "",
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "source": "Simon Willison Weblog",
-      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-      "published_at": "2026-12-07T05:40:29+08:00",
-      "published_cst": "2026-12-07 05:40 CST",
-      "age_hours": 40.0,
-      "tier": "A",
-      "medium": "essay_newsletter",
-      "clock": "24h_pulse",
-      "vip_hit": false,
-      "matched_thinkers": [],
-      "recommended_structures": [],
-      "snippet": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use D",
-      "tags": [
-        "LLM工具实战",
-        "独立开发者"
-      ],
-      "transcript_cmd": "",
-      "is_new_to_radar": false,
-      "seen_count": 4
+      "seen_count": 6
     },
     {
       "id": "d01d60fb4951e6",
@@ -647,7 +833,7 @@
       "url": "https://www.noahpinion.blog/p/a-requiem-for-bitcoin",
       "published_at": "2026-12-07T02:52:35+08:00",
       "published_cst": "2026-12-07 02:52 CST",
-      "age_hours": 42.8,
+      "age_hours": 69.5,
       "tier": "A",
       "medium": "essay_newsletter",
       "clock": "7d_speech_radar",
@@ -661,7 +847,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 4
+      "seen_count": 6
     },
     {
       "id": "yt:gsHOvTvSJ_0",
@@ -671,7 +857,7 @@
       "url": "https://www.youtube.com/watch?v=gsHOvTvSJ_0",
       "published_at": "2026-12-07T00:00:32+08:00",
       "published_cst": "2026-12-07 00:00 CST",
-      "age_hours": 45.6,
+      "age_hours": 72.4,
       "tier": "A",
       "medium": "video_speech",
       "is_short": false,
@@ -685,7 +871,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract gsHOvTvSJ_0",
       "is_new_to_radar": false,
-      "seen_count": 4
+      "seen_count": 6
     },
     {
       "id": "7716dfbbf83683",
@@ -695,7 +881,7 @@
       "url": "https://www.exponentialview.co/p/ev-613",
       "published_at": "2026-12-06T17:55:01+08:00",
       "published_cst": "2026-12-06 17:55 CST",
-      "age_hours": 51.7,
+      "age_hours": 78.5,
       "tier": "A",
       "medium": "essay_newsletter",
       "clock": "7d_speech_radar",
@@ -709,55 +895,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 6
-    },
-    {
-      "id": "9ae8bc383f3d1f",
-      "video_id": "",
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "source": "Latent Space (AINews & Essays)",
-      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-      "published_at": "2026-12-06T13:37:01+08:00",
-      "published_cst": "2026-12-06 13:37 CST",
-      "age_hours": 56.0,
-      "tier": "A",
-      "medium": "essay_newsletter",
-      "clock": "24h_pulse",
-      "vip_hit": false,
-      "matched_thinkers": [],
-      "recommended_structures": [],
-      "snippet": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
-      "tags": [
-        "AI工程日报",
-        "Agent生态"
-      ],
-      "transcript_cmd": "",
-      "is_new_to_radar": false,
-      "seen_count": 4
-    },
-    {
-      "id": "d9d8bf2098d757",
-      "video_id": "",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "source": "Simon Willison Weblog",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "published_at": "2026-12-06T07:57:34+08:00",
-      "published_cst": "2026-12-06 07:57 CST",
-      "age_hours": 61.7,
-      "tier": "A",
-      "medium": "essay_newsletter",
-      "clock": "24h_pulse",
-      "vip_hit": false,
-      "matched_thinkers": [],
-      "recommended_structures": [],
-      "snippet": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts ",
-      "tags": [
-        "LLM工具实战",
-        "独立开发者"
-      ],
-      "transcript_cmd": "",
-      "is_new_to_radar": false,
-      "seen_count": 6
+      "seen_count": 8
     },
     {
       "id": "yt:EzWNQ8Q9QKQ",
@@ -767,7 +905,7 @@
       "url": "https://www.youtube.com/watch?v=EzWNQ8Q9QKQ",
       "published_at": "2026-12-06T00:00:39+08:00",
       "published_cst": "2026-12-06 00:00 CST",
-      "age_hours": 69.6,
+      "age_hours": 96.4,
       "tier": "A",
       "medium": "video_speech",
       "is_short": false,
@@ -781,31 +919,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract EzWNQ8Q9QKQ",
       "is_new_to_radar": false,
-      "seen_count": 6
-    },
-    {
-      "id": "yt:z7-7I5ZFfYI",
-      "video_id": "z7-7I5ZFfYI",
-      "title": "The Next Revolution in Clean Energy | Jennifer Granholm, Ryan Panchadsaram | TED",
-      "source": "YouTube · TED Talks",
-      "url": "https://www.youtube.com/watch?v=z7-7I5ZFfYI",
-      "published_at": "2026-12-06T00:00:26+08:00",
-      "published_cst": "2026-12-06 00:00 CST",
-      "age_hours": 69.6,
-      "tier": "A",
-      "medium": "video_speech",
-      "is_short": false,
-      "vip_hit": false,
-      "matched_thinkers": [],
-      "recommended_structures": [],
-      "snippet": "Jennifer Granholm steered Michigan through the auto industry's near-collapse and later ran the US Department of Energy during the largest clean energy investment in the country's history. In conversation with climate investor Ryan Panchadsaram, she explains why the next chapter of clean energy is al",
-      "tags": [
-        "TED演讲",
-        "前沿观念"
-      ],
-      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract z7-7I5ZFfYI",
-      "is_new_to_radar": false,
-      "seen_count": 6
+      "seen_count": 8
     },
     {
       "id": "yt:gcRK-asE0B0",
@@ -815,7 +929,7 @@
       "url": "https://www.youtube.com/watch?v=gcRK-asE0B0",
       "published_at": "2026-12-05T23:00:05+08:00",
       "published_cst": "2026-12-05 23:00 CST",
-      "age_hours": 70.6,
+      "age_hours": 97.4,
       "tier": "A",
       "medium": "video_speech",
       "is_short": false,
@@ -829,31 +943,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract gcRK-asE0B0",
       "is_new_to_radar": false,
-      "seen_count": 6
-    },
-    {
-      "id": "03c7a01d28dd1c",
-      "video_id": "",
-      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-      "source": "Latent Space (AINews & Essays)",
-      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-      "published_at": "2026-12-05T10:53:58+08:00",
-      "published_cst": "2026-12-05 10:53 CST",
-      "age_hours": 82.7,
-      "tier": "A",
-      "medium": "essay_newsletter",
-      "clock": "24h_pulse",
-      "vip_hit": false,
-      "matched_thinkers": [],
-      "recommended_structures": [],
-      "snippet": "December 4, 2026 — Is this loss?",
-      "tags": [
-        "AI工程日报",
-        "Agent生态"
-      ],
-      "transcript_cmd": "",
-      "is_new_to_radar": false,
-      "seen_count": 6
+      "seen_count": 8
     },
     {
       "id": "yt:JxMjFeuXS3w",
@@ -863,7 +953,7 @@
       "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w",
       "published_at": "2026-12-05T08:38:03+08:00",
       "published_cst": "2026-12-05 08:38 CST",
-      "age_hours": 85.0,
+      "age_hours": 111.8,
       "tier": "A",
       "medium": "video_speech",
       "is_short": false,
@@ -877,55 +967,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract JxMjFeuXS3w",
       "is_new_to_radar": false,
-      "seen_count": 6
-    },
-    {
-      "id": "eee1347c3f33be",
-      "video_id": "",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "source": "Latent Space (AINews & Essays)",
-      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-      "published_at": "2026-12-05T03:48:56+08:00",
-      "published_cst": "2026-12-05 03:48 CST",
-      "age_hours": 89.8,
-      "tier": "A",
-      "medium": "essay_newsletter",
-      "clock": "24h_pulse",
-      "vip_hit": false,
-      "matched_thinkers": [],
-      "recommended_structures": [],
-      "snippet": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-      "tags": [
-        "AI工程日报",
-        "Agent生态"
-      ],
-      "transcript_cmd": "",
-      "is_new_to_radar": false,
-      "seen_count": 6
-    },
-    {
-      "id": "yt:8Pew9gcL58c",
-      "video_id": "8Pew9gcL58c",
-      "title": "A Letter to the End of Time | Lau Noah | TED",
-      "source": "YouTube · TED Talks",
-      "url": "https://www.youtube.com/watch?v=8Pew9gcL58c",
-      "published_at": "2026-12-05T00:00:32+08:00",
-      "published_cst": "2026-12-05 00:00 CST",
-      "age_hours": 93.6,
-      "tier": "A",
-      "medium": "video_speech",
-      "is_short": false,
-      "vip_hit": false,
-      "matched_thinkers": [],
-      "recommended_structures": [],
-      "snippet": "Composer Lau Noah has a wish for you: someday you'll look back on your life and feel at peace. In a soulful performance that's part concert, part story hour, she weaves together songs and short fables that celebrate love, friendship and the natural world. (Recorded at TED2026 on April 16, 2026) Join",
-      "tags": [
-        "TED演讲",
-        "前沿观念"
-      ],
-      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract 8Pew9gcL58c",
-      "is_new_to_radar": false,
-      "seen_count": 7
+      "seen_count": 8
     },
     {
       "id": "yt:vbLFDuAKZE0",
@@ -935,7 +977,7 @@
       "url": "https://www.youtube.com/watch?v=vbLFDuAKZE0",
       "published_at": "2026-12-04T23:30:02+08:00",
       "published_cst": "2026-12-04 23:30 CST",
-      "age_hours": 94.1,
+      "age_hours": 120.9,
       "tier": "A",
       "medium": "video_speech",
       "is_short": false,
@@ -949,7 +991,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract vbLFDuAKZE0",
       "is_new_to_radar": false,
-      "seen_count": 7
+      "seen_count": 9
     },
     {
       "id": "yt:O2NZbIlHUB4",
@@ -959,7 +1001,7 @@
       "url": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
       "published_at": "2026-12-04T23:00:29+08:00",
       "published_cst": "2026-12-04 23:00 CST",
-      "age_hours": 94.6,
+      "age_hours": 121.4,
       "tier": "A",
       "medium": "video_speech",
       "is_short": false,
@@ -973,7 +1015,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract O2NZbIlHUB4",
       "is_new_to_radar": false,
-      "seen_count": 7
+      "seen_count": 9
     },
     {
       "id": "pod:1000754855867",
@@ -983,7 +1025,7 @@
       "url": "https://podcasts.apple.com/us/podcast/scott-galloway-how-tackling-the-crisis-of/id1504682164?i=1000754855867&uo=4",
       "published_at": "2026-12-04T18:46:00+08:00",
       "published_cst": "2026-12-04 18:46 CST",
-      "age_hours": 98.9,
+      "age_hours": 125.6,
       "tier": "A",
       "medium": "podcast_dialogue",
       "vip_hit": false,
@@ -996,7 +1038,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 7
+      "seen_count": 9
     },
     {
       "id": "90f91f313149c0",
@@ -1006,7 +1048,7 @@
       "url": "https://www.noahpinion.blog/p/ai-biosecurity-what-can-we-do",
       "published_at": "2026-12-04T16:01:56+08:00",
       "published_cst": "2026-12-04 16:01 CST",
-      "age_hours": 101.6,
+      "age_hours": 128.4,
       "tier": "A",
       "medium": "essay_newsletter",
       "clock": "7d_speech_radar",
@@ -1020,31 +1062,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 7
-    },
-    {
-      "id": "yt:oHj_Bss8ipc",
-      "video_id": "oHj_Bss8ipc",
-      "title": "5 Ideas for Better Government in the US | Jeff Maurer | TED",
-      "source": "YouTube · TED Talks",
-      "url": "https://www.youtube.com/watch?v=oHj_Bss8ipc",
-      "published_at": "2026-12-04T00:00:21+08:00",
-      "published_cst": "2026-12-04 00:00 CST",
-      "age_hours": 117.6,
-      "tier": "A",
-      "medium": "video_speech",
-      "is_short": false,
-      "vip_hit": false,
-      "matched_thinkers": [],
-      "recommended_structures": [],
-      "snippet": "Should the US Constitution protect your DNA? Your voice? Your data? Entrepreneur Jeff Maurer spent his youth fighting fires alongside World War II veterans, and he thinks the spirit that united them can power America's next 250 years. He proposes five new amendments to the US Constitution — from pro",
-      "tags": [
-        "TED演讲",
-        "前沿观念"
-      ],
-      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract oHj_Bss8ipc",
-      "is_new_to_radar": false,
-      "seen_count": 7
+      "seen_count": 9
     },
     {
       "id": "yt:2q3hhDDmgpQ",
@@ -1054,7 +1072,7 @@
       "url": "https://www.youtube.com/watch?v=2q3hhDDmgpQ",
       "published_at": "2026-12-03T23:30:01+08:00",
       "published_cst": "2026-12-03 23:30 CST",
-      "age_hours": 118.1,
+      "age_hours": 144.9,
       "tier": "A",
       "medium": "video_speech",
       "is_short": false,
@@ -1068,7 +1086,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract 2q3hhDDmgpQ",
       "is_new_to_radar": false,
-      "seen_count": 7
+      "seen_count": 9
     },
     {
       "id": "yt:ml0IsJkoBsw",
@@ -1078,7 +1096,7 @@
       "url": "https://www.youtube.com/watch?v=ml0IsJkoBsw",
       "published_at": "2026-12-03T19:00:33+08:00",
       "published_cst": "2026-12-03 19:00 CST",
-      "age_hours": 122.6,
+      "age_hours": 149.4,
       "tier": "A",
       "medium": "video_speech",
       "is_short": false,
@@ -1092,7 +1110,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract ml0IsJkoBsw",
       "is_new_to_radar": false,
-      "seen_count": 9
+      "seen_count": 11
     },
     {
       "id": "054ead4ce6c4cc",
@@ -1102,7 +1120,7 @@
       "url": "https://www.noahpinion.blog/p/democrats-must-reject-degrowth",
       "published_at": "2026-12-03T17:03:47+08:00",
       "published_cst": "2026-12-03 17:03 CST",
-      "age_hours": 124.6,
+      "age_hours": 151.4,
       "tier": "A",
       "medium": "essay_newsletter",
       "clock": "7d_speech_radar",
@@ -1116,7 +1134,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 9
+      "seen_count": 11
     },
     {
       "id": "f1dc1da3a8e80e",
@@ -1126,7 +1144,7 @@
       "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
       "published_at": "2026-12-03T03:56:47+08:00",
       "published_cst": "2026-12-03 03:56 CST",
-      "age_hours": 137.7,
+      "age_hours": 164.5,
       "tier": "A",
       "medium": "essay_newsletter",
       "clock": "7d_speech_radar",
@@ -1140,7 +1158,7 @@
       ],
       "transcript_cmd": "",
       "is_new_to_radar": false,
-      "seen_count": 9
+      "seen_count": 11
     },
     {
       "id": "yt:78uR65ljtUU",
@@ -1150,7 +1168,7 @@
       "url": "https://www.youtube.com/watch?v=78uR65ljtUU",
       "published_at": "2026-12-03T01:45:54+08:00",
       "published_cst": "2026-12-03 01:45 CST",
-      "age_hours": 139.9,
+      "age_hours": 166.7,
       "tier": "A",
       "medium": "video_speech",
       "is_short": false,
@@ -1164,55 +1182,39 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract 78uR65ljtUU",
       "is_new_to_radar": false,
-      "seen_count": 11
+      "seen_count": 13
     },
     {
-      "id": "25127c5e29135e",
-      "video_id": "",
-      "title": "🗞️ The Substack bears are wrong",
-      "source": "Exponential View (Azeem Azhar)",
-      "url": "https://www.exponentialview.co/p/the-substack-bears-are-wrong",
-      "published_at": "2026-12-02T03:53:54+08:00",
-      "published_cst": "2026-12-02 03:53 CST",
-      "age_hours": 161.7,
-      "tier": "A",
-      "medium": "essay_newsletter",
-      "clock": "7d_speech_radar",
-      "vip_hit": false,
-      "matched_thinkers": [],
-      "recommended_structures": [],
-      "snippet": "Business isn’t easy.... but then again it isn’t meant to be.",
-      "tags": [
-        "技术经济周期",
-        "算力资本分析"
+      "id": "yt:pCSatdX5OrE",
+      "video_id": "pCSatdX5OrE",
+      "title": "[Short] The danger of super delusional AI | Yuval Noah Harari",
+      "source": "YouTube · Yuval Noah Harari Official",
+      "url": "https://www.youtube.com/shorts/pCSatdX5OrE",
+      "published_at": "2026-12-08T23:59:43+08:00",
+      "published_cst": "2026-12-08 23:59 CST",
+      "age_hours": 24.4,
+      "tier": "S",
+      "medium": "video_short",
+      "is_short": true,
+      "vip_hit": true,
+      "matched_thinkers": [
+        "Yuval Noah Harari（尤瓦尔·赫拉利）"
       ],
-      "transcript_cmd": "",
-      "is_new_to_radar": false,
-      "seen_count": 11
-    },
-    {
-      "id": "yt:5SLCzk56hb8",
-      "video_id": "5SLCzk56hb8",
-      "title": "How Spawn Uses Claude to Build Games and Run the Company",
-      "source": "YouTube · a16z",
-      "url": "https://www.youtube.com/watch?v=5SLCzk56hb8",
-      "published_at": "2026-12-01T23:30:03+08:00",
-      "published_cst": "2026-12-01 23:30 CST",
-      "age_hours": 166.1,
-      "tier": "A",
-      "medium": "video_speech",
-      "is_short": false,
-      "vip_hit": false,
-      "matched_thinkers": [],
-      "recommended_structures": [],
-      "snippet": "What if making a game became part of playing it? a16z’s Anish Acharya and Josh Elman sit down with Spawn founder Jacob Sansbury and build a multiplayer game live, changing its world, rules, and mechanics simply by talking to an AI agent. Jacob explains how Spawn collapses the gap between building an",
-      "tags": [
-        "硅谷创投",
-        "技术趋势"
+      "recommended_structures": [
+        "D3 ATOM（概念重定义）",
+        "D1 PRISM（机制推演）",
+        "T2 TIDE（历史周期对照）"
       ],
-      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract 5SLCzk56hb8",
+      "snippet": "Humanity's unique intelligence comes with unique delusions. We should keep this in mind when facing the rise of artificial intelligence. #YuvalNoahHarari #AI #Disinformation #Intelligence #Wisdom",
+      "tags": [
+        "名人演讲",
+        "文明与制度",
+        "赫拉利",
+        "VIP名人命中"
+      ],
+      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract pCSatdX5OrE",
       "is_new_to_radar": false,
-      "seen_count": 11
+      "seen_count": 2
     },
     {
       "id": "yt:J-7RGZzkSR0",
@@ -1222,7 +1224,7 @@
       "url": "https://www.youtube.com/shorts/J-7RGZzkSR0",
       "published_at": "2026-12-05T00:32:18+08:00",
       "published_cst": "2026-12-05 00:32 CST",
-      "age_hours": 93.1,
+      "age_hours": 119.9,
       "tier": "S",
       "medium": "video_short",
       "is_short": true,
@@ -1244,7 +1246,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract J-7RGZzkSR0",
       "is_new_to_radar": false,
-      "seen_count": 7
+      "seen_count": 9
     },
     {
       "id": "yt:WAzyqOJUxoI",
@@ -1254,7 +1256,7 @@
       "url": "https://www.youtube.com/shorts/WAzyqOJUxoI",
       "published_at": "2026-12-03T22:56:08+08:00",
       "published_cst": "2026-12-03 22:56 CST",
-      "age_hours": 118.7,
+      "age_hours": 145.5,
       "tier": "S",
       "medium": "video_short",
       "is_short": true,
@@ -1276,71 +1278,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract WAzyqOJUxoI",
       "is_new_to_radar": false,
-      "seen_count": 7
-    },
-    {
-      "id": "yt:VQ711moiA2s",
-      "video_id": "VQ711moiA2s",
-      "title": "[Short] The invisible system controlling humanity | Yuval Noah Harari",
-      "source": "YouTube · Yuval Noah Harari Official",
-      "url": "https://www.youtube.com/shorts/VQ711moiA2s",
-      "published_at": "2026-12-01T23:48:16+08:00",
-      "published_cst": "2026-12-01 23:48 CST",
-      "age_hours": 165.8,
-      "tier": "S",
-      "medium": "video_short",
-      "is_short": true,
-      "vip_hit": true,
-      "matched_thinkers": [
-        "Yuval Noah Harari（尤瓦尔·赫拉利）"
-      ],
-      "recommended_structures": [
-        "D3 ATOM（概念重定义）",
-        "D1 PRISM（机制推演）",
-        "T2 TIDE（历史周期对照）"
-      ],
-      "snippet": "\"We are the cows of the future... Just as cows can't understand the financial system that controls their lives today, we will not be able to understand the AI financial system that will control our lives in 10 or 20 years.\" From the interview with Daniel Stach for ‪@vedaCT24. Watch the whole convers",
-      "tags": [
-        "名人演讲",
-        "文明与制度",
-        "赫拉利",
-        "VIP名人命中"
-      ],
-      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract VQ711moiA2s",
-      "is_new_to_radar": false,
-      "seen_count": 11
-    },
-    {
-      "id": "yt:kGkGTbtmc-I",
-      "video_id": "kGkGTbtmc-I",
-      "title": "[Short] RAY DALIO ON GIVING TUESDAY",
-      "source": "YouTube · Principles by Ray Dalio",
-      "url": "https://www.youtube.com/shorts/kGkGTbtmc-I",
-      "published_at": "2026-12-01T23:09:17+08:00",
-      "published_cst": "2026-12-01 23:09 CST",
-      "age_hours": 166.5,
-      "tier": "S",
-      "medium": "video_short",
-      "is_short": true,
-      "vip_hit": true,
-      "matched_thinkers": [
-        "Ray Dalio（瑞·达利欧 / 桥水创始人）"
-      ],
-      "recommended_structures": [
-        "T2 TIDE（历史周期结构差异）",
-        "D2 ROOT（纵挖锁链）",
-        "S1 DECIDE（决策框架）"
-      ],
-      "snippet": "This year, I’d encourage you to consider a unique kind of holiday gift — a donation your friends and family can give to the charity of their choice. This kind of gift is far more meaningful, and it's simple. Anyone can do it. If you’re interested, check out organizations like TisBest and DonorsChose",
-      "tags": [
-        "名人演讲",
-        "宏观债务周期",
-        "达利欧",
-        "VIP名人命中"
-      ],
-      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract kGkGTbtmc-I",
-      "is_new_to_radar": false,
-      "seen_count": 13
+      "seen_count": 9
     },
     {
       "id": "yt:L3HA-SeP1wo",
@@ -1350,7 +1288,7 @@
       "url": "https://www.youtube.com/shorts/L3HA-SeP1wo",
       "published_at": "2026-12-08T04:03:14+08:00",
       "published_cst": "2026-12-08 04:03 CST",
-      "age_hours": 17.6,
+      "age_hours": 44.4,
       "tier": "A",
       "medium": "video_short",
       "is_short": true,
@@ -1370,7 +1308,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract L3HA-SeP1wo",
       "is_new_to_radar": false,
-      "seen_count": 2
+      "seen_count": 4
     },
     {
       "id": "yt:My0x4AyITVk",
@@ -1380,7 +1318,7 @@
       "url": "https://www.youtube.com/shorts/My0x4AyITVk",
       "published_at": "2026-12-07T23:20:06+08:00",
       "published_cst": "2026-12-07 23:20 CST",
-      "age_hours": 22.3,
+      "age_hours": 49.1,
       "tier": "A",
       "medium": "video_short",
       "is_short": true,
@@ -1400,38 +1338,7 @@
       ],
       "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract My0x4AyITVk",
       "is_new_to_radar": false,
-      "seen_count": 2
-    },
-    {
-      "id": "yt:7t-cUDouVkw",
-      "video_id": "7t-cUDouVkw",
-      "title": "[Short] Paul Graham: Startups Are in the Perfect Position",
-      "source": "YouTube · Y Combinator",
-      "url": "https://www.youtube.com/shorts/7t-cUDouVkw",
-      "published_at": "2026-12-02T02:36:01+08:00",
-      "published_cst": "2026-12-02 02:36 CST",
-      "age_hours": 163.0,
-      "tier": "A",
-      "medium": "video_short",
-      "is_short": true,
-      "vip_hit": true,
-      "matched_thinkers": [
-        "Naval Ravikant / Paul Graham / Dan Koe / Ethan Mollick"
-      ],
-      "recommended_structures": [
-        "S0 LADDER",
-        "P1 MYTH",
-        "D3 ATOM"
-      ],
-      "snippet": "\"Startups are in the perfect position. They've got nothing to lose. They're these little mosquitoes whizzing around instead of giant elephants lumbering.\" PG's advice for founders building through the AI shift: \"It still works to just think about something you wish existed and just go ahead and make",
-      "tags": [
-        "创业风向",
-        "AI应用落地",
-        "VIP名人命中"
-      ],
-      "transcript_cmd": "python3 skills/hotspot-research/scripts/speech_radar.py extract 7t-cUDouVkw",
-      "is_new_to_radar": false,
-      "seen_count": 11
+      "seen_count": 4
     }
   ]
 }
