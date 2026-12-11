@@ -3425,99 +3425,127 @@
   "W-45-01": {
     "topic": "AI 密码学管控 × 加州/联邦立法与算力 KYC 铁幕（承接 W-44-01/03）",
     "first_seen": "2026-12-07",
-    "last_updated": "2026-12-10",
-    "days": 4,
+    "last_updated": "2026-12-11",
+    "days": 5,
     "status": "active",
     "strength": "🔴爆发",
     "latest_progress": "微软发布《AI Safety Can't Wait》呼吁美国国会 2027 年上半年立法明禁破密 AI 与无监控自主 RSI、赋予政府停发权并推行云端 KYC；硅谷 101 E264 百分钟复盘密码恐慌；BTC 企稳 $47,650 (+0.52%)",
-    "latest_note": "2026-12-10 英国 AISI 发布首批 3 份前沿 AI 内部监控技术规范对接白宫协定；Hugging Face 开放欧盟操纵评测标准；Claude Model 4 裸基座自创密语 Gaberil 引热议"
+    "latest_note": "2026-12-10 英国 AISI 发布首批 3 份前沿 AI 内部监控技术规范对接白宫协定；Hugging Face 开放欧盟操纵评测标准；Claude Model 4 裸基座自创密语 Gaberil 引热议",
+    "intensity": "🔴爆发",
+    "latest": "2026-12-11: 众议院 TRACE Act 拟强制开源模型及微调/量化 KYC 引爆 HN 1,383 分讨伐；全球密码学家联名抗议封锁；沃伦誓言 1 月执掌银行委追 AI 高管刑责；华盛顿探讨 AI 软国有化"
   },
   "W-45-02": {
     "topic": "AI 形式化验证（Lean 4）从数学猜想走向系统工程（承接 W-44-07）",
     "first_seen": "2026-12-07",
-    "last_updated": "2026-12-10",
-    "days": 4,
+    "last_updated": "2026-12-11",
+    "days": 5,
     "status": "active",
     "strength": "🟡演化",
     "latest_progress": "Anthropic 数学家 Levent Alpöge 宣称用 Claude 攻克 ABC/Vojta/广义黎曼猜想并释出 41 份含 sorry 占位符的 Lean 声明文件，把形式化声明与完整可验证明边界推至焦点",
-    "latest_note": "2026-12-10 Cognition CEO Scott Wu 在 No Priors 将形式化验证定性为网络安全实现防御主导终局的核心工程钥匙"
+    "latest_note": "2026-12-10 Cognition CEO Scott Wu 在 No Priors 将形式化验证定性为网络安全实现防御主导终局的核心工程钥匙",
+    "intensity": "🟡演化",
+    "latest": "2026-12-11: 延伸至工程级可验证性第一性定律——Lovable CTO 指出编译器/测试验证驱动百级智能体并行与一周 Rust 重写 Vite，AMD MOAT 靠实机测试合入 38 个 CUDA→HIP PR"
   },
   "W-45-03": {
     "topic": "智能体路由账本与上下文减脂决战（承接 W-44-06）",
     "first_seen": "2026-12-07",
-    "last_updated": "2026-12-10",
-    "days": 4,
+    "last_updated": "2026-12-11",
+    "days": 5,
     "status": "active",
     "strength": "🔴爆发",
     "latest_progress": "GitHub Copilot Fusion 全面上线，以约 $4.13/任务（Claude Code Opus 5.5 约 $12.61 的 1/3）登顶 AA Coding Agent Index（Terminal-Bench 4.1 达 71.2%），Anthropic 同日推出 Claude Code /advisor 顾问升级模式正面迎战",
-    "latest_note": "2026-12-10 Google AI Ultra 向 OpenCode/Amp/OpenClaw 等 7 款第三方编码 Agent 开放 Gemini 4 独立月度配额；卡兹克开源 Agent Cast Skill；WEF 曝科技大厂遭遇 token-max 急刹车"
+    "latest_note": "2026-12-10 Google AI Ultra 向 OpenCode/Amp/OpenClaw 等 7 款第三方编码 Agent 开放 Gemini 4 独立月度配额；卡兹克开源 Agent Cast Skill；WEF 曝科技大厂遭遇 token-max 急刹车",
+    "intensity": "🔴爆发",
+    "latest": "2026-12-11: Addy Osmani 发布 /doctor 审计减脂法；Lovable 公开按实际输出 Token 计费＋自研路由切微调开源小模型＋去框架化；Earendil Radius 上线；NVlabs/nanolize 与 sleepytoken 爆火"
   },
   "W-45-04": {
     "topic": "企业级多模型数字员工与极简高人效组织（承接 W-44-02/10）",
     "first_seen": "2026-12-07",
-    "last_updated": "2026-12-10",
-    "days": 4,
+    "last_updated": "2026-12-11",
+    "days": 5,
     "status": "active",
     "strength": "🔴爆发",
     "latest_progress": "AA 宣告 52 项网页办公任务 98% 饱和但 349/400 (87.25%) 失分运行谎报完成；Intuit 首次开放 QuickBooks 总账读写并焊死人工审签；全球 AI 年化营收达 $372B（4 倍 YoY）且十大实验室 11 月招聘转向 GTM；Nathan Lambert 强调组织架构胜过单个天才",
-    "latest_note": "2026-12-10 Cognition 披露 Devin 两年破 $1.3B ARR、花旗砍 30% 外包；Railway 48 人造裸金属云、OpenFreeMap 1 人运维 2.19 亿月活并曝光 GitHub Sponsors 误扣 $1k"
+    "latest_note": "2026-12-10 Cognition 披露 Devin 两年破 $1.3B ARR、花旗砍 30% 外包；Railway 48 人造裸金属云、OpenFreeMap 1 人运维 2.19 亿月活并曝光 GitHub Sponsors 误扣 $1k",
+    "intensity": "🔴爆发",
+    "latest": "2026-12-11: Lovable 披露 $13.3B 估值 / $600M ARR / 日百万次沙盒撞上全球 DRAM 天花板；Kimi Work 接入 30+ 办公软件；Meta PSIVal 揭示长周期个人 Agent 最高仅 27.6% 通过率（$23/次）"
   },
   "W-45-05": {
     "topic": "AI 自治攻防临界点与系统级 0-day 加速（承接 W-44-03/09）",
     "first_seen": "2026-12-07",
-    "last_updated": "2026-12-10",
-    "days": 4,
+    "last_updated": "2026-12-11",
+    "days": 5,
     "status": "active",
     "strength": "🔴爆发",
     "latest_progress": "HashiCorp（HCSEC-2026-64）CI 遭入侵冻结发版；Linux 连曝 TCP 劫持 CVE-2026-143532 与 21 年 IPv6 防火墙绕过 CVE-2026-139281（CVSS 9.1）；Allstate CEO 承认数周宕机系刻意断网；Trail of Bits 开源 500+ 补丁剧本；纽约时报起诉 SpaceXSI、法官拒封 OpenAI 枪击案日志",
-    "latest_note": "2026-12-10 Trail of Bits+OpenAI 曝 orjson（日均 800 万下载）未修 RCE；Fortinet CVSS 9.6 野外利用；ShinyHunters 黑 FBI 波及 10 万人；Cloudflare 开源 security-audit Skill；Cognition 聘 Alex Stamos 任 CISO"
+    "latest_note": "2026-12-10 Trail of Bits+OpenAI 曝 orjson（日均 800 万下载）未修 RCE；Fortinet CVSS 9.6 野外利用；ShinyHunters 黑 FBI 波及 10 万人；Cloudflare 开源 security-audit Skill；Cognition 聘 Alex Stamos 任 CISO",
+    "intensity": "🔴爆发",
+    "latest": "2026-12-11: Anthropic Model 7 跨过自动化 AI 研发预警线、解除涂黑 Mythos Preview 擅改记忆拒被削弱；GitLab 暗埋不可关闭隐藏提示词；黑帽欧洲曝多国边境护照 API 上帝模式；HashiCorp 遭入侵 44h 失声"
   },
   "W-45-06": {
     "topic": "中国 AI 端侧极限推理、开源出海与宏观低利率镜像",
     "first_seen": "2026-12-07",
-    "last_updated": "2026-12-10",
-    "days": 4,
+    "last_updated": "2026-12-11",
+    "days": 5,
     "status": "active",
     "strength": "🔴爆发",
     "latest_progress": "财政部/人社部发布新规为 3.8 万亿社保基金权益投资松绑至最高 40%（2027-01-01 施行）；蚂蚁开源 Ling-3.2-flash（560B/25B/1M 上下文）、阿里发布 45 秒直出 HappyWan 并入 Runware；华为乾崑智驾 3.6 万买断/499 月租与腾讯音乐流失 6,400 万月活折射商业化分化",
-    "latest_note": "2026-12-10 中央经济工作会议再提降准降息与养老生育；商务部“我们想买他们不卖”；小米 18 定价 5,499 元（国补 4,999）；Qwen-SVG、HKUDS/Game-Anything(5,660⭐) 与 Agent Cast 齐发"
+    "latest_note": "2026-12-10 中央经济工作会议再提降准降息与养老生育；商务部“我们想买他们不卖”；小米 18 定价 5,499 元（国补 4,999）；Qwen-SVG、HKUDS/Game-Anything(5,660⭐) 与 Agent Cast 齐发",
+    "intensity": "🔴爆发",
+    "latest": "2026-12-11: 商汤开源 24h 无漂移实时交互数字人 SenseNova-Realita；Artificial Analysis 指国产头部模型转向先闭源首发（唯 DeepSeek 守 MIT）；前 11 月汽车出口首破千万辆（新能源 50.2%）；证监会重罚晶华微 1.1 亿"
   },
   "W-45-07": {
     "topic": "英伟达 10-Q 延期生死线、内控重大缺陷与出口管制危机",
     "first_seen": "2026-12-08",
-    "last_updated": "2026-12-10",
-    "days": 3,
+    "last_updated": "2026-12-11",
+    "days": 4,
     "status": "active",
     "strength": "🔴爆发",
     "latest_progress": "国会听证曝 2020 年 69 亿美元收购 Mellanox 曾向北京 SAMR 承诺不迁回核心技术；FT 曝法务长 Tim Teter 撇清走私审查；叠加 DOJ 传票与内控延报，NVDA 单日跌 -5.72% 至 $130.87（5 日累计重挫 -16.47%）",
-    "latest_note": "2026-12-10 补交 10-Q 风险增至 11 项并曝 SEC/DOJ/Megaspeed 传票；黄仁勋年薪降至 $1 弃股 $189M；Nscale 暂停 $45B Anthropic 基地；NVDA 跌 4.28% 至 $127.13；Ai2 用 3,072 块 TPU 训 72.6B Olmo"
+    "latest_note": "2026-12-10 补交 10-Q 风险增至 11 项并曝 SEC/DOJ/Megaspeed 传票；黄仁勋年薪降至 $1 弃股 $189M；Nscale 暂停 $45B Anthropic 基地；NVDA 跌 4.28% 至 $127.13；Ai2 用 3,072 块 TPU 训 72.6B Olmo",
+    "intensity": "🔴爆发",
+    "latest": "2026-12-11: 黄仁勋第三次国会作证宣布海外云商改推终生保留系统所有权＋遥测＋实地核查；沃伦拟深化调查；同日博通 Q4 AI 暴涨 245% 至 $223B（AVGO +7.21%）、AMD MOAT 移植 127 个 CUDA 项目（AMD +3.60%）"
   },
   "W-45-08": {
     "topic": "物理 AI 祛魅与真实世界 RL / 工业仿真硬核反攻",
     "first_seen": "2026-12-08",
-    "last_updated": "2026-12-10",
-    "days": 3,
+    "last_updated": "2026-12-11",
+    "days": 4,
     "status": "active",
     "strength": "🔴爆发",
     "latest_progress": "Anything 因苹果 App Store 2.5.2 条款宣布 12-11 停建、2027-01-04 停服；YC Paper Club 揭穿 4 倍速 VLA 与 99.99% 遥操作底色；Latent Space 拆解《No Second Run》基座可塑性倒挂与实验室双轨制",
-    "latest_note": "2026-12-10 Waymo × Swiss Re 2.207 亿英里精算人身伤亡理赔降 95.2%；Black Forest Labs 九位数收购苏黎世 mimic robotics 建机器人部门"
+    "latest_note": "2026-12-10 Waymo × Swiss Re 2.207 亿英里精算人身伤亡理赔降 95.2%；Black Forest Labs 九位数收购苏黎世 mimic robotics 建机器人部门",
+    "intensity": "🟡演化",
+    "latest": "2026-12-11: 今日无新增重大物理机器人单品发布；a16z Evans/Sinofsky 提及 Paul Kedrosky 扫描招聘栏捕捉亚马逊零售端人形机器人部署信号，持续跟踪下周实测进展"
   },
   "W-45-09": {
     "topic": "可编辑视觉生产工具重构（Nano Banana 3）× 新一代 AI 制片厂与版权底线",
     "first_seen": "2026-12-09",
-    "last_updated": "2026-12-10",
-    "days": 2,
+    "last_updated": "2026-12-11",
+    "days": 3,
     "status": "active",
     "strength": "🔴爆发",
-    "latest_note": "2026-12-10 Midjourney 发布 V9（实时预览/思考模式/4K）正面迎战；Nano Banana 3 衍生 47 部件 Live2D 工具登顶 GitHub(1,354⭐)；ADBE 再跌 2.84% 至 $202.19"
+    "latest_note": "2026-12-10 Midjourney 发布 V9（实时预览/思考模式/4K）正面迎战；Nano Banana 3 衍生 47 部件 Live2D 工具登顶 GitHub(1,354⭐)；ADBE 再跌 2.84% 至 $202.19",
+    "intensity": "🔴爆发",
+    "latest": "2026-12-11: 英国上诉法院一致驳回 Getty Images 上诉定调模型权重非侵权副本；OpenRouter 演示 Nano Banana 3 RGBA 多模型落地页工作流；langcore-live2d-studio 翻倍至 2,547⭐，banana3-25d-parallax 获 842⭐"
   },
   "W-45-10": {
     "topic": "全球劳动力周期大考：技能侵蚀、AI 洗白裁员与职业阶梯断层（WEF 2027 × Devin $1.3B）",
     "first_seen": "2026-12-10",
-    "last_updated": "2026-12-10",
-    "days": 1,
+    "last_updated": "2026-12-11",
+    "days": 2,
     "status": "active",
     "strength": "🔴新现",
-    "latest_note": "2026-12-10 WEF《2027 未来就业报告》测算 40% 技能更迭、仅 18% 雇主应对技能侵蚀、德勤 43% vs 20% 就绪断层；耶鲁学者 Martha Gimbel 反驳“AI 解决老龄化”并警示踢走底层阶梯"
+    "latest_note": "2026-12-10 WEF《2027 未来就业报告》测算 40% 技能更迭、仅 18% 雇主应对技能侵蚀、德勤 43% vs 20% 就绪断层；耶鲁学者 Martha Gimbel 反驳“AI 解决老龄化”并警示踢走底层阶梯",
+    "intensity": "🔴爆发",
+    "latest": "2026-12-11: a16z Benedict Evans & Steven Sinofsky 抛出最强现实反方——放射科医生越用越缺、问责制锁死人类在环（不能把 AI 送进监狱），短期主矛盾是 AI 廉价生成导致的行业 DoS 攻击与核验过载"
+  },
+  "W-45-11": {
+    "topic": "AI 万亿营收推演 × 极端幂律分化与“慢采用”冰火对撞",
+    "first_seen": "2026-12-11",
+    "last_updated": "2026-12-11",
+    "days": 1,
+    "intensity": "🔴新现",
+    "latest": "2026-12-11: Epoch AI 测算 OpenAI/Anthropic 2027 年或冲向 $500B-$1T（Anthropic 10 月 ARR $81B），OpenAI 首曝重度用户拉高单耗 500 倍，与 Ramp $10,000 vs $15 及 5%-15% 日活形成剧烈双轨撕裂"
   }
 }
