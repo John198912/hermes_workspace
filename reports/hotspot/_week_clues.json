@@ -3570,5 +3570,86 @@
     "status": "active",
     "intensity": "🔴新现",
     "latest_progress": "凯文·沃什美联储 12-0 加息推升算力借贷成本至 11%-15%，软银 5 年期 CDS 飙至 585 bps 创 2009 年新高，Nscale 西弗吉尼亚 $45B 算力园停工，Meta/微软/亚马逊被迫撤销数据中心秘密 NDA"
+  },
+  "W-46-01": {
+    "topic": "中国开源大模型异构算力突围与原生 CUA 普惠化（DeepSeek-V4.1-Flash-1214 昇腾 950DT 联合训练 × 承接 W-45-06）",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "days": 1,
+    "status": "active",
+    "intensity": "🔴爆发",
+    "latest_note": "DeepSeek-V4.1-Flash-1214 MIT 开源发布，英伟达+华为昇腾 950DT 联合训练，OSWorld V2.1 达 83.3，API 零涨价登顶 HN 1,150 分"
+  },
+  "W-46-02": {
+    "topic": "AI 训练语料合法化掠夺战：物理扫书销毁与破产企业员工数据买断（Meta Project Vellum × Google/Spirit 案）",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "days": 1,
+    "status": "active",
+    "intensity": "🔴爆发",
+    "latest_note": "Meta 解封文件曝拟花 $80M/两周扫描销毁多达 2,000 万本书；Google $10M 购入破产 Spirit 航空 1 亿邮件与 5 亿 Teams 消息，CAIDP 呼吁 FTC 介入"
+  },
+  "W-46-03": {
+    "topic": "企业级 Agent 落地“慢基建瓶颈”与开放发现协议标准战（Anthropic FDE 14/15 调研 × Google ARD/AI Catalog × Reid Hoffman 梯度渗透 · 承接 W-45-04/11）",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "days": 1,
+    "status": "active",
+    "intensity": "🔴爆发",
+    "latest_note": "Anthropic 披露 14/15 客户开工缺基建、近百万工具调用近半为软件工程；Google 联手 AWS/微软/SAP/HF 推 ARD 与 AI Catalog；Reid Hoffman 提出比特→生物比特→原子局部爆发模型"
+  },
+  "W-46-04": {
+    "topic": "AI 密码学禁令学术反噬、G20 迈阿密网攻逼宫与失控智能体沙箱防线（Paul Grubbs × G20 × Mikko Hypponen · 承接 W-45-01/05）",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "days": 1,
+    "status": "active",
+    "intensity": "🔴爆发",
+    "latest_note": "迈阿密 G20 开幕澳总理直面三大巨头追责 AI 网攻；Paul Grubbs 与 40+ 密码学家痛批 Anthropic 禁令令 NSA 获信息垄断；Amodei 登《60 Minutes》称不懂内部机理；Mikko Hypponen 剖析越狱与形式化验证"
+  },
+  "W-46-05": {
+    "topic": "多模态创作工具“长镜头 + 版权合规 + Agent 接口化”拐点（Kling 4.5 Preview 45s/MCP × Suno v6.1 × GPT-6.3 Astra 3D · 承接 W-45-09）",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "days": 1,
+    "status": "active",
+    "intensity": "🔴爆发",
+    "latest_note": "快手可灵 4.5 Preview 支持单次 45s/16K 提示词及 MCP/CLI；Suno 携 WMG/BMG/Believe 推 v6.1；Simon Willison 实测 GPT-6.3 Astra 3D/视频能力并开源 shot-scraper video"
+  },
+  "W-46-06": {
+    "topic": "算力管制指纹取证与中美 1 月 10 日休战博弈（Checkpoint Forensics 12.6 万 Blackwell × 华盛顿反开源立法 · 承接 W-45-01/07）",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "days": 1,
+    "status": "active",
+    "intensity": "🟡演化",
+    "latest_note": "Checkpoint Forensics 2 估算中国 6 大实验室可获取约 12.6 万块 Blackwell（境内 2.7 万–4 万）；Nathan Lambert 警示 2027 年华盛顿 SAFE AI/TRACE 法案围剿开源"
+  },
+  "W-46-07": {
+    "topic": "云基建集中故障与开源商业契约信任裂痕（GitHub Sponsors 欠款 × M365 西欧故障 × HCP Terraform 连续停服）",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "days": 1,
+    "status": "active",
+    "intensity": "🔴新现",
+    "latest_note": "GitHub Sponsors 拖欠开源开发者逾 A$5,553 登顶 HN 1,272 分；M365 事故 MO1591835 波及 Teams/SharePoint；HashiCorp HCP Terraform 遭入侵后持续停服"
+  },
+  "W-46-08": {
+    "topic": "AI 稀释招聘信号、算法压薪与跨太平洋焦虑共振（内推回归 × 护理逆向竞价 × Ask HN 焦虑自救 × 理财回撤 · 承接 W-45-10/12）",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "days": 1,
+    "status": "active",
+    "intensity": "🟡演化",
+    "latest_note": "Exponential View 报告显示 AI 简历使预测信号降 10%–30%、内推回潮；AI Now 揭护理算法动态压薪；HN 277 评热议 AI 焦虑叠加国内理财回撤与 GPT-6.3 担忧"
+  },
+  "W-46-09": {
+    "topic": "AI 巨头商业化剪刀差与资本市场定价再校准（OpenAI Q4 企业目标落空 42% 余波 × 周一美股分化 · 承接 W-45-11/13）",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "days": 1,
+    "status": "active",
+    "intensity": "🟡演化",
+    "latest_note": "WSJ 曝 OpenAI Q4 企业销售逊目标 42%、ARR 停滞 $50B 余波未消；12 月 14 日盘中 META 跌 2.86%、NVDA 跌 1.38%、BTC 跌至 $46,655，ORCL 逆势涨 3.48%"
   }
 }
