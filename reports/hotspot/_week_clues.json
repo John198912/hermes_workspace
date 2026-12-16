@@ -3572,13 +3572,13 @@
     "latest_progress": "凯文·沃什美联储 12-0 加息推升算力借贷成本至 11%-15%，软银 5 年期 CDS 飙至 585 bps 创 2009 年新高，Nscale 西弗吉尼亚 $45B 算力园停工，Meta/微软/亚马逊被迫撤销数据中心秘密 NDA"
   },
   "W-46-01": {
-    "topic": "中国开源大模型异构算力突围与原生 CUA 普惠化（DeepSeek-V4.1-Flash-1214 昇腾 950DT 联合训练 × 承接 W-45-06）",
+    "topic": "中国开源大模型异构算力突围与本地工具链普惠化（DeepSeek-V4.1-Flash × llama.cpp v1.2.0 · 承接 W-45-06）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-14",
-    "days": 1,
+    "last_updated": "2026-12-16",
+    "days": 2,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "DeepSeek-V4.1-Flash-1214 MIT 开源发布，英伟达+华为昇腾 950DT 联合训练，OSWorld V2.1 达 83.3，API 零涨价登顶 HN 1,150 分"
+    "latest_note": "Artificial Analysis 实测 DeepSeek-V4.1-Flash-1214 编程智能体指数暴涨 +12 分至 49 分追平开源榜首（Intelligence 41）；llama.cpp v1.2.0 原生内置 MCP 与图内 MoE 缓存"
   },
   "W-46-02": {
     "topic": "AI 训练语料合法化掠夺战：物理扫书销毁与破产企业员工数据买断（Meta Project Vellum × Google/Spirit 案）",
@@ -3590,66 +3590,84 @@
     "latest_note": "Meta 解封文件曝拟花 $80M/两周扫描销毁多达 2,000 万本书；Google $10M 购入破产 Spirit 航空 1 亿邮件与 5 亿 Teams 消息，CAIDP 呼吁 FTC 介入"
   },
   "W-46-03": {
-    "topic": "企业级 Agent 落地“慢基建瓶颈”与开放发现协议标准战（Anthropic FDE 14/15 调研 × Google ARD/AI Catalog × Reid Hoffman 梯度渗透 · 承接 W-45-04/11）",
+    "topic": "企业级 Agent 落地现实检验与新架构分叉（RadAIBench × Gemini Decision 2 × Exact · 承接 W-45-04/11）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-14",
-    "days": 1,
+    "last_updated": "2026-12-16",
+    "days": 2,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "Anthropic 披露 14/15 客户开工缺基建、近百万工具调用近半为软件工程；Google 联手 AWS/微软/SAP/HF 推 ARD 与 AI Catalog；Reid Hoffman 提出比特→生物比特→原子局部爆发模型"
+    "latest_note": "RadAIBench 证实 8 款模型完整 CT 报告失误 81.4%-95.7% 登顶 HN #1；Google 推零输出费 Gemini Decision 2（AA 决策榜 79 分）；Expo 联创 1 人 3 个月造出 Agent 原生语言 Exact"
   },
   "W-46-04": {
-    "topic": "AI 密码学禁令学术反噬、G20 迈阿密网攻逼宫与失控智能体沙箱防线（Paul Grubbs × G20 × Mikko Hypponen · 承接 W-45-01/05）",
+    "topic": "AI 攻防自动化实战拐点、G20 迈阿密落幕与安全技术债清算（OpenAI GPT-6 Cyber × Wiz NemesIIS × Krebs · 承接 W-45-01/05）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-14",
-    "days": 1,
+    "last_updated": "2026-12-16",
+    "days": 2,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "迈阿密 G20 开幕澳总理直面三大巨头追责 AI 网攻；Paul Grubbs 与 40+ 密码学家痛批 Anthropic 禁令令 NSA 获信息垄断；Amodei 登《60 Minutes》称不懂内部机理；Mikko Hypponen 剖析越狱与形式化验证"
+    "latest_note": "OpenAI 动态怪机编程对 NGINX 实现 100% RCE；Wiz 还原中文黑客用 AI 90 分钟攻陷 570 台 IIS 并窃取 machineKey；TRM Labs 称朝鲜占 2026 加密失窃 83%；G20《多拉尔宣言》因巴西拒签分裂"
   },
   "W-46-05": {
-    "topic": "多模态创作工具“长镜头 + 版权合规 + Agent 接口化”拐点（Kling 4.5 Preview 45s/MCP × Suno v6.1 × GPT-6.3 Astra 3D · 承接 W-45-09）",
+    "topic": "多模态创作可控化与桌面/邮件代理深度渗透（Lyria 4 × OpenAI dotmail/Skydive × GPT-6.3 Astra · 承接 W-45-09）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-14",
-    "days": 1,
+    "last_updated": "2026-12-16",
+    "days": 2,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "快手可灵 4.5 Preview 支持单次 45s/16K 提示词及 MCP/CLI；Suno 携 WMG/BMG/Believe 推 v6.1；Simon Willison 实测 GPT-6.3 Astra 3D/视频能力并开源 shot-scraper video"
+    "latest_note": "Google 发布 Lyria 4 引入曲目蓝图与分轨局部编辑；ChatGPT Plus 开放 dotmail 代发邮件；GPT-6.3 Astra 20 分钟拼回四张交叉碎纸并接入腾讯 WorkBuddy"
   },
   "W-46-06": {
-    "topic": "算力管制指纹取证与中美 1 月 10 日休战博弈（Checkpoint Forensics 12.6 万 Blackwell × 华盛顿反开源立法 · 承接 W-45-01/07）",
+    "topic": "算力出口禁运升级与华盛顿反开源立法宪政反击（Nvidia 暂停对华发货 × OIF 联署抗击 TRACE Act · 承接 W-45-01/07）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-14",
-    "days": 1,
+    "last_updated": "2026-12-16",
+    "days": 2,
     "status": "active",
-    "intensity": "🟡演化",
-    "latest_note": "Checkpoint Forensics 2 估算中国 6 大实验室可获取约 12.6 万块 Blackwell（境内 2.7 万–4 万）；Nathan Lambert 警示 2027 年华盛顿 SAFE AI/TRACE 法案围剿开源"
+    "intensity": "🔴爆发",
+    "latest_note": "英伟达暂停 L20/RTX Pro 5000/6000D/5500 对华发货；WSJ 曝 79 次军方关联求购；吴恩达、Yann LeCun、HF CEO 等 16+ 领袖联署致国会抵制 TRACE Act 实名 KYC（HN 858 分）"
   },
   "W-46-07": {
-    "topic": "云基建集中故障与开源商业契约信任裂痕（GitHub Sponsors 欠款 × M365 西欧故障 × HCP Terraform 连续停服）",
+    "topic": "闭源科技大厂安全响应滞后与评测诚信裂缝（iOS hotd0g 零日 × Rtings 抓包固件作弊）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-14",
+    "last_updated": "2026-12-16",
+    "days": 2,
+    "status": "active",
+    "intensity": "🔴演化",
+    "latest_note": "安全研究员苦等苹果 140 天未修的 iOS 15-27.3 沙箱逃逸漏洞 hotd0g 引爆 HN 2,243 分；Rtings 实锤电视固件硬编码评测机构名称作弊（HN 740 分）"
+  },
+  "W-46-08": {
+    "topic": "教育文凭信用破产、认知萎缩焦虑与国内风险防御（AI 拿学位 × 防变蠢热议 × 法拍房/AI 判刑 · 承接 W-45-10/12）",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-16",
+    "days": 2,
+    "status": "active",
+    "intensity": "🔴爆发",
+    "latest_note": "开发者用 AI 通过 22 门课拿真实大学文凭，普林斯顿 130 年后重启监考；HN 与微博共振防变蠢焦虑；武汉法院重判“AI 一键脱衣”主犯 7 年罚金 60 万"
+  },
+  "W-46-09": {
+    "topic": "AI 重资本融资消化不良、补贴退潮与美股定价剧烈分化（Alan Waxman S-2 × ThePricer × NVDA/ORCL · 承接 W-45-11/13）",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-16",
+    "days": 2,
+    "status": "active",
+    "intensity": "🔴爆发",
+    "latest_note": "Sixth Street CEO 曝约 $200B 芯片积压仓库与 6% 银行建设贷卡壳；ThePricer 曝高配助手达 $20/分钟；12 月 15 日美股 NVDA 跌 6.52% 至 $119.22，ORCL 凭 OCI +146% 逆涨 11.46%"
+  },
+  "W-46-10": {
+    "topic": "共享现实崩塌、信任迁移至算法与算力地缘不对称（Harari × Maria Ressa 伦敦对谈 S-1）",
+    "first_seen": "2026-12-16",
+    "last_updated": "2026-12-16",
     "days": 1,
     "status": "active",
     "intensity": "🔴新现",
-    "latest_note": "GitHub Sponsors 拖欠开源开发者逾 A$5,553 登顶 HN 1,272 分；M365 事故 MO1591835 波及 Teams/SharePoint；HashiCorp HCP Terraform 遭入侵后持续停服"
+    "latest_note": "赫拉利与诺奖得主玛丽亚·雷萨首发 40 分钟重磅对谈，揭露 53% 非人流量、信任迁移至算法及“美 75%/中 15%/欧 5% 顶级超算下的祖鲁帝国监管困局”"
   },
-  "W-46-08": {
-    "topic": "AI 稀释招聘信号、算法压薪与跨太平洋焦虑共振（内推回归 × 护理逆向竞价 × Ask HN 焦虑自救 × 理财回撤 · 承接 W-45-10/12）",
-    "first_seen": "2026-12-14",
-    "last_updated": "2026-12-14",
+  "W-46-11": {
+    "topic": "AI 加速基础科学与端到端物理世界里程碑（Gemini 4 Antigravity 科研 × OpenPilot 1.0）",
+    "first_seen": "2026-12-16",
+    "last_updated": "2026-12-16",
     "days": 1,
     "status": "active",
-    "intensity": "🟡演化",
-    "latest_note": "Exponential View 报告显示 AI 简历使预测信号降 10%–30%、内推回潮；AI Now 揭护理算法动态压薪；HN 277 评热议 AI 焦虑叠加国内理财回撤与 GPT-6.3 担忧"
-  },
-  "W-46-09": {
-    "topic": "AI 巨头商业化剪刀差与资本市场定价再校准（OpenAI Q4 企业目标落空 42% 余波 × 周一美股分化 · 承接 W-45-11/13）",
-    "first_seen": "2026-12-14",
-    "last_updated": "2026-12-14",
-    "days": 1,
-    "status": "active",
-    "intensity": "🟡演化",
-    "latest_note": "WSJ 曝 OpenAI Q4 企业销售逊目标 42%、ARR 停滞 $50B 余波未消；12 月 14 日盘中 META 跌 2.86%、NVDA 跌 1.38%、BTC 跌至 $46,655，ORCL 逆势涨 3.48%"
+    "intensity": "🟡新现",
+    "latest_note": "Google 展示 Gemini 4 + Antigravity 落地 Lean 4 3D 量子存储证明与 800+ 湿实验合成酶；comma.ai 十年磨剑发布单一端到端模型 OpenPilot 1.0（HN 912 分）"
   }
 }

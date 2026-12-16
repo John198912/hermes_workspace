@@ -1,206 +1,10 @@
 {
-  "e80ca87724a240a6adfdb63d07759e9b": {
-    "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
-    "source": "The Pragmatic Engineer (Gergely Orosz)",
-    "seen_count": 4,
-    "first_seen": "2026-12-05T02:27:12.886352",
-    "last_seen": "2026-12-08T21:38:01.594794"
-  },
-  "20d50b1b0aa5a206a4dbec292d4326c2": {
-    "title": "【年终复盘④】对话卡兹克：伟大的乐趣、惊魂的三天、特别的十个瞬间 (63min)",
-    "source": "播客 · 十字路口Crossing",
-    "seen_count": 4,
-    "first_seen": "2026-12-05T02:27:12.886366",
-    "last_seen": "2026-12-08T21:38:01.594806"
-  },
   "7a406e681c4eef75086bb323e5e4e77c": {
     "title": "5 Fastest-Growing Skills & AI Offers A New Path For Healthcare | WEF | Stories of the Week",
     "source": "YouTube · World Economic Forum (Davos)",
     "seen_count": 4,
     "first_seen": "2026-12-06T19:34:57.238491",
     "last_seen": "2026-12-10T00:24:51.490898"
-  },
-  "3a826355b42005b93d0fc5bb9352d069": {
-    "title": "LEGO: The Greatest Toy of All Time (Audio)",
-    "source": "YouTube · Acquired Podcast",
-    "seen_count": 2,
-    "first_seen": "2026-12-07T20:34:27.721662",
-    "last_seen": "2026-12-08T21:38:01.594844"
-  },
-  "68e046d10c0745d3fd4435e3327f120e": {
-    "title": "LLM UI Smells & How to Avoid Them",
-    "source": "Simon Willison Weblog",
-    "seen_count": 2,
-    "first_seen": "2026-12-07T20:34:27.721674",
-    "last_seen": "2026-12-08T21:38:01.594853"
-  },
-  "c8f168c6833026974da382f8c9f2d85b": {
-    "title": "The Case for AI Systems Engineering",
-    "source": "Latent Space (AINews & Essays)",
-    "seen_count": 2,
-    "first_seen": "2026-12-07T20:34:27.721684",
-    "last_seen": "2026-12-08T21:38:01.594862"
-  },
-  "5d6d7a56e3fd8f35d904d62ae477ef84": {
-    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-    "source": "Simon Willison Weblog",
-    "seen_count": 2,
-    "first_seen": "2026-12-07T20:34:27.721694",
-    "last_seen": "2026-12-08T21:38:01.594871"
-  },
-  "725e55474c0d974340882781d7aec041": {
-    "title": "Bringing QuickBooks Financial Platform into Claude（Intuit QuickBooks 插件上线 Claude，面向美国小企业主与会计师开放）",
-    "source": "AI HOT: Claude：Blog（网页）",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.612798",
-    "last_seen": "2026-12-08T21:37:53.612798"
-  },
-  "cd01c640d625278bc1c9e0ecdeab54c2": {
-    "title": "Microsoft 发布 AI 安全白皮书，呼吁国会在 2027 年上半年通过 AI 安全立法",
-    "source": "AI HOT: Microsoft：Official Blog（RSS）",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613386",
-    "last_seen": "2026-12-08T21:37:53.613386"
-  },
-  "de902ee2bb89e7025a967a832a4d5229": {
-    "title": "A patching playbook built from 500+ merged fixes（Trail of Bits 基于 500+ 已合并修复发布开源漏洞补丁 playbook）",
-    "source": "AI HOT: Trail of Bits：AI安全研究",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613445",
-    "last_seen": "2026-12-08T21:37:53.613445"
-  },
-  "7360dc745c7e8d0b1618507a77b7188b": {
-    "title": "HappyWan is now part of Runware’s creative offering. Our thanks go to everyone who helped bring it there.（HappyWan 宣布加入 ",
-    "source": "AI HOT: X：HappyWan (@HappyWanAI)",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613492",
-    "last_seen": "2026-12-08T21:37:53.613492"
-  },
-  "08a20caa84a3e448655f9bc9db0ed401": {
-    "title": "Good writing, with or without an agent（Addy Osmani 谈有或没有智能体的好写作）",
-    "source": "AI HOT: X：Addy Osmani (@addyosmani)",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613532",
-    "last_seen": "2026-12-08T21:37:53.613532"
-  },
-  "279d255c95222a9da875520d29d95099": {
-    "title": "PFN、翻訳特化型大規模言語モデル PLaMo 3 Translateを 低価格・高品質なAI翻訳APIとして提供開始（Preferred Networks 推出翻译专用 LLM PLaMo 3 Translate 8B API，价格低至海",
-    "source": "AI HOT: Preferred Networks：AI 研究与产品",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613572",
-    "last_seen": "2026-12-08T21:37:53.613572"
-  },
-  "68f1f5ec38bff122196b3756d03ddc81": {
-    "title": "卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流",
-    "source": "AI HOT: 公众号：数字生命卡兹克",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613604",
-    "last_seen": "2026-12-08T21:37:53.613604"
-  },
-  "c549d03e43c70c48080aa9f1e8b43ad7": {
-    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up（Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶）",
-    "source": "AI HOT: TechCrunch：AI（RSS）",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613642",
-    "last_seen": "2026-12-08T21:37:53.613642"
-  },
-  "5233122da8b3f21f6bf872090a842a38": {
-    "title": "here's the last thing i'll say about \"software factory\" - a term that has been so semantically diffused to become a mean",
-    "source": "AI HOT: X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613681",
-    "last_seen": "2026-12-08T21:37:53.613681"
-  },
-  "a4a10b5fe6ed80ad6a2c1e2a8486cc40": {
-    "title": "Can coding agents accelerate social science?（Anthropic 随机对照试验：Claude Code 能否加速社会科学研究）",
-    "source": "AI HOT: Anthropic：Research（发表成果 · 网页）",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613716",
-    "last_seen": "2026-12-08T21:37:53.613716"
-  },
-  "101166694db96a6e0d038dd0850d4616": {
-    "title": "Frontier safety monitors for Kimi K3.1 Pro（Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统）",
-    "source": "AI HOT: Goodfire Research（网页）",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613752",
-    "last_seen": "2026-12-08T21:37:53.613752"
-  },
-  "3d9ab592a883dfbd67b401e25dcc25d8": {
-    "title": "You pick the advisor, Claude picks the moment: before choosing an approach, when the same error keeps coming back, befor",
-    "source": "AI HOT: X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613797",
-    "last_seen": "2026-12-08T21:37:53.613797"
-  },
-  "3c22150c43f3f66479b751e4367a50ae": {
-    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost（GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
-    "source": "AI HOT: GitHub Blog",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613839",
-    "last_seen": "2026-12-08T21:37:53.613839"
-  },
-  "78bd45769779c0c7e8e7e29e309f2073": {
-    "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions（Ai2 开源发布 Vernier ",
-    "source": "AI HOT: Ai2 / Allen Institute for AI（RSS）",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613875",
-    "last_seen": "2026-12-08T21:37:53.613875"
-  },
-  "c292b178dce9b6c47e8692d2058b3ecd": {
-    "title": "We're open-sourcing Ling-3.2-flash, a native multimodal MoE with 560B total parameters, 25B active per token, and a 1M-t",
-    "source": "AI HOT: X：蚂蚁百灵 (@AntLingAGI)",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613910",
-    "last_seen": "2026-12-08T21:37:53.613910"
-  },
-  "504078b52d813907630023899089c848": {
-    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations（OpenAI 申请驳回 Tumbler ",
-    "source": "AI HOT: TechCrunch：AI（RSS）",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613947",
-    "last_seen": "2026-12-08T21:37:53.613947"
-  },
-  "89000c8b82f898e1ebf20b5e24635af0": {
-    "title": "What have we learnt about how AI systems can influence people?（英国 AISI 总结 AI 系统影响人类能力的研究发现）",
-    "source": "AI HOT: 英国 AI Security Institute：Blog（网页）",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.613986",
-    "last_seen": "2026-12-08T21:37:53.613986"
-  },
-  "de53685f23d9b5fba959fc7c265223a2": {
-    "title": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
-    "source": "AI HOT: Claude：Blog（网页）",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.614016",
-    "last_seen": "2026-12-08T21:37:53.614016"
-  },
-  "4cd49984e29a8aff213c0825ea001d0f": {
-    "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement（纽约时报起诉马斯克的 SpaceX 用新闻文章训练和运行 Grok）",
-    "source": "AI HOT: The Verge：AI（RSS）",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.922616",
-    "last_seen": "2026-12-08T21:37:53.922616"
-  },
-  "1c55c61ed0a6435db73067e39083f743": {
-    "title": "因苹果审核收紧：氛围编程平台 Anything 将于 12 月 11 日停止 AI 应用构建，明年 1 月关闭托管服务（氛围编程平台 Anything 因苹果审核收紧将于 12 月 11 日停止 AI 应用构建，2027 年 1 月关闭托管",
-    "source": "AI HOT: IT之家·人工智能",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.922732",
-    "last_seen": "2026-12-08T21:37:53.922732"
-  },
-  "905937e271c25522c8bca7e4f0fb3042": {
-    "title": "HappyWan 支持45秒直出：10大场景实测与创作经验分享",
-    "source": "AI HOT: 公众号：卡尔的AI沃茨",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.922780",
-    "last_seen": "2026-12-08T21:37:53.922780"
-  },
-  "ad3cbc66ff305f59118da05cb0de1f0c": {
-    "title": "Browser-based office work for AI agents is solved（Artificial Analysis 发布 52 项 Office 浏览器任务评测，头部模型已趋饱和）",
-    "source": "AI HOT: Artificial Analysis 完整文章（网页）",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:37:53.922819",
-    "last_seen": "2026-12-08T21:37:53.922819"
   },
   "3903f7bbd0d817ecc80ba7f8fe49db67": {
     "title": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来 (100min)",
@@ -223,90 +27,6 @@
     "first_seen": "2026-12-08T21:38:01.594655",
     "last_seen": "2026-12-10T00:24:51.491003"
   },
-  "d181e76007278ed50035744f3fca51e2": {
-    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-    "source": "Simon Willison Weblog",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:01.594665",
-    "last_seen": "2026-12-08T21:38:01.594665"
-  },
-  "71f84a4423551fbce1664d59bd867fce": {
-    "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-    "source": "Latent Space (AINews & Essays)",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:01.594677",
-    "last_seen": "2026-12-08T21:38:01.594677"
-  },
-  "5c7073dca01e485fd296c4ea110a12ba": {
-    "title": "RSI's human factors",
-    "source": "Interconnects (Nathan Lambert)",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:01.594684",
-    "last_seen": "2026-12-08T21:38:01.594684"
-  },
-  "6056a914dc1916e154761d3c619c5a96": {
-    "title": "A web app for running live transcription through Cohere Transcribe 2",
-    "source": "Simon Willison Weblog",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:01.594692",
-    "last_seen": "2026-12-08T21:38:01.594692"
-  },
-  "dc49766a2a3401a0d29810e72a191528": {
-    "title": "The Skilled Workers That the Economy Is Overlooking | Tonya Hicks | TED",
-    "source": "YouTube · TED Talks",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:01.594703",
-    "last_seen": "2026-12-08T21:38:01.594703"
-  },
-  "8e1e76ae7e6ad6a3528cb93aa80e1724": {
-    "title": "📈 Monday data: AI revenue hits $372 billion",
-    "source": "Exponential View (Azeem Azhar)",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:01.594711",
-    "last_seen": "2026-12-08T21:38:01.594711"
-  },
-  "887eaec490e160313f86bc3ac555350e": {
-    "title": "Robotics Hype vs. Reality | YC Paper Club",
-    "source": "YouTube · Y Combinator",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:01.594719",
-    "last_seen": "2026-12-08T21:38:01.594719"
-  },
-  "b5035fbe7c76a00c616c05ff3314ba21": {
-    "title": "datasette-llm 0.3a0",
-    "source": "Simon Willison Weblog",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:01.594726",
-    "last_seen": "2026-12-08T21:38:01.594726"
-  },
-  "74bcb3f3993419c262e0df9868d0d32f": {
-    "title": "[Short] Sam Altman.",
-    "source": "YouTube · a16z",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:01.594734",
-    "last_seen": "2026-12-08T21:38:01.594734"
-  },
-  "7583272e5b53d70f051bb6ffa6335fa3": {
-    "title": "[Short] AI Is Changing the Future of Encryption",
-    "source": "YouTube · a16z",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:01.594741",
-    "last_seen": "2026-12-08T21:38:01.594741"
-  },
-  "33bcfe010b5c4fc37813a9dae6f807e5": {
-    "title": "OpenAI CEO on Why The Future is Getting Harder to Predict",
-    "source": "YouTube · a16z",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:01.594749",
-    "last_seen": "2026-12-08T21:38:01.594749"
-  },
-  "05dba1679feb43d201f98d52efd44721": {
-    "title": "Threat of AI Superintelligence | Lex Fridman Podcast #506",
-    "source": "YouTube · Lex Fridman Podcast",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:01.594828",
-    "last_seen": "2026-12-08T21:38:01.594828"
-  },
   "917d55f3a192340df57e2e68f79e9f15": {
     "title": "Anthropic Research: Research",
     "source": "Anthropic Research",
@@ -328,523 +48,12 @@
     "first_seen": "2026-12-08T21:38:06.846383",
     "last_seen": "2026-12-12T01:31:24.094540"
   },
-  "d48dcacc77128bbf1d603608a569474f": {
-    "title": "HashiCorp Has Been Breached",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227323",
-    "last_seen": "2026-12-08T21:38:14.227323"
-  },
-  "eaebe7f237957c4ce7473c07f3f00b45": {
-    "title": "Ten years ago I asked HN for help",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227357",
-    "last_seen": "2026-12-08T21:38:14.227357"
-  },
-  "548b694c8ca70d52ce2b0f4c01d4bf2a": {
-    "title": "Thank You HN: Six Years of Mathematics",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227377",
-    "last_seen": "2026-12-08T21:38:14.227377"
-  },
-  "b0be75fd02adc5d7e55740e1af3c4f1a": {
-    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227399",
-    "last_seen": "2026-12-08T21:38:14.227399"
-  },
-  "1dcc8337252d466e53f1942ddb1a4434": {
-    "title": "Nokia Composer in 512 Bytes",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227415",
-    "last_seen": "2026-12-08T21:38:14.227415"
-  },
-  "96e4e1b46e75b4009b3248b118a1e9e9": {
-    "title": "Ask HN: Is learning a waste of time?",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227430",
-    "last_seen": "2026-12-08T21:38:14.227430"
-  },
-  "c26d44c3d5c711fab3f595db03fd839e": {
-    "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227453",
-    "last_seen": "2026-12-08T21:38:14.227453"
-  },
-  "4b89839ebd74916226d541319f0dcd5d": {
-    "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227472",
-    "last_seen": "2026-12-08T21:38:14.227472"
-  },
-  "626987c2ad6f1dedb5c9e854627854d6": {
-    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227492",
-    "last_seen": "2026-12-08T21:38:14.227492"
-  },
-  "d72d3ccc0f474dd6ea103bdffdfb9783": {
-    "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227510",
-    "last_seen": "2026-12-08T21:38:14.227510"
-  },
-  "c9058c3b500cef2019638dacfb2305e4": {
-    "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227526",
-    "last_seen": "2026-12-08T21:38:14.227526"
-  },
-  "5db81a602b60f5289bb8102d083d2738": {
-    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227543",
-    "last_seen": "2026-12-08T21:38:14.227543"
-  },
-  "01ca927a0fe6cefbf0bcb4d3c72f7a97": {
-    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227560",
-    "last_seen": "2026-12-08T21:38:14.227560"
-  },
-  "d8a65ef0a728dde8529b461a5368221b": {
-    "title": "They are vibecoding in the field",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227575",
-    "last_seen": "2026-12-08T21:38:14.227575"
-  },
-  "c921fe816661c743ebbb964c125c7797": {
-    "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227591",
-    "last_seen": "2026-12-08T21:38:14.227591"
-  },
-  "6aa3aca36d48fd804ffe29e868e31609": {
-    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227610",
-    "last_seen": "2026-12-08T21:38:14.227610"
-  },
-  "cd77b86b06fdd5e3437c0277ddd4a325": {
-    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227628",
-    "last_seen": "2026-12-08T21:38:14.227628"
-  },
-  "fc7b24112d2ff303c40950a3801827a4": {
-    "title": "Asked coding agents to record the problems while working, they recorded nothing",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227644",
-    "last_seen": "2026-12-08T21:38:14.227644"
-  },
-  "aff68003624f71ddba5dbee8309d1d40": {
-    "title": "Chrome Prerendering Is Weird",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227662",
-    "last_seen": "2026-12-08T21:38:14.227662"
-  },
-  "74d936acd67dd78c8141c884ab648651": {
-    "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-    "source": "HackerNews",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:14.227678",
-    "last_seen": "2026-12-08T21:38:14.227678"
-  },
-  "cd0f3ee9668e751800005092bf70d7a3": {
-    "title": "wrong-nebula/sculta (13,490⭐): A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling en",
-    "source": "GitHub AI Trending",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.120625",
-    "last_seen": "2026-12-08T21:38:17.120625"
-  },
-  "4cfe665f5227ffdbc5e1cf86f71bcec3": {
-    "title": "nexu-io/opengame (6,203⭐): The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agen",
-    "source": "GitHub AI Trending",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.120706",
-    "last_seen": "2026-12-08T21:38:17.120706"
-  },
-  "2a9d54dfa26ddb77a241033c4bc46e8d": {
-    "title": "gary23w/f-ck_data_brokers (4,996⭐): f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and del",
-    "source": "GitHub AI Trending",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.120744",
-    "last_seen": "2026-12-08T21:38:17.120744"
-  },
-  "c170ad8c41ba60c1b2a9db071491648f": {
-    "title": "HKUDS/Game-Anything (3,273⭐): Game-Anything: Play Games. Learn Anything",
-    "source": "GitHub AI Trending",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.120775",
-    "last_seen": "2026-12-08T21:38:17.120775"
-  },
-  "2ed8d35b2e80641eb817ef6c3bb91015": {
-    "title": "seeARMS/keystone (1,352⭐): A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event",
-    "source": "GitHub AI Trending",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.120806",
-    "last_seen": "2026-12-08T21:38:17.120806"
-  },
-  "7a70ff7030ab2875b3ac2261fc73a7da": {
-    "title": "sherwinvishesh/clara (994⭐): Project management for software teams that work with coding agents. The board is Markdown i",
-    "source": "GitHub AI Trending",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.120841",
-    "last_seen": "2026-12-08T21:38:17.120841"
-  },
-  "c2748a7dfeb21e11e23f6f557e853d47": {
-    "title": "EL4CTEO/rust-blender-mcp (917⭐): Blender MCP, in Rust. 20x faster tool calls.",
-    "source": "GitHub AI Trending",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.120868",
-    "last_seen": "2026-12-08T21:38:17.120868"
-  },
-  "b6145f619e6329bcd32fcd8285710fe8": {
-    "title": "sai2fast/zword (891⭐): The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every an",
-    "source": "GitHub AI Trending",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.120898",
-    "last_seen": "2026-12-08T21:38:17.120898"
-  },
-  "91d471e84e952f3c9c3fe4fe794bffc0": {
-    "title": "腾讯音乐被曝流失6400万月活",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.379359",
-    "last_seen": "2026-12-08T21:38:17.379359"
-  },
-  "4c5a48e99788edb31bb7789c186da315": {
-    "title": "黑人法官宽慰梁杰财案嫌犯被要求撤职",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.379631",
-    "last_seen": "2026-12-08T21:38:17.379631"
-  },
-  "c74cfd2357d76956982ee2b3d7cea9d5": {
-    "title": "中国外贸彰显制造业大国硬核实力",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.379756",
-    "last_seen": "2026-12-08T21:38:17.379756"
-  },
-  "50bd2e6a3de0a9bc3593f93dd303e782": {
-    "title": "HMOS2026年度先锋榜发布",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.379822",
-    "last_seen": "2026-12-08T21:38:17.379822"
-  },
-  "9eb102b9bae15f5e808097e7da45bc58": {
-    "title": "纽约又有2名亚裔遇袭",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.379867",
-    "last_seen": "2026-12-08T21:38:17.379867"
-  },
-  "a1b55d5ff53078ebbaee0cdb16d898de": {
-    "title": "轩染 退役",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.379972",
-    "last_seen": "2026-12-08T21:38:17.379972"
-  },
-  "5e27c277e4ceb5d0a9b7c6ff60edcd8a": {
-    "title": "机票跌成地板价",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.380045",
-    "last_seen": "2026-12-08T21:38:17.380045"
-  },
-  "ad2de5266da2507fa691f3b590c4febe": {
-    "title": "批评盛饭学生老师已被停职",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.380117",
-    "last_seen": "2026-12-08T21:38:17.380117"
-  },
-  "338ad9ea3c230c3ef2d695269ee1162e": {
-    "title": "沈佳润一声姐姐给田曦薇听美了",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.380189",
-    "last_seen": "2026-12-08T21:38:17.380189"
-  },
-  "463322c5fe4b64abcfcfa11a81efca53": {
-    "title": "屋顶上的韩国人原型人物声援梁杰财",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.380318",
-    "last_seen": "2026-12-08T21:38:17.380318"
-  },
-  "82d9d40f2a2527909edd748487004a9b": {
-    "title": "惠英红演戏 敢于扮丑",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.380402",
-    "last_seen": "2026-12-08T21:38:17.380402"
-  },
-  "215034ec09db7685b952716da2d1de6a": {
-    "title": "谷爱凌声援梁杰财",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.380561",
-    "last_seen": "2026-12-08T21:38:17.380561"
-  },
-  "a29f6e5ac8b5ca9cb6975b45061eedd3": {
-    "title": "众星悼念梁杰财",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.380606",
-    "last_seen": "2026-12-08T21:38:17.380606"
-  },
-  "1e945573298cfbf0a4db993e336a1d93": {
-    "title": "周杰伦为梁杰财发声",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.380703",
-    "last_seen": "2026-12-08T21:38:17.380703"
-  },
-  "a7ba3e440eb655243c34a123c61d44a0": {
-    "title": "女童住院遭7次猥亵医院也应担责",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.380761",
-    "last_seen": "2026-12-08T21:38:17.380761"
-  },
-  "1e7fb69319e3da69b0fb45f7d32762d9": {
-    "title": "小罗伯特唐尼无视刘思慕韩网骂声一片",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.380806",
-    "last_seen": "2026-12-08T21:38:17.380806"
-  },
-  "238c2d82aa03c0397ee0a916e3a5c771": {
-    "title": "戚薇说田曦薇文字矫情",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.380901",
-    "last_seen": "2026-12-08T21:38:17.380901"
-  },
-  "6bc2e8220ed3c360aed4312f525d16a5": {
-    "title": "一中国公民日本横滨遇袭",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.380971",
-    "last_seen": "2026-12-08T21:38:17.380971"
-  },
-  "3d9bc3ceac90ffebfc47efe8e70eeb6c": {
-    "title": "华为智驾买断3.6万月租499",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.381021",
-    "last_seen": "2026-12-08T21:38:17.381021"
-  },
-  "08268ac1d357b3467de7e84b45144d7d": {
-    "title": "官方回应学生盛两碗米饭被批重大违纪",
-    "source": "微博热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.381074",
-    "last_seen": "2026-12-08T21:38:17.381074"
-  },
-  "4361b213951e5e5a311b0452a164a4c1": {
-    "title": "《无限大》游戏内容介绍",
-    "source": "B站全站热门",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.649002",
-    "last_seen": "2026-12-08T21:38:17.649002"
-  },
-  "6d43d15098986a1be0b5a0bc17a82f51": {
-    "title": "《归环》「再日谈测试」招募实机PV",
-    "source": "B站全站热门",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.649089",
-    "last_seen": "2026-12-08T21:38:17.649089"
-  },
   "ed4471f84e0a475a6a1b906aba4301e3": {
     "title": "被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】",
     "source": "B站全站热门",
     "seen_count": 2,
     "first_seen": "2026-12-08T21:38:17.649138",
     "last_seen": "2026-12-10T00:25:00.877445"
-  },
-  "6bd464059c548d5480e995a85cee70e8": {
-    "title": "【纪录片】蓝色星球 第三季 06 未来海洋",
-    "source": "B站全站热门",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.649186",
-    "last_seen": "2026-12-08T21:38:17.649186"
-  },
-  "51a91ef99abcca47c9256515276406f5": {
-    "title": "烽火地带限时全新玩法【纵横巅峰赛】 | 12月11日，竞逐纵横王权！",
-    "source": "B站全站热门",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.649246",
-    "last_seen": "2026-12-08T21:38:17.649246"
-  },
-  "62dbe3d793bdef6e8439a0feef716a39": {
-    "title": "探境勃朗峰｜朱亚文林更新戴军消失的五天",
-    "source": "B站全站热门",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.649283",
-    "last_seen": "2026-12-08T21:38:17.649283"
-  },
-  "110ec09c02bd1f176f8c3ab07128b20d": {
-    "title": "麻了英国想公投入欧",
-    "source": "B站全站热门",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.649318",
-    "last_seen": "2026-12-08T21:38:17.649318"
-  },
-  "7173ace28e53597d36f5457b234e1b82": {
-    "title": "和孤独症孩子一起画画，画完后我惊呆了",
-    "source": "B站全站热门",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.649352",
-    "last_seen": "2026-12-08T21:38:17.649352"
-  },
-  "02e946852d874751cb771524b41f2ca1": {
-    "title": "习近平会见波兰总理图斯克",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.835708",
-    "last_seen": "2026-12-08T21:38:17.835708"
-  },
-  "01d9ac77e5ad38367a9a857f29c2164c": {
-    "title": "纽约又有2名亚裔遇袭",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.835816",
-    "last_seen": "2026-12-08T21:38:17.835816"
-  },
-  "7c8772cbcb00d9d5be5bcfa7aabc06e2": {
-    "title": "学生盛两碗米饭被批“重大违纪”",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.835882",
-    "last_seen": "2026-12-08T21:38:17.835882"
-  },
-  "a4ed1abed3d016e30a7ba38b8e2274ae": {
-    "title": "6组数据 看懂2026中国经济新态势",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.835936",
-    "last_seen": "2026-12-08T21:38:17.835936"
-  },
-  "9fb7bc9cefb8e39e93c98c839d9b7189": {
-    "title": "梁杰财案12岁嫌疑人现状",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.835983",
-    "last_seen": "2026-12-08T21:38:17.835983"
-  },
-  "b7c6d973c0b62123e1282a67fd15f8aa": {
-    "title": "珠海原市长被开除党籍：使用假身份证",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.836018",
-    "last_seen": "2026-12-08T21:38:17.836018"
-  },
-  "a5dc36d2e864fa33355dee623edb2c85": {
-    "title": "586元实体店买的衣服直播间仅售499元",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.836050",
-    "last_seen": "2026-12-08T21:38:17.836050"
-  },
-  "9594a44fc6f5c8f4c715814ae9c18d2f": {
-    "title": "一张薄膜有望解决全球变暖",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.836080",
-    "last_seen": "2026-12-08T21:38:17.836080"
-  },
-  "10228e2a5836b6e24040d72315d8bd2c": {
-    "title": "退休金流向网课直播间",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.836111",
-    "last_seen": "2026-12-08T21:38:17.836111"
-  },
-  "58adf638365dd9e8287618adaa5ed90f": {
-    "title": "多部门介入调查顺丰“货到付款”乱象",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.836142",
-    "last_seen": "2026-12-08T21:38:17.836142"
-  },
-  "a9d6e639f208d63a43cc712104db67a7": {
-    "title": "豆瓣9.2分神剧《信号》续集播出",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.836173",
-    "last_seen": "2026-12-08T21:38:17.836173"
-  },
-  "f2e2582dbe27f77f1a05d1ae9b35a4b5": {
-    "title": "警惕虚假天气信息、事故谣言",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.836204",
-    "last_seen": "2026-12-08T21:38:17.836204"
-  },
-  "da5ae8e866257a2852695a51123d2c49": {
-    "title": "中方回应“已要求2027具备攻台能力”",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.836235",
-    "last_seen": "2026-12-08T21:38:17.836235"
-  },
-  "1aa7b402f8dd3da2853fd74aaee94eca": {
-    "title": "南北最大温差已超60度",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.836264",
-    "last_seen": "2026-12-08T21:38:17.836264"
-  },
-  "9553246d142c9150eeabbae02c391cb3": {
-    "title": "中国女子日本街头遭殴打 监控曝光",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.836295",
-    "last_seen": "2026-12-08T21:38:17.836295"
-  },
-  "4a27492b59f87af802ca1b1c7fb2e107": {
-    "title": "苹果糖怎么突然火了",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.836323",
-    "last_seen": "2026-12-08T21:38:17.836323"
-  },
-  "1bf0c8bc727399554c5eec83aa7bffa5": {
-    "title": "3.8万亿社保基金“松绑”",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.836353",
-    "last_seen": "2026-12-08T21:38:17.836353"
-  },
-  "f40bf61387bfb6ebc82c2984342f18a8": {
-    "title": "伊朗：感谢俄罗斯和中国的立场",
-    "source": "百度热搜",
-    "seen_count": 1,
-    "first_seen": "2026-12-08T21:38:17.836382",
-    "last_seen": "2026-12-08T21:38:17.836382"
   },
   "d98604c9f5c1d5957df5a38bee32f654": {
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra（OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计）",
@@ -3670,23 +2879,23 @@
   "61e1db59fdda60bce12c1961049dcf26": {
     "title": "When your first love is an AI | Yuval Noah Harari",
     "source": "YouTube · Yuval Noah Harari Official",
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen": "2026-12-13T02:10:20.379247",
-    "last_seen": "2026-12-15T01:12:43.341106"
+    "last_seen": "2026-12-16T19:36:37.317319"
   },
   "2290cdff1d3af9d9b55bd5d960ae370a": {
     "title": "The Deep Work Routine That Changed My Life (1 Hour A Day)",
     "source": "YouTube · Dan Koe Talks",
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen": "2026-12-13T02:10:20.379282",
-    "last_seen": "2026-12-15T01:12:43.341127"
+    "last_seen": "2026-12-16T19:36:37.317335"
   },
   "4680f1ad0ef57b6f75c71bd918a625dc": {
     "title": "How Communities Can Fight Corruption & 'Botsitting' Explained | WEF | Stories of the Week",
     "source": "YouTube · World Economic Forum (Davos)",
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen": "2026-12-13T02:10:20.379300",
-    "last_seen": "2026-12-15T01:12:43.341155"
+    "last_seen": "2026-12-16T19:36:37.317390"
   },
   "b492c4e341499d171061a006e3640168": {
     "title": "Is the US Running Out of People to Build Datacenters?",
@@ -4342,9 +3551,9 @@
   "fb6c5220a33198b2a88c2efd9d407a0d": {
     "title": "OpenAI 与 Anthropic 罕见联手预警之后：AI 安全是一门好生意吗？｜对话戴嘉润 (63min)",
     "source": "播客 · 十字路口Crossing",
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen": "2026-12-14T03:20:02.370414",
-    "last_seen": "2026-12-15T01:12:43.341143"
+    "last_seen": "2026-12-16T19:36:37.317375"
   },
   "b3b84763ca6bc328bbd384f593331608": {
     "title": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
@@ -5007,16 +4216,16 @@
   "db06441d29c74c50ea78f5087433216e": {
     "title": "IKEA CEO’s ‘mission’ to simplify - and the competitive advantage leaders can build now",
     "source": "YouTube · World Economic Forum (Davos)",
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen": "2026-12-15T01:12:43.340587",
-    "last_seen": "2026-12-15T01:12:43.340587"
+    "last_seen": "2026-12-16T19:36:37.317354"
   },
   "5edf2cad60f61cba458bc68f07f03722": {
     "title": "Could This Ancient Greek Idea Make Us Better Citizens? | Scott Reich | TED",
     "source": "YouTube · TED Talks",
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen": "2026-12-15T01:12:43.340801",
-    "last_seen": "2026-12-15T01:12:43.340801"
+    "last_seen": "2026-12-16T19:36:37.317458"
   },
   "83e16105f213b2f5449eee9c15c9e88f": {
     "title": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
@@ -5070,16 +4279,16 @@
   "dd35c4efca622467b44a3a675a5a1349": {
     "title": "Dario Amodei Essays: Dario Amodei",
     "source": "Dario Amodei Essays",
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen": "2026-12-15T01:12:45.301249",
-    "last_seen": "2026-12-15T01:12:45.301249"
+    "last_seen": "2026-12-16T19:36:38.244806"
   },
   "11bfae57ffe719f78cd03defb02f862e": {
     "title": "Howard Marks Oaktree Memos: Insights",
     "source": "Howard Marks Oaktree Memos",
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen": "2026-12-15T01:12:47.767140",
-    "last_seen": "2026-12-15T01:12:47.767140"
+    "last_seen": "2026-12-16T19:36:41.151610"
   },
   "0b1c71032fa7c748073147cc4887b92d": {
     "title": "DeepSeek-v4.1-Flash-1214",
@@ -5612,5 +4821,775 @@
     "seen_count": 1,
     "first_seen": "2026-12-15T01:12:53.581103",
     "last_seen": "2026-12-15T01:12:53.581103"
+  },
+  "2949402f4d80e24a0555bf54345a8588": {
+    "title": "NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Agent（Wiz Research 剖析 NemesIIS（CVE-2026-142",
+    "source": "AI HOT: Wiz：Research（安全研究）",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.736306",
+    "last_seen": "2026-12-16T19:36:32.736306"
+  },
+  "0e8ed4ded77b3dadb17a20d318046eeb": {
+    "title": "Fixed two bugs overnight while holding at <50% rollout, ramping up full speed now, thanks for the patience!（Google Labs ",
+    "source": "AI HOT: X：Josh Woodward (@joshwoodward, Google Labs VP)",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.736415",
+    "last_seen": "2026-12-16T19:36:32.736415"
+  },
+  "9ea63a19e43b87b682d4a50c626e1c25": {
+    "title": "实测OpenAI Skydive，个人电脑四十年的键鼠时代，昨天开始退场了。（实测OpenAI Skydive：语音操控Mac桌面剪辑改PPT，附额度账与省积分用法）",
+    "source": "AI HOT: 公众号：卡尔的AI沃茨",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.736467",
+    "last_seen": "2026-12-16T19:36:32.736467"
+  },
+  "e5d43e8b4272a1dae02fb3dd49c9443a": {
+    "title": "Possible unverbalized collusion in confession monitors（OpenAI 报告 confession 监控器可能存在未言明的自袒护迹象）",
+    "source": "AI HOT: OpenAI：失准报告与通报（网页）",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.736512",
+    "last_seen": "2026-12-16T19:36:32.736512"
+  },
+  "b5342c4d7255c4044912147f2d502aca": {
+    "title": "分享5种GPT-6.3 Astra的多模态神级玩法，我愿称之为当代赛博魔法。（实测分享 GPT-6.3 Astra 的 5 种多模态玩法，从笔迹还原到自动配音）",
+    "source": "AI HOT: 公众号：数字生命卡兹克",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.736571",
+    "last_seen": "2026-12-16T19:36:32.736571"
+  },
+  "132faf0e80f679272a3857adbe7a6919": {
+    "title": "AI and Cybersecurity: Five Questions Policymakers Must Grapple With（斯坦福 HAI 专家提出 AI 网络安全政策需面对的五个问题）",
+    "source": "AI HOT: Stanford HAI News（网页）",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.736622",
+    "last_seen": "2026-12-16T19:36:32.736622"
+  },
+  "a739bfebf81420e5bf12476920bf6177": {
+    "title": "Plus users, time to claim your dotmail!（ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务）",
+    "source": "AI HOT: X：ChatGPT (@ChatGPT)",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.736660",
+    "last_seen": "2026-12-16T19:36:32.736660"
+  },
+  "e0e1ce25c065df6de03ae2990828b852": {
+    "title": "Gemini Decision 2: A frontier decision model（Google DeepMind 发布 Gemini Decision 2 决策模型）",
+    "source": "AI HOT: Google DeepMind：Blog（RSS）",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.736699",
+    "last_seen": "2026-12-16T19:36:32.736699"
+  },
+  "d31222ccb776e30195b8e4fe0ca760ba": {
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies（Anthropic 发布前沿 AI 公司嵌入式独立评估的七项政策原则）",
+    "source": "AI HOT: Anthropic：Newsroom（网页）",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.736748",
+    "last_seen": "2026-12-16T19:36:32.736748"
+  },
+  "92c0e2e4402e3457cf8053dbd7dad719": {
+    "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions（METR 评测 13 个模型的隐蔽行动能力与 27 个监测模型的表现）",
+    "source": "AI HOT: METR：Research（网页）",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.736786",
+    "last_seen": "2026-12-16T19:36:32.736786"
+  },
+  "bba2469407a5508416218db469b295b9": {
+    "title": "Making Claude Science easier to use and share（Claude Science 并入 Claude 网页和桌面端）",
+    "source": "AI HOT: Claude：Blog（网页）",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.736822",
+    "last_seen": "2026-12-16T19:36:32.736822"
+  },
+  "0745da7f338f6781be0af68839d1516c": {
+    "title": "Dynamic Weird Machine Programming（OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行）",
+    "source": "AI HOT: OpenAI 官网动态",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.736860",
+    "last_seen": "2026-12-16T19:36:32.736860"
+  },
+  "3b7d8eee9804f83acae601a34942ca0d": {
+    "title": "Lyria 4: Evolving music generation into co-production（Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作）",
+    "source": "AI HOT: Google Blog：AI（RSS）",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.736897",
+    "last_seen": "2026-12-16T19:36:32.736897"
+  },
+  "336f4b1a57cfee646f8a994ee2433718": {
+    "title": "How Gemini 4 is helping scientists accelerate their research（Google 展示 Gemini 4 在 Antigravity 中加速科学研究的用法与案例）",
+    "source": "AI HOT: Google Blog：AI（RSS）",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.736934",
+    "last_seen": "2026-12-16T19:36:32.736934"
+  },
+  "0e5bc375951fd81484cf32b37300fdfe": {
+    "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine（Anthropic 联合 OpenAI 与 Meta",
+    "source": "AI HOT: Anthropic：Newsroom（网页）",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.737163",
+    "last_seen": "2026-12-16T19:36:32.737163"
+  },
+  "3c8547bcce2ccdc560a2b78e392f326c": {
+    "title": "You can try GPT-6.3 Astra in WorkBuddy now.（WorkBuddy 现已支持体验 GPT-6.3 Astra）",
+    "source": "AI HOT: X：Tencent WorkBuddy (@WorkBuddy_AI)",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.737278",
+    "last_seen": "2026-12-16T19:36:32.737278"
+  },
+  "d6bc66ccf7a7ba1d431018b6592e7fb6": {
+    "title": "AI use is accelerating. So is the gap between companies.（OpenAI 企业 AI 报告：前沿企业人均用量达普通企业 8.1 倍）",
+    "source": "AI HOT: OpenAI 官网动态",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.737373",
+    "last_seen": "2026-12-16T19:36:32.737373"
+  },
+  "a49f7badbacfe9d8d697acdae2c6cff8": {
+    "title": "Nvidia reportedly pauses AI chip shipments to China（Nvidia 据报道暂停向中国出口部分 AI 芯片）",
+    "source": "AI HOT: TechCrunch：AI（RSS）",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.738571",
+    "last_seen": "2026-12-16T19:36:32.738571"
+  },
+  "e5555a71b0af5f0b8f6f8535931c2fe2": {
+    "title": "This developer got a real college diploma while an AI agent handled his coursework and exams（开发者 Riley Walz 让 AI 智能体替他完成",
+    "source": "AI HOT: The Decoder：AI News（RSS）",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:32.738632",
+    "last_seen": "2026-12-16T19:36:32.738632"
+  },
+  "0256cb663c85d08e0fd9f759b1f28e88": {
+    "title": "A new kind of cyberattack called AI-Hulud is targeting coding agents, per researchers at AIR Security（AI-Hulud 攻击编码智能体，约",
+    "source": "AI HOT: X：Rohan Paul (@rohanpaul_ai)",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:33.192769",
+    "last_seen": "2026-12-16T19:36:33.192769"
+  },
+  "e936df628543d7d93f36a1a8d84449bb": {
+    "title": "v1.2.0（llama.cpp v1.2.0 发布：新增多款模型支持，MoE 缓存与 Llama Chat 大改）",
+    "source": "AI HOT: llama.cpp Releases",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:33.192816",
+    "last_seen": "2026-12-16T19:36:33.192816"
+  },
+  "202577e4ab3b09f51cc18cec7d40c3e7": {
+    "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs（Google DeepMind 发布音乐模型 ",
+    "source": "AI HOT: The Decoder：AI News（RSS）",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:33.192838",
+    "last_seen": "2026-12-16T19:36:33.192838"
+  },
+  "6b2f9d7a3f46ed25454d3808e1f57e83": {
+    "title": "95 后男子搭建“AI 一键脱衣”网站，获刑 7 年（95后男子搭建“AI一键脱衣”网站，一审获刑7年并处罚金60万元）",
+    "source": "AI HOT: IT之家·人工智能",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:33.192855",
+    "last_seen": "2026-12-16T19:36:33.192855"
+  },
+  "fe319f51295aa2a34f6dc1aaa5dfdb63": {
+    "title": "WSJ：中国军方采购网站79次求购受出口管制AI芯片",
+    "source": "AI HOT: X：Rohan Paul (@rohanpaul_ai)",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:33.192868",
+    "last_seen": "2026-12-16T19:36:33.192868"
+  },
+  "097590932c6439ebe1e69c836784cb33": {
+    "title": "The collapse of shared reality | Yuval Noah Harari, Maria Ressa & Carole Cadwalladr",
+    "source": "YouTube · Yuval Noah Harari Official",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317097",
+    "last_seen": "2026-12-16T19:36:37.317097"
+  },
+  "10ede80a7bb610d6572196f5e9ff432d": {
+    "title": "One dev, a new language, three months: the story of Exact",
+    "source": "The Pragmatic Engineer (Gergely Orosz)",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317127",
+    "last_seen": "2026-12-16T19:36:37.317127"
+  },
+  "d89d5478f770ca4e50cb473fbb132797": {
+    "title": "datasette 1.0a49",
+    "source": "Simon Willison Weblog",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317141",
+    "last_seen": "2026-12-16T19:36:37.317141"
+  },
+  "b731536a4bb7d5e8083a0f44ca4a3fc9": {
+    "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+    "source": "Latent Space (AINews & Essays)",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317154",
+    "last_seen": "2026-12-16T19:36:37.317154"
+  },
+  "d06dbc83158265ee7d2f2b4c1bdd477b": {
+    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+    "source": "Simon Willison Weblog",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317167",
+    "last_seen": "2026-12-16T19:36:37.317167"
+  },
+  "029edcf749ceb0a90ae9677e75578356": {
+    "title": "datasette-agent-sandbox-sprites 0.1a0",
+    "source": "Simon Willison Weblog",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317178",
+    "last_seen": "2026-12-16T19:36:37.317178"
+  },
+  "7b5e3c6e0d470d35c17a064b26ad12cb": {
+    "title": "datasette-agent-sandbox 0.1a0",
+    "source": "Simon Willison Weblog",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317188",
+    "last_seen": "2026-12-16T19:36:37.317188"
+  },
+  "f8690d0833257a8bee3babaf71e61df9": {
+    "title": "datasette-secrets 0.3a1",
+    "source": "Simon Willison Weblog",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317198",
+    "last_seen": "2026-12-16T19:36:37.317198"
+  },
+  "bf4d09573c404d99003c241eb77da6af": {
+    "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+    "source": "Latent Space (AINews & Essays)",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317212",
+    "last_seen": "2026-12-16T19:36:37.317212"
+  },
+  "8b0c7841f33f0b87fe2216a87855cc9f": {
+    "title": "Can We Just Suck the Bad Stuff out of the Air? | Actually Possible | TED",
+    "source": "YouTube · TED Talks",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317224",
+    "last_seen": "2026-12-16T19:36:37.317224"
+  },
+  "a00904a5175955d153e941248916ff93": {
+    "title": "Ask HN: How do I stop getting dumber",
+    "source": "Simon Willison Weblog",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317234",
+    "last_seen": "2026-12-16T19:36:37.317234"
+  },
+  "9c203eb0c1d17d99cf2440400c252fc5": {
+    "title": "Alan Waxman on Power, Chips, and the Capital Behind the AI Boom",
+    "source": "YouTube · a16z",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317246",
+    "last_seen": "2026-12-16T19:36:37.317246"
+  },
+  "166ad6fb9fa3c094b2f8701ebd3e7a8c": {
+    "title": "How DoorDash Is Building For The Agentic Era",
+    "source": "YouTube · Y Combinator",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317256",
+    "last_seen": "2026-12-16T19:36:37.317256"
+  },
+  "ff4f73d3b54aecc08708d8222e320ce4": {
+    "title": "Can you trust Hugging Face downloads as a metric of success?",
+    "source": "Interconnects (Nathan Lambert)",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317267",
+    "last_seen": "2026-12-16T19:36:37.317267"
+  },
+  "056f16ff6aea2b5e5d10758000597ae5": {
+    "title": "How to Take Care of Rabbits",
+    "source": "Noahpinion (Noah Smith)",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317278",
+    "last_seen": "2026-12-16T19:36:37.317278"
+  },
+  "121283644c3fade2c5e170fcf7919f2f": {
+    "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+    "source": "Latent Space (AINews & Essays)",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317291",
+    "last_seen": "2026-12-16T19:36:37.317291"
+  },
+  "735f556f9e8de6bad46b5d080cd0d421": {
+    "title": "AI Is Booming. Here’s Who Should Profit | Brian Janous | TED",
+    "source": "YouTube · TED Talks",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:37.317303",
+    "last_seen": "2026-12-16T19:36:37.317303"
+  },
+  "eb20ff2f0384cd27c2b64cec9b2dd801": {
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.045833",
+    "last_seen": "2026-12-16T19:36:45.045833"
+  },
+  "5882947c2c959fe1ededb80244353c8f": {
+    "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.045931",
+    "last_seen": "2026-12-16T19:36:45.045931"
+  },
+  "a7e0ebe4cc6cda3f0d1e2c6f314acc30": {
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046004",
+    "last_seen": "2026-12-16T19:36:45.046004"
+  },
+  "4394669b9b53dbfc0001b69241e72af9": {
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046065",
+    "last_seen": "2026-12-16T19:36:45.046065"
+  },
+  "d682334068d583a545d0c297ac81d859": {
+    "title": "AI attack tools are making margin calls on tech debt",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046123",
+    "last_seen": "2026-12-16T19:36:45.046123"
+  },
+  "59217ff160d7a4c1feab6fc0feab1034": {
+    "title": "OpenPilot 1.0",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046174",
+    "last_seen": "2026-12-16T19:36:45.046174"
+  },
+  "b9c52e17a5bd7a2b5bdea489593b470a": {
+    "title": "Myths of Maths: The Golden Ratio",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046235",
+    "last_seen": "2026-12-16T19:36:45.046235"
+  },
+  "8386e9012a9977394368d9b199958d2a": {
+    "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046287",
+    "last_seen": "2026-12-16T19:36:45.046287"
+  },
+  "023e2bbf7d59d5b46f50af74ceeb395c": {
+    "title": "Gemini Decision 2",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046335",
+    "last_seen": "2026-12-16T19:36:45.046335"
+  },
+  "f20350b797361e3b83a0fb6efbefd1b5": {
+    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046453",
+    "last_seen": "2026-12-16T19:36:45.046453"
+  },
+  "76d3ba46e120d2386b1ac38ecdfe8e0e": {
+    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046506",
+    "last_seen": "2026-12-16T19:36:45.046506"
+  },
+  "c2cf74917799d9078d944f974d9380f7": {
+    "title": "I figured out how to handle cell phones in my classroom",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046558",
+    "last_seen": "2026-12-16T19:36:45.046558"
+  },
+  "b5e78d760f32dca29d0bdd5f19f1ed2c": {
+    "title": "New Number Theory Results",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046608",
+    "last_seen": "2026-12-16T19:36:45.046608"
+  },
+  "503e190c9267a6c070925d9ecf31b34e": {
+    "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046662",
+    "last_seen": "2026-12-16T19:36:45.046662"
+  },
+  "2228242b77a9f747f59f9274f84efeab": {
+    "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046726",
+    "last_seen": "2026-12-16T19:36:45.046726"
+  },
+  "90a4158da1f4b543e6fea69a33f1f867": {
+    "title": "Way faster lossless compression with LLMs",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046776",
+    "last_seen": "2026-12-16T19:36:45.046776"
+  },
+  "6a68c300ddc0bad5e2130a6cca6a8ddc": {
+    "title": "We call upon Congress to protect open source and open-weight A.I.",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046829",
+    "last_seen": "2026-12-16T19:36:45.046829"
+  },
+  "a406bcbe01dec5e8c908e4b070c6dadd": {
+    "title": "A one-instruction set computer (OISC)",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046878",
+    "last_seen": "2026-12-16T19:36:45.046878"
+  },
+  "a0a3c8802733b37bf8abbd2a1f8c5f85": {
+    "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046937",
+    "last_seen": "2026-12-16T19:36:45.046937"
+  },
+  "f9083e1d921a1a7a34a706f778179b41": {
+    "title": "The 'magical' Shell history: Atuin",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.046994",
+    "last_seen": "2026-12-16T19:36:45.046994"
+  },
+  "ea1c0f2919b99b2e4373d265d6acb68c": {
+    "title": "Fiat EV for €9990",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.047053",
+    "last_seen": "2026-12-16T19:36:45.047053"
+  },
+  "08b43677990846c6c68a9577bbfcf9c9": {
+    "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.047108",
+    "last_seen": "2026-12-16T19:36:45.047108"
+  },
+  "4984c15e7538b6a57e383d8b986a5f5b": {
+    "title": "Go Contributions in the LLM Era",
+    "source": "HackerNews",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.047163",
+    "last_seen": "2026-12-16T19:36:45.047163"
+  },
+  "298e1118460d23b7d5c409e50f7c0e9b": {
+    "title": "特朗普突然结束发言说我要走了",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761101",
+    "last_seen": "2026-12-16T19:36:45.761101"
+  },
+  "d91e37a34281f123934faf66b4349f91": {
+    "title": "10字辞职信女教师现状",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761206",
+    "last_seen": "2026-12-16T19:36:45.761206"
+  },
+  "db7b9267abc6ad2a5fe6ca097f1e9dda": {
+    "title": "G20迈阿密峰会多拉尔宣言",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761268",
+    "last_seen": "2026-12-16T19:36:45.761268"
+  },
+  "7417d12250b7eab870d6049a418b1618": {
+    "title": "问界新M7售价28.98万起",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761314",
+    "last_seen": "2026-12-16T19:36:45.761314"
+  },
+  "e5fd839ce41d241ab15ff4cd397295ea": {
+    "title": "中方回应巴西拒绝联署G20宣言",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761354",
+    "last_seen": "2026-12-16T19:36:45.761354"
+  },
+  "c1c0b5ec8c607b72fb0c1500bde55d79": {
+    "title": "苏翊鸣夸全红婵滑雪有天赋",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761393",
+    "last_seen": "2026-12-16T19:36:45.761393"
+  },
+  "65096be958165655e4adf1b2d9c3ad90": {
+    "title": "国剧盛典红毯",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761428",
+    "last_seen": "2026-12-16T19:36:45.761428"
+  },
+  "b02700b102b12be5e2c34960e9111e61": {
+    "title": "纳米海绵释放微塑料不能洗碗系谣言",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761465",
+    "last_seen": "2026-12-16T19:36:45.761465"
+  },
+  "70e687f7138301da1dae319182e62019": {
+    "title": "国剧盛典内场",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761498",
+    "last_seen": "2026-12-16T19:36:45.761498"
+  },
+  "bf47d8d9000528d0b7bebaee96d69ecf": {
+    "title": "NBA回应莫兰特约基奇冲突",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761546",
+    "last_seen": "2026-12-16T19:36:45.761546"
+  },
+  "f79deeea1b779be0149960e57978047f": {
+    "title": "复联5下线角色",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761601",
+    "last_seen": "2026-12-16T19:36:45.761601"
+  },
+  "997dd934dd6fc8a5bef4a381dd0fd908": {
+    "title": "荣耀官宣送十亿用户回馈活动",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761646",
+    "last_seen": "2026-12-16T19:36:45.761646"
+  },
+  "4425e3263dda70694d677750bff761f6": {
+    "title": "法拍房从9千套飙至79.6万套",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761688",
+    "last_seen": "2026-12-16T19:36:45.761688"
+  },
+  "16eea7cda1375ce563552a0867357915": {
+    "title": "五六个小时被理解成30个小时",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761729",
+    "last_seen": "2026-12-16T19:36:45.761729"
+  },
+  "81359e072a421006fc44b37975e38cff": {
+    "title": "许飞助理退回双人照",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761764",
+    "last_seen": "2026-12-16T19:36:45.761764"
+  },
+  "205b9a5cfc05b099032f696f6cd1917b": {
+    "title": "贾冰路人缘",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761799",
+    "last_seen": "2026-12-16T19:36:45.761799"
+  },
+  "3d67190ea8c5016c8d11c0db650a6033": {
+    "title": "GPT6.3回答如何毁掉年轻人",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761837",
+    "last_seen": "2026-12-16T19:36:45.761837"
+  },
+  "ab1ab7dbf46075b1086adb0195ad103a": {
+    "title": "向太回应没去霍启山娜然婚礼酒会",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761887",
+    "last_seen": "2026-12-16T19:36:45.761887"
+  },
+  "0302cdddc5f3febf8ce046a61df12216": {
+    "title": "生二胎心脏停跳丈夫未陪产女子发声",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761931",
+    "last_seen": "2026-12-16T19:36:45.761931"
+  },
+  "30816f4b76990714580f18371d8d35a4": {
+    "title": "章若楠商业价值第二",
+    "source": "微博热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:45.761968",
+    "last_seen": "2026-12-16T19:36:45.761968"
+  },
+  "e0306a7a929638fcae193acd89f5f62b": {
+    "title": "以后，人们不再为了效率，去牺牲艺术。",
+    "source": "B站全站热门",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.193637",
+    "last_seen": "2026-12-16T19:36:46.193637"
+  },
+  "77f1b240335af6d900e802c1e93a229b": {
+    "title": "《复联5》无剧透点评！哈哈！",
+    "source": "B站全站热门",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.193670",
+    "last_seen": "2026-12-16T19:36:46.193670"
+  },
+  "410bd7d21584fca895e1bd6eb5cd2fed": {
+    "title": "Roblox 可怕故事，霍布",
+    "source": "B站全站热门",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.193686",
+    "last_seen": "2026-12-16T19:36:46.193686"
+  },
+  "59e48baad105824a58d384139f456cf7": {
+    "title": "精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】",
+    "source": "B站全站热门",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.193700",
+    "last_seen": "2026-12-16T19:36:46.193700"
+  },
+  "9a68baf1fa90c7397bbc25ea3f7fa931": {
+    "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
+    "source": "B站全站热门",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.193713",
+    "last_seen": "2026-12-16T19:36:46.193713"
+  },
+  "e8420a7df9254123b73c1f5b57b6ad4f": {
+    "title": "我高先生一尺身，先生高我一昆仑",
+    "source": "B站全站热门",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.193726",
+    "last_seen": "2026-12-16T19:36:46.193726"
+  },
+  "537d567beda5891435fa00915585606a": {
+    "title": "《蓝色星原：旅谣》源千代PV | 此身此刃",
+    "source": "B站全站热门",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.193738",
+    "last_seen": "2026-12-16T19:36:46.193738"
+  },
+  "ead0c3866eb15006e63634ce6a67c9fe": {
+    "title": "混乱稀碎！《复联5》看完主观评价！电影到底如何？",
+    "source": "B站全站热门",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.193750",
+    "last_seen": "2026-12-16T19:36:46.193750"
+  },
+  "2b6da340d377bea9de367572487a4aa8": {
+    "title": "习近平主席为全球增长提供重要指引",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457374",
+    "last_seen": "2026-12-16T19:36:46.457374"
+  },
+  "4b28bd5131c4ad84fa1b594cc511ad4b": {
+    "title": "毛宁发布中美元首合照",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457471",
+    "last_seen": "2026-12-16T19:36:46.457471"
+  },
+  "d0a0f4c5378639fa2e8eaa68c77e1a29": {
+    "title": "高市被提醒想想蘑菇云下曾发生什么",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457515",
+    "last_seen": "2026-12-16T19:36:46.457515"
+  },
+  "75a11e6e3f6f8a2cdc05a886484f295e": {
+    "title": "经济全球化仍是时代大势",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457551",
+    "last_seen": "2026-12-16T19:36:46.457551"
+  },
+  "a420972e166c8b36a0832f7f90387755": {
+    "title": "外交部回应巴西拒绝联署G20宣言",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457587",
+    "last_seen": "2026-12-16T19:36:46.457587"
+  },
+  "7bc6ddba44a2df6d6280ab94033fe236": {
+    "title": "世界那么大我想去看看辞职老师现状",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457619",
+    "last_seen": "2026-12-16T19:36:46.457619"
+  },
+  "95e3e5c0b9831a124987e5e690748308": {
+    "title": "特朗普点名赖清德 “台独”遭暴击",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457651",
+    "last_seen": "2026-12-16T19:36:46.457651"
+  },
+  "94abc0e970119cabef4d5d8c273001a5": {
+    "title": "说好的冬季气温偏高 怎么最近那么冷",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457683",
+    "last_seen": "2026-12-16T19:36:46.457683"
+  },
+  "4f2c7d73acdc93edac2af4ac7773d96f": {
+    "title": "小伙甲状腺术后狂飙英文 医生：正常",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457738",
+    "last_seen": "2026-12-16T19:36:46.457738"
+  },
+  "8b8fce5e17706c93e8bd2f85475ddb1e": {
+    "title": "G20经贸合作在全球形成良好示范效应",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457810",
+    "last_seen": "2026-12-16T19:36:46.457810"
+  },
+  "7f400c27e179183c981217dfe97fe6a1": {
+    "title": "中方回应中日领导人在G20简短交谈",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457854",
+    "last_seen": "2026-12-16T19:36:46.457854"
+  },
+  "bd47740a3ddf4ec75350e2d46bc96d6d": {
+    "title": "网传“河南濮阳地震”不实",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457889",
+    "last_seen": "2026-12-16T19:36:46.457889"
+  },
+  "e27826093715d16760ad3bbe47a5b82a": {
+    "title": "男子零下25度穿短袖游长白山雪岭",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457922",
+    "last_seen": "2026-12-16T19:36:46.457922"
+  },
+  "884940f985017017b5ae964e7b2d0c9e": {
+    "title": "中国夫妇极限撤离马尔代夫",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457953",
+    "last_seen": "2026-12-16T19:36:46.457953"
+  },
+  "16b4ba5d0d5d29abdd4a9735ea1bcca8": {
+    "title": "误将1200元付成12000元被店主拉黑",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.457988",
+    "last_seen": "2026-12-16T19:36:46.457988"
+  },
+  "605fb01c3f2f0eb14597d26923b68c68": {
+    "title": "普京首次透露参与俄罗斯国歌创作",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.458019",
+    "last_seen": "2026-12-16T19:36:46.458019"
+  },
+  "7a03319a5bf5f45cb58032cc5e647cc9": {
+    "title": "收养的男孩叛逆 还该继续养吗",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.458051",
+    "last_seen": "2026-12-16T19:36:46.458051"
+  },
+  "9848e3261a244b1ce74e19bc558a4a16": {
+    "title": "名创优品道歉",
+    "source": "百度热搜",
+    "seen_count": 1,
+    "first_seen": "2026-12-16T19:36:46.458081",
+    "last_seen": "2026-12-16T19:36:46.458081"
   }
 }
