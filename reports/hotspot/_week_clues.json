@@ -3574,11 +3574,11 @@
   "W-46-01": {
     "topic": "中国开源大模型异构算力突围与本地工具链普惠化（DeepSeek-V4.1-Flash × llama.cpp v1.2.0 · 承接 W-45-06）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-16",
-    "days": 2,
+    "last_updated": "2026-12-17",
+    "days": 3,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "Artificial Analysis 实测 DeepSeek-V4.1-Flash-1214 编程智能体指数暴涨 +12 分至 49 分追平开源榜首（Intelligence 41）；llama.cpp v1.2.0 原生内置 MCP 与图内 MoE 缓存"
+    "latest_note": "Perplexity 基于智谱 GLM-5.3-Flash 以 MIT 协议开源 321B Hydra 1 Flash（$0.09-$0.15/任务）；Freefall（23.4k⭐）/Opensky/DeskDive 24h 内开源复刻 OpenAI Skydive；DeepSeek 首投 95 后具身智能创业者（理格万物）"
   },
   "W-46-02": {
     "topic": "AI 训练语料合法化掠夺战：物理扫书销毁与破产企业员工数据买断（Meta Project Vellum × Google/Spirit 案）",
@@ -3592,65 +3592,65 @@
   "W-46-03": {
     "topic": "企业级 Agent 落地现实检验与新架构分叉（RadAIBench × Gemini Decision 2 × Exact · 承接 W-45-04/11）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-16",
-    "days": 2,
+    "last_updated": "2026-12-17",
+    "days": 3,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "RadAIBench 证实 8 款模型完整 CT 报告失误 81.4%-95.7% 登顶 HN #1；Google 推零输出费 Gemini Decision 2（AA 决策榜 79 分）；Expo 联创 1 人 3 个月造出 Agent 原生语言 Exact"
+    "latest_note": "Block 实证 95% AI 采纳率几乎未提速交付（Angie Jones），对比 AWS 5-6人×65天重构 Bedrock；No Priors 提出 99% vs 1% 分化与强 RSI 四要素硬尺"
   },
   "W-46-04": {
     "topic": "AI 攻防自动化实战拐点、G20 迈阿密落幕与安全技术债清算（OpenAI GPT-6 Cyber × Wiz NemesIIS × Krebs · 承接 W-45-01/05）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-16",
-    "days": 2,
+    "last_updated": "2026-12-17",
+    "days": 3,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "OpenAI 动态怪机编程对 NGINX 实现 100% RCE；Wiz 还原中文黑客用 AI 90 分钟攻陷 570 台 IIS 并窃取 machineKey；TRM Labs 称朝鲜占 2026 加密失窃 83%；G20《多拉尔宣言》因巴西拒签分裂"
+    "latest_note": "DeepMind 发布 Gemini Titanium（140 个 Chromium 未知洞，限 Fairwind Beacon 准入）；Allstate 遭 AI 持续攻击、Redis 8.4MB 备份外泄、Linux Dirty Wrap 与 PgBouncer 'md5' 漏洞连爆；Andy Jassy 与 No Priors 同步预警补丁时间差死穴"
   },
   "W-46-05": {
     "topic": "多模态创作可控化与桌面/邮件代理深度渗透（Lyria 4 × OpenAI dotmail/Skydive × GPT-6.3 Astra · 承接 W-45-09）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-16",
-    "days": 2,
+    "last_updated": "2026-12-17",
+    "days": 3,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "Google 发布 Lyria 4 引入曲目蓝图与分轨局部编辑；ChatGPT Plus 开放 dotmail 代发邮件；GPT-6.3 Astra 20 分钟拼回四张交叉碎纸并接入腾讯 WorkBuddy"
+    "latest_note": "Google 推全双工 Gemini Live Duplex 1 与 NotebookLM 10 人音频；Meta Muse Video 2 揽 AA 视频榜 5 项第一；GPT-6.3 Astra 登顶 ARC-AGI-3 100% 且测出破解马赛克；腾讯混元发布 Hy Image 3.5 正式版"
   },
   "W-46-06": {
     "topic": "算力出口禁运升级与华盛顿反开源立法宪政反击（Nvidia 暂停对华发货 × OIF 联署抗击 TRACE Act · 承接 W-45-01/07）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-16",
-    "days": 2,
+    "last_updated": "2026-12-17",
+    "days": 3,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "英伟达暂停 L20/RTX Pro 5000/6000D/5500 对华发货；WSJ 曝 79 次军方关联求购；吴恩达、Yann LeCun、HF CEO 等 16+ 领袖联署致国会抵制 TRACE Act 实名 KYC（HN 858 分）"
+    "latest_note": "CBS 曝美外交电报揭露经台湾走私 $1.2B Blackwell Ultra 芯片至大陆；Anthropic Opus 5.5 涉华为昇腾 950DT 内核触发静默降级；Andy Jassy 痛批国会封杀开源法案将铸大错；Apple+Micron 签 $8.5B 美国本土内存大单"
   },
   "W-46-07": {
     "topic": "闭源科技大厂安全响应滞后与评测诚信裂缝（iOS hotd0g 零日 × Rtings 抓包固件作弊）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-16",
-    "days": 2,
+    "last_updated": "2026-12-17",
+    "days": 3,
     "status": "active",
     "intensity": "🔴演化",
-    "latest_note": "安全研究员苦等苹果 140 天未修的 iOS 15-27.3 沙箱逃逸漏洞 hotd0g 引爆 HN 2,243 分；Rtings 实锤电视固件硬编码评测机构名称作弊（HN 740 分）"
+    "latest_note": "iOS CVE-2026-86990 摄像头拒权绕过技术细节登 HN 517 分；Anthropic 41 项 Lean 证明因故意混淆源码遭数学界联名谴责；Claude Code 反滥用扫荡误封正常付费号致歉"
   },
   "W-46-08": {
     "topic": "教育文凭信用破产、认知萎缩焦虑与国内风险防御（AI 拿学位 × 防变蠢热议 × 法拍房/AI 判刑 · 承接 W-45-10/12）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-16",
-    "days": 2,
+    "last_updated": "2026-12-17",
+    "days": 3,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "开发者用 AI 通过 22 门课拿真实大学文凭，普林斯顿 130 年后重启监考；HN 与微博共振防变蠢焦虑；武汉法院重判“AI 一键脱衣”主犯 7 年罚金 60 万"
+    "latest_note": "欧盟对 TikTok 开出创纪录 19.1 亿欧元成瘾设计罚单；Google 付 $1B 与 FTC 和解允全球学校退出 AI 搜索；国内劲牌官宣 4.5 天工作制+全员涨薪 6000 元+不因 AI 裁员引爆全网共鸣"
   },
   "W-46-09": {
     "topic": "AI 重资本融资消化不良、补贴退潮与美股定价剧烈分化（Alan Waxman S-2 × ThePricer × NVDA/ORCL · 承接 W-45-11/13）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-16",
-    "days": 2,
+    "last_updated": "2026-12-17",
+    "days": 3,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "Sixth Street CEO 曝约 $200B 芯片积压仓库与 6% 银行建设贷卡壳；ThePricer 曝高配助手达 $20/分钟；12 月 15 日美股 NVDA 跌 6.52% 至 $119.22，ORCL 凭 OCI +146% 逆涨 11.46%"
+    "latest_note": "Andy Jassy 拆解亚马逊 $220B CapEx 双轨回本账与 $580B 积压订单（AWS AI 破 $25B ARR）；阿里 MaaS ARR 破 300 亿元提前 3 个月达标；12 月 16 日美股半导体大反弹，AMD 飙涨 +9.30% 至 $454.45"
   },
   "W-46-10": {
     "topic": "共享现实崩塌、信任迁移至算法与算力地缘不对称（Harari × Maria Ressa 伦敦对谈 S-1）",
@@ -3664,10 +3664,19 @@
   "W-46-11": {
     "topic": "AI 加速基础科学与端到端物理世界里程碑（Gemini 4 Antigravity 科研 × OpenPilot 1.0）",
     "first_seen": "2026-12-16",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
+    "days": 2,
+    "status": "active",
+    "intensity": "🔴演化",
+    "latest_note": "Anthropic 41 项数论猜想通过 MIT 1,457 万行 Lean 内核校验；Amazon Science 用 LLM 数天完成 mlkem-native 机器码级形式化验证；No Priors 预判形式化验证与零样本 CAD 重塑软件与制造"
+  },
+  "W-46-12": {
+    "topic": "全球数字公地解体、国家监听立法与前沿 AI 司法禁令围剿（Anna's Archive 终结 × 加拿大 C-22 法案 × 四州总检察长诉讼）",
+    "first_seen": "2026-12-17",
+    "last_updated": "2026-12-17",
     "days": 1,
     "status": "active",
-    "intensity": "🟡新现",
-    "latest_note": "Google 展示 Gemini 4 + Antigravity 落地 Lean 4 3D 量子存储证明与 800+ 湿实验合成酶；comma.ai 十年磨剑发布单一端到端模型 OpenPilot 1.0（HN 912 分）"
+    "intensity": "🔴新现",
+    "latest_note": "Anna's Archive 服务器遭封锁宣布终结（HN 3,504 分）；加拿大 Bill C-22 生效迫使 Windscribe 等撤离（HN 1,975 分）；美国四州总检察长联合前 OpenAI/Anthropic 研究员宣誓证词起诉中美 9 大 AI 机构求冻结高风险模型发布"
   }
 }
