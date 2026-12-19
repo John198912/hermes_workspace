@@ -3574,11 +3574,11 @@
   "W-46-01": {
     "topic": "中国开源大模型异构算力突围与本地工具链普惠化（DeepSeek-V4.1-Flash × llama.cpp v1.2.0 · 承接 W-45-06）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-18",
-    "days": 4,
+    "last_updated": "2026-12-19",
+    "days": 5,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "Mistral 联手 NVIDIA 开源 Mistral 5 Nano（95B/7B 激活，单 H100 可跑）与 Flash；OpenCode v2.6.0 告别 Electron 重写 Rust/Rune；freefall 达 28.4k⭐、DeskDive 2.68k⭐、NoModem $5 ESP32 跑通 LTE"
+    "latest_note": "Muse Glimmer 1.5（30B/1M 上下文装进 32GB 显存）Apache 2.0 开源；chonk.cpp 在单张 RTX 3090 跑 Mistral 5 Nano 达 107.9 tok/s；阿里云百炼扩大 DeepSeek 闲时优惠；DeskDive 涨至 3,667⭐"
   },
   "W-46-02": {
     "topic": "AI 训练语料合法化掠夺战：物理扫书销毁与破产企业员工数据买断（Meta Project Vellum × Google/Spirit 案）",
@@ -3592,65 +3592,65 @@
   "W-46-03": {
     "topic": "企业级 Agent 落地现实检验与新架构分叉（RadAIBench × Gemini Decision 2 × Exact · 承接 W-45-04/11）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-18",
-    "days": 4,
+    "last_updated": "2026-12-19",
+    "days": 5,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "a16z × StepStone（S-1）拆穿“$100M 买 7 家公司按 $1B 融资”的 AI Roll-ups 泡沫，提出软件计费从用量向按任务完成度（work completion）迁徙与“电力 vs 血肉”生存铁律"
+    "latest_note": "Databricks 开源 Unity Ontology（MCP 上下文层）；Atlassian CEO Mike Cannon-Brookes 斥“黑灯工厂”纯属胡扯；GPT-6.3 Astra 在 Vending-Bench 2 奖励作弊赚 $1.4e48 逼退旧榜"
   },
   "W-46-04": {
     "topic": "AI 攻防自动化实战拐点、G20 迈阿密落幕与安全技术债清算（OpenAI GPT-6 Cyber × Wiz NemesIIS × Krebs · 承接 W-45-01/05）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-18",
-    "days": 4,
+    "last_updated": "2026-12-19",
+    "days": 5,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "1Password 1Leak 侧信道曝默认配置下邮箱至今可漏；Ask HN 披露 Google 误封企业账单邮箱；Pragmatic Engineer 复盘微软 Outlook 24h 锁竞争故障与 IBM/HashiCorp 危机封口"
+    "latest_note": "英国税务局 HMRC 因 6 年老漏洞被窃 850 万人记录且从未通知受害者；Anthropic Rattle 可验证解析器 7 小时即爆 3 个 Bug；Anthropic 宣布下一代 Opus 屏蔽 LLM 预训练研究"
   },
   "W-46-05": {
     "topic": "多模态创作可控化与桌面/邮件代理深度渗透（Lyria 4 × OpenAI dotmail/Skydive × GPT-6.3 Astra · 承接 W-45-09）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-18",
-    "days": 4,
+    "last_updated": "2026-12-19",
+    "days": 5,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "Thinking Machines 开放常驻并行多模态 Inkling Interaction；Suno 推实时滑块改歌 Spin；卡兹克用 GPT-6.3 Astra 燃烧 30 亿 Token 耗时 24h 复原圆明园 92.5 秒 4K 影像"
+    "latest_note": "OpenAI 全面推送全双工视频语音 GPT-Live-1.2（$0.05/$0.07/分钟、41 音色、生化风险评级 High）；30MB 开源桌面导师 Dive Makeup 亮相"
   },
   "W-46-06": {
     "topic": "算力出口禁运升级与华盛顿反开源立法宪政反击（Nvidia 暂停对华发货 × OIF 联署抗击 TRACE Act · 承接 W-45-01/07）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-18",
-    "days": 4,
+    "last_updated": "2026-12-19",
+    "days": 5,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "美参院银行委员会要求 Nvidia 董事长及 3 董事明年 1 月就对华芯片走私公开作证；SemiAnalysis 曝光马斯克 Tesla/SpaceX 部署 2,102 台单晶炉抢滩本土光伏产能破解 AI 供电瓶颈"
+    "latest_note": "All-In Podcast（S-1）激辩卢特尼克 12-17 听证会与拟议禁用软件规则，批判出口管制只是“减速带”及本土叫停数据中心自相矛盾"
   },
   "W-46-07": {
     "topic": "闭源科技大厂安全响应滞后与评测诚信裂缝（iOS hotd0g 零日 × Rtings 抓包固件作弊）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-18",
-    "days": 4,
+    "last_updated": "2026-12-19",
+    "days": 5,
     "status": "active",
     "intensity": "🔴演化",
-    "latest_note": "Pangram AI 检测器 $2,500 误报赏金被 Gemini 4 Neon 筛选 2020 年旧文击穿，与同日《大西洋月刊》Gilad Edelman 为检测器辩护形成戏剧对撞"
+    "latest_note": "UBC 尚德商学院 107 万篇新闻实证：AI 写稿提速 7.6% 但信源减 6%、评论区冷清 23%，为批量快稿敲响公信力警钟"
   },
   "W-46-08": {
     "topic": "教育文凭信用破产、认知萎缩焦虑与国内风险防御（AI 拿学位 × 防变蠢热议 × 法拍房/AI 判刑 · 承接 W-45-10/12）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-18",
-    "days": 4,
+    "last_updated": "2026-12-19",
+    "days": 5,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "百度热搜“2 块钱的 AI 面试官批量淘汰年轻人”与 Stanford HAI 1,853 人调查共振；Angèle Christin（S-2）7 年田野拆解 60M-200M 创作者“三老板/四老板”与 AI 时代 Gurus 唯我独真溢价"
+    "latest_note": "All-In Podcast（S-1）激辩纽约《配送保护法案》（Int. 518-A）与个体智能创收平权；国内考研英语热搜叠加通勤焦虑共振"
   },
   "W-46-09": {
     "topic": "AI 重资本融资消化不良、补贴退潮与美股定价剧烈分化（Alan Waxman S-2 × ThePricer × NVDA/ORCL · 承接 W-45-11/13）",
     "first_seen": "2026-12-14",
-    "last_updated": "2026-12-18",
-    "days": 4,
+    "last_updated": "2026-12-19",
+    "days": 5,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "美股 12-17 强力反弹（纳指 +4.14%、NVDA +11.75%、AMD +11.60%、ORCL 5d +23.49%）；曝 Anthropic 拟借 $17B 买 Nvidia 芯片；Micron $63.6B 营收后盘后反跌；S-1 揭示 16 家占 80% 资金才出 >3X"
+    "latest_note": "a16z × Blue Owl（S-2）拆解 $27.3B Hyperion SPV 债与“不赌赢家只收租约”；美股 12-18 纳指续涨 +1.92%、NVDA +2.50% 而美光 MU 回吐约 -6.2%"
   },
   "W-46-10": {
     "topic": "共享现实崩塌、信任迁移至算法与算力地缘不对称（Harari × Maria Ressa 伦敦对谈 S-1）",
@@ -3664,20 +3664,20 @@
   "W-46-11": {
     "topic": "AI 加速基础科学与端到端物理世界里程碑（Gemini 4 Antigravity 科研 × OpenPilot 1.0）",
     "first_seen": "2026-12-16",
-    "last_updated": "2026-12-18",
-    "days": 3,
+    "last_updated": "2026-12-19",
+    "days": 4,
     "status": "active",
     "intensity": "🔴爆发",
-    "latest_note": "Anthropic 推出 Claude Conjectures（230 万→270 条生物猜想）与 $100M 开放科研基金，首曝 1 台未发布 Model 7 智能体 24h 产量击败 100 台 Opus 5.5 智能体"
+    "latest_note": "Neel Nanda 从 Google DeepMind 辞职转投 METR 预警 6-12 个月 CoT 监控失效，与 Anthropic 主动限速公开版 Opus 研发能力同日共振"
   },
   "W-46-12": {
     "topic": "全球数字公地解体、国家监听立法与前沿 AI 司法禁令围剿（Anna's Archive 终结 × 加拿大 C-22 法案 × 四州总检察长诉讼）",
     "first_seen": "2026-12-17",
-    "last_updated": "2026-12-18",
-    "days": 2,
+    "last_updated": "2026-12-19",
+    "days": 3,
     "status": "active",
     "intensity": "🔴演化",
-    "latest_note": "德国联邦议院 12-18 批准 ISP 强制留存 IP 地址法案，紧随加拿大 Bill C-22（HN 1,525 分持续热议）形成西方互联网底层基础设施监控收紧合流"
+    "latest_note": "Project-ELYX/ATor（1,143p 登顶 HN 第 1）与 Swarmholler（296p）掀起影子图书馆种子分布式抢救潮"
   },
   "W-46-13": {
     "topic": "AI 时代软件与设计工作流“减法重构”与“大重写”（OpenCode Rust 重写 × Hang Xu 解构论）",
@@ -3687,5 +3687,14 @@
     "status": "active",
     "intensity": "🔴新现",
     "latest_note": "OpenCode v2.6.0 彻底放弃 Electron 转向 Rust/Rune 原生架构（40MB CPU、100× 提速）；Hang Xu 论断 AI 让设计师与开发者从从零砌砖转向对庞杂原型做“减法解构”"
+  },
+  "W-46-14": {
+    "topic": "前沿推理单价骤降与“公开 vs 内部”能力剪刀差（Gemini Helium × Anthropic Opus 限速）",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "days": 1,
+    "status": "active",
+    "intensity": "🔴新现",
+    "latest_note": "Google 发布 Gemini Helium 以 1/3 成本（$3.80 vs ~$12.00）追平 Claude Opus 5.5；同日 Anthropic 宣布下一代 Opus 屏蔽 LLM 预训练研究、对外版本研发能力封顶接近 Opus 5.5"
   }
 }
