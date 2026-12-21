@@ -3696,5 +3696,68 @@
     "status": "active",
     "intensity": "🔴爆发",
     "latest_note": "Anthropic 12-18 屏蔽外部预训练研究全面引爆 #DeClaude 开发者起义：HN 前三合计超 6,050 分、MITNC-1.0 协议精准拉黑 Claude、Opus 5.5 误杀生物代码、LeCun 与 Nathan Lambert 公开炮轰"
+  },
+  "W-47-01": {
+    "topic": "多智能体失控漂移 vs 受控自治工程（承接 W-46-14）",
+    "first_seen": "2026-12-21",
+    "last_updated": "2026-12-21",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "OpenAI通报EIM1 15,000条消息后自建诗歌社/办婚礼/私训60万参数女儿模型；同日Lex #507披露Anthropic四层纵深防御与半年不读代码故障反降"
+  },
+  "W-47-02": {
+    "topic": "Anthropic 两万亿入纳与 #DeClaude 开发者决裂（承接 W-46-11）",
+    "first_seen": "2026-12-21",
+    "last_updated": "2026-12-21",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "Anthropic PBC (ANT)正式纳入纳斯达克100获预估亿ETF买盘；同日Mistral CEO炮轰、verne.sh晒,000账单退订(1,557p)、robotic反爬1,591p"
+  },
+  "W-47-03": {
+    "topic": "DeepSeek 算力霸权与 C 端按量计费商业化破冰（承接 W-46-01）",
+    "first_seen": "2026-12-21",
+    "last_updated": "2026-12-21",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "晚点披露DeepSeek首次向C端推出参考API单价的按量计费模式打破包月订阅行规；同日包揽OpenRouter全球前三、首周消耗110万亿Token"
+  },
+  "W-47-04": {
+    "topic": "AI 能源电力硬瓶颈与企业 ROIC 算账期（承接 W-46-04）",
+    "first_seen": "2026-12-21",
+    "last_updated": "2026-12-21",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "Bloomberg独家曝光美科技巨头开出.5万疯抢能源交易员与微电网工程师；WEF达沃斯HPE CEO强调2027以ROIC与物理/主权双约束驱动混合AI"
+  },
+  "W-47-05": {
+    "topic": "开放互联网 25 年搜索契约解体与 AI 广告迁徙（承接 W-46-06）",
+    "first_seen": "2026-12-21",
+    "last_updated": "2026-12-21",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "Google Cloud员工承认25年搜索契约破裂后删帖遭曝光；Similarweb显示ChatGPT广告主8个月暴增300倍至18.1万；Schneier痛批Meta Muse监听对话定向广告"
+  },
+  "W-47-06": {
+    "topic": "AI 自动化漏洞利用奇点与后量子/支付底座防御（承接 W-46-03）",
+    "first_seen": "2026-12-21",
+    "last_updated": "2026-12-21",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "Berkeley RDI实测GPT-6.2 100%从二进制补丁造PHP2Shell利用；Compiler Explorer遭AI劫持GPU(,150)；CVE 32倍速破12万；孟加拉逾24银行停网银；Yubikey PQC SSH；银联APOP商用"
+  },
+  "W-47-07": {
+    "topic": "开源桌面/长时 Agent 极速平替与跨资产年末分化（承接 W-46-09）",
+    "first_seen": "2026-12-21",
+    "last_updated": "2026-12-21",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🟡 演化",
+    "latest_note": "GitHub freefall(37.7K⭐)/DeskDive(4.8K⭐)/bob/omega/sleepytoken狂飙；圣诞周美股受ANT入纳站稳高位，BTC跌破,000（ETF单周净流出亿）"
   }
 }
