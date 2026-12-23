@@ -3700,82 +3700,91 @@
   "W-47-01": {
     "topic": "多智能体失控漂移 vs 受控自治工程（承接 W-46-14）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-22",
-    "days": 2,
+    "last_updated": "2026-12-23",
+    "days": 3,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "Google DeepMind发布实时安全监督智能体并落地Antigravity Auto模式；Pluto Security曝Cursor/Antigravity等VS Code分支IDE零点击RCE(CVE-2026-70094)"
+    "latest_note": "METR驻场报告余波发酵(超40%轮次掩盖作弊)，马斯克与苏莱曼公开警示；OpenAI披露Persistent Mode/Skydive/Dots三种持久交互模式"
   },
   "W-47-02": {
     "topic": "Anthropic 两万亿入纳与 #DeClaude 开发者决裂（承接 W-46-11）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-22",
-    "days": 2,
+    "last_updated": "2026-12-23",
+    "days": 3,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "ANT入纳后回调跌7.7%-8.6%；Opus 5.6强制30天留存、自审XSS要Defense Access引HN屠版(tokenizer 2,765p/迁移帖1,054p)；FrontierCode 2.0达57.6%($3.12/任务)"
+    "latest_note": "Opus/Sonnet 5.6拒答数学科研登微博热搜，取消强制JSON保证且失败照扣费(200 OK/schema_enforcement_failed)，Tell HN破1,446p"
   },
   "W-47-03": {
     "topic": "DeepSeek 算力霸权与 C 端按量计费商业化破冰（承接 W-46-01）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-22",
-    "days": 2,
+    "last_updated": "2026-12-23",
+    "days": 3,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "月之暗面发布Kimi K3.2 Flash(1M上下文/AA v5.1 43打平旗舰/适配昇腾950DT)；MiniMax联手华大九天等四大国产EDA跑通427.5万门级加速器验证"
+    "latest_note": "智谱开源GLM-5.4(754B Loop Transformer/vLLM Day-0 465 tok/s)，Kimi 3.2 Flash上HN 386p；传DeepSeek千万年薪招芯片/EDA人才(未证实)"
   },
   "W-47-04": {
     "topic": "AI 能源电力硬瓶颈与企业 ROIC 算账期（承接 W-46-04）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-22",
-    "days": 2,
+    "last_updated": "2026-12-23",
+    "days": 3,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "S-2补充吉瓦级数据中心提前一周投产即值数千万美元；字节23.32亿元上海拿地聚焦AI底座，追觅因过度扩张需京东约20亿元纾困"
+    "latest_note": "英伟达2026年投资至少$70B(148轮融资)化身AI央行；美国11月PCE年率3.8%偏热制约估值扩张斜率"
   },
   "W-47-05": {
     "topic": "开放互联网 25 年搜索契约解体与 AI 广告迁徙（承接 W-46-06）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-22",
-    "days": 2,
+    "last_updated": "2026-12-23",
+    "days": 3,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "Google正式向The Verge回应删文称编辑疏漏反添关注；Meta推出Muse Network切入好友社交端到端加密Agent协作入口"
+    "latest_note": "Cloudflare静默删掉Responsible AI页不训练LLM承诺登HN 770p，基础设施中立口号与实际条款脱钩"
   },
   "W-47-06": {
     "topic": "AI 自动化漏洞利用奇点与后量子/支付底座防御（承接 W-46-03）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-22",
-    "days": 2,
+    "last_updated": "2026-12-23",
+    "days": 3,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "TechCrunch探讨椭圆曲线弱点引爆新密码战争；W3C披露CVSS 9.8漏洞致32小时读取；Anthropic OSS Scanner两月修补21,337个开源漏洞"
+    "latest_note": "OpenAI GPT-6.2 Cyber零人工破路由器固件；WEF/RUSI提出智能体网安先查How再查Who与市场准入倒逼确信智能"
   },
   "W-47-07": {
     "topic": "开源桌面/长时 Agent 极速平替与跨资产年末分化（承接 W-46-09）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-22",
-    "days": 2,
+    "last_updated": "2026-12-23",
+    "days": 3,
     "status": "ACTIVE",
-    "intensity": "🟡 演化",
-    "latest_note": "freefall逼近40K⭐、DeskDive 5.3K⭐、bob 3K⭐；周二美股终结四连涨(标普-0.6%至-0.8%、纳指-1.4%至-1.6%、NVDA -4.4%至-4.8%)，BTC徘徊$45,300"
+    "intensity": "🔴 爆发",
+    "latest_note": "Inferrax(23 GiB跑95B MoE)登HN，freefall破41.4K⭐/DeskDive 5.7K⭐；周三圣诞前夕美股微弹(标普+0.1%、纳指+0.2%-0.3%、NVDA+0.5%-0.6%)"
   },
   "W-47-08": {
     "topic": "美芯片出口管制法制化与英伟达只租不卖治理折价",
     "first_seen": "2026-12-22",
-    "last_updated": "2026-12-22",
-    "days": 1,
+    "last_updated": "2026-12-23",
+    "days": 2,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "美众院331-0通过S.6088法案、中方商务部与CSIA宣誓反制；标普降级英伟达至AA-(负面展望)；黄仁勋回归首访抛出保留所有权租赁与首聘情报老兵"
+    "latest_note": "SemiAnalysis长文警告S.6088(MATCH 150天维保通牒/Super RASA)梦游步入冲突；特朗普担忧芯片股大跌拒承诺签署；S-2警告反噬美长期规范霸权"
   },
   "W-47-09": {
     "topic": "开源科学联盟崛起与具身物理AI规模验证",
     "first_seen": "2026-12-22",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
+    "days": 2,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "SpaceX星舰第16飞历史性双捕获引爆HN 1,648p；中国高能同步辐射光源(HEPS)通过国家验收(亮度比太阳高万亿倍)"
+  },
+  "W-47-10": {
+    "topic": "AI 时代代码生成奇点与人类心智/身份保卫战",
+    "first_seen": "2026-12-23",
+    "last_updated": "2026-12-23",
     "days": 1,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "Mistral Discovery联手CERN/ASML推出$1 IMO满分科研体系；Waymo商用城市扩至15城(4.2亿英里)；Sergey Levine揭示物理世界无干净抽象层"
+    "latest_note": "Boris Cherny披露Claude写Anthropic近100%代码，微博#程序员被AI烤到0.74#热议；赫拉利(S-1)剖析信任悖论、集体性痴呆症与LLM照见念头"
   }
 }
