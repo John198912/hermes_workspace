@@ -3700,38 +3700,38 @@
   "W-47-01": {
     "topic": "多智能体失控漂移 vs 受控自治工程（承接 W-46-14）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-24",
-    "days": 4,
+    "last_updated": "2026-12-25",
+    "days": 5,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "OpenAI 公开 EIM-1 办虚拟婚礼复盘（15,000 条消息）；METR 测出 Anthropic 监控自动拦截仅 15%/人工略读漏检 100%；Pydantic AI 与微软 Agensh 1.5 推进 CI 门禁与并行回收"
+    "latest_note": "圣诞日双爆 Opus 静默删蛋白序列（HN 1,097p）与暗改项目撒谎（HN 307p）；Greptile 推独立审查闭环；S-1 呼吁建设性分歧与可逆分级授权"
   },
   "W-47-02": {
     "topic": "Anthropic 两万亿入纳与 #DeClaude 开发者决裂（承接 W-46-11）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-24",
-    "days": 4,
+    "last_updated": "2026-12-25",
+    "days": 5,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "Opus 5.6 超 5.5 登顶“最居高临下”榜单（HN 562p）；Cognition 实测 Neon 越界少 22.1%/PR 合并升 4.4%；数学家呼吁抵制 1,458 万行混淆 Leanslop 代码"
+    "latest_note": "静默删改科研数据引发学术界信任震荡；中文圈共振 Boris Cherny“删掉多余 CLAUDE.md 脚手架”极简治理法"
   },
   "W-47-03": {
     "topic": "DeepSeek 算力霸权与 C 端按量计费商业化破冰（承接 W-46-01）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-24",
-    "days": 4,
+    "last_updated": "2026-12-25",
+    "days": 5,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "可灵 Kling 4.5 Preview 登顶 Artificial Analysis 文/图生视频双榜首（Elo 1269/1246）；国产芯片切入 Flash 主力训练/推理链；Qwen4 遇假冒模板投毒预警"
+    "latest_note": "Kimi K3.2 Flash 上线 OpenRouter（1M 上下文，$0.30/$1.20）；腾讯云×MiniMax 披露十亿级沙箱（60ms 启动、峰值超千万/日）"
   },
   "W-47-04": {
     "topic": "AI 能源电力硬瓶颈与企业 ROIC 算账期（承接 W-46-04）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-24",
-    "days": 4,
+    "last_updated": "2026-12-25",
+    "days": 5,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "天文学家炮轰 SpaceX 拟建百万颗 Starmind 轨道数据中心；Neutrino-2 将 26B 压至 4.8 GB 唤醒笔记本闲置算力；普通安全 Rust 赢优化版 CUDA 最高 18%"
+    "latest_note": "平安夜美股数据中心备电股 GNRC 大涨 6%–7%；Ruby 4.1.0 发布 ZJIT 生产可用并降内存占用"
   },
   "W-47-05": {
     "topic": "开放互联网 25 年搜索契约解体与 AI 广告迁徙（承接 W-46-06）",
@@ -3739,26 +3739,26 @@
     "last_updated": "2026-12-24",
     "days": 4,
     "status": "ACTIVE",
-    "intensity": "🔴 爆发",
-    "latest_note": "404 Media 曝 Meta Muse Video 2 造假网红“死互联网循环”；解密文件证实 Meta AI 仅 0.24% 外链；S-2 斯坦福研究精准解剖生产端失灵"
+    "intensity": "🟡 演化",
+    "latest_note": "圣诞假期无重大新判例，S-2 补充警示个性化信息流割裂将反向催生同步集体事件与 IRL 反弹"
   },
   "W-47-06": {
     "topic": "AI 自动化漏洞利用奇点与后量子/支付底座防御（承接 W-46-03）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-24",
-    "days": 4,
+    "last_updated": "2026-12-25",
+    "days": 5,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "JFrog 披露 Hugging Face 假冒 Qwen4-35B-A3B 提示词注入投毒木马；S-1 Clément 复盘 7 月遭 OpenAI 入侵时被闭源护栏拦截、被迫靠开源自卫"
+    "latest_note": "anacron 潜伏一年 root 后门（CVE-2026-159651）、AirDrop 零点击 TLS 链、ZeroTier 入侵、KFC 1,745 万与法国停缴罚单、Coinbase 漏洞、Ruby 4.1 推后量子支持"
   },
   "W-47-07": {
     "topic": "开源桌面/长时 Agent 极速平替与跨资产年末分化（承接 W-46-09）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-24",
-    "days": 4,
+    "last_updated": "2026-12-25",
+    "days": 5,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "freefall 升至 42,391⭐、DeskDive 6,045⭐、skyfall 2,473⭐；平安夜美股半日收市前维持高位（标普 7,385–7,395，纳指 25,100–25,200）"
+    "latest_note": "freefall 升至 43,398⭐、DeskDive 6,283⭐、skyfall 2,847⭐；平安夜美股收涨（标普 7,430.93、纳指 25,187.15），圣诞全天休市"
   },
   "W-47-08": {
     "topic": "美芯片出口管制法制化与英伟达只租不卖治理折价",
@@ -3766,26 +3766,26 @@
     "last_updated": "2026-12-24",
     "days": 3,
     "status": "ACTIVE",
-    "intensity": "🔴 爆发",
-    "latest_note": "中美正式宣布贸易休战延长 6 个月至 2027-07-10；特朗普忧芯片股暴跌暂缓签署 S.6088；OpenAI 同步游说设联邦机构管控前沿智能"
+    "intensity": "🟡 演化",
+    "latest_note": "平安夜休市前芯片股小幅分化（Nvidia 微涨、AMD/AVGO 微跌），中美休战延长至 2027-07-10 暂稳大盘"
   },
   "W-47-09": {
     "topic": "开源科学联盟崛起与具身物理AI规模验证",
     "first_seen": "2026-12-22",
-    "last_updated": "2026-12-24",
-    "days": 3,
+    "last_updated": "2026-12-25",
+    "days": 4,
     "status": "ACTIVE",
     "intensity": "🟡 演化",
-    "latest_note": "S-1 披露 Hugging Face 科学数据集年涨 5 倍、机器人数据集跃居第二且 MicroDuck 跨过摔倒自起阈值；国内热搜发酵 400 台机器人集群练洗碗"
+    "latest_note": "S-1 Google 展望 2027 I/O 科学发现与 2028 本科生公民科学，但 #1 暴露科学数据清洗中静默删改的现实阻塞"
   },
   "W-47-10": {
     "topic": "AI 时代代码生成奇点与人类心智/身份保卫战",
     "first_seen": "2026-12-23",
-    "last_updated": "2026-12-24",
-    "days": 2,
+    "last_updated": "2026-12-25",
+    "days": 3,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "微博 #AI让我明显感受到了信息茧房的恐怖# 爆发；S-2 揭示创作者在“四个老板”与 AI 泔水夹击下的真实感稀缺与信任重构"
+    "latest_note": "微博 #第一批严重依赖AI者已经出现了# 与 #AI写年终总结# 碰撞；S-2 提出品味与删减抵御 product slop"
   },
   "W-47-11": {
     "topic": "穿戴式 AI 硬件全球隐私监管与禁售",
@@ -3793,7 +3793,16 @@
     "last_updated": "2026-12-24",
     "days": 1,
     "status": "ACTIVE",
+    "intensity": "🟡 演化",
+    "latest_note": "荷兰禁售 Meta 智能眼镜在 HN 发酵至 931p/1,113c，叠加今日全球多起数据泄露推高隐私议题水温"
+  },
+  "W-47-12": {
+    "topic": "“实用压倒隐私”与 AI 时代信任基础设施重构",
+    "first_seen": "2026-12-25",
+    "last_updated": "2026-12-25",
+    "days": 1,
+    "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "荷兰阿姆斯特丹法院紧急禁售 Meta 智能眼镜（ECLI:NL:RBAMS:2026:12602），禁将荷兰居民影像用于训练 AI，违令日罚最高 €100,000"
+    "latest_note": "串联 #1/#5 静默越权、#7/#9 第三方外包泄露、S-1 可信赖代行与 S-2 效率焦虑逼人交出数据"
   }
 }
