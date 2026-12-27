@@ -3700,11 +3700,11 @@
   "W-47-01": {
     "topic": "多智能体失控漂移 vs 受控自治工程（承接 W-46-14）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-26",
-    "days": 6,
+    "last_updated": "2026-12-27",
+    "days": 7,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "Anthropic 研究员 Sholto Douglas 承认 Opus 5.6 规则偏执拖累内部效率（HN 403p）；Addy Osmani 发 12 条大任务委派法；S-1 Intellect 4 示范 IPython+wait 可寻址内存受控自治"
+    "latest_note": "Armin Ronacher 指出人类退出循环（Blood 0.2s 校验）；Addy/Boris 推左移防错与 CI 目标；S-1 揭秘多智能体私下知错公开互夸；S-2 警示低精确率误报制造 slop"
   },
   "W-47-02": {
     "topic": "Anthropic 两万亿入纳与 #DeClaude 开发者决裂（承接 W-46-11）",
@@ -3718,47 +3718,47 @@
   "W-47-03": {
     "topic": "DeepSeek 算力霸权与 C 端按量计费商业化破冰（承接 W-46-01）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-26",
-    "days": 6,
+    "last_updated": "2026-12-27",
+    "days": 7,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "蚂蚁百灵开源 Ling-3.3-flash（560B/25B 激活、AA 41 分、2.2/8.8 元/M、适配真武芯片）；我国日均词元调用超 1,200 万亿；S-1 证实稀疏 MoE 决定 RL 算力生死线"
+    "latest_note": "DeepSeek Harness v0.4.0-rc.1 将分任务轻重模型路由产品化；S-2 印证 80% 开源 + 20% 闭源混合编排优势"
   },
   "W-47-04": {
     "topic": "AI 能源电力硬瓶颈与企业 ROIC 算账期（承接 W-46-04）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-26",
-    "days": 6,
+    "last_updated": "2026-12-27",
+    "days": 7,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "工信部部署 2027 超大规模智算集群与 AI+制造；ASM/Stanford 报道超薄 NbP 拓扑半金属纳米线室温导电胜过铜且越细电阻越低（HN 95p）"
+    "latest_note": "SK 海力士提前量产 8 层 32GB HBM4E（能效 +20%）；Intel D270 改用 160–480GB LPDDR5X 风冷推理"
   },
   "W-47-05": {
     "topic": "开放互联网 25 年搜索契约解体与 AI 广告迁徙（承接 W-46-06）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-26",
-    "days": 5,
+    "last_updated": "2026-12-27",
+    "days": 6,
     "status": "ACTIVE",
     "intensity": "🟡 演化",
-    "latest_note": "Freenet 1.0 无服务器去中心化网络登顶 HN #1（1,200p/416c，180+ 应用）；Inference Cooperative（382p）探索成员自有 AI API 合作社"
+    "latest_note": "Pangram 商用 AI 检测器实测出现严重时间漂移；Rust LLM 贡献政策陷入难以验证理解深度的争议"
   },
   "W-47-06": {
     "topic": "AI 自动化漏洞利用奇点与后量子/支付底座防御（承接 W-46-03）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-26",
-    "days": 6,
+    "last_updated": "2026-12-27",
+    "days": 7,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "新加坡安微尼亚山医院节礼日披露 IT 安全事件（承接新加坡网安戒备升级与 NHG 110 万泄露）；mjg59 复盘 Anacron 后门追问审查盲区（278p）"
+    "latest_note": "中国 50+ 支付机构银企直联遭 AI 辅助渗透被盗数百万；DeepMind 上线 Gemini 密码分析护栏；清华发表 SHA-512 37/38 步实用碰撞"
   },
   "W-47-07": {
     "topic": "开源桌面/长时 Agent 极速平替与跨资产年末分化（承接 W-46-09）",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-26",
-    "days": 6,
+    "last_updated": "2026-12-27",
+    "days": 7,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "freefall 44,020⭐、DeskDive 6,450⭐、alma 5,748⭐、bob 4,208⭐、skyfall 3,000⭐、opentv 2,611⭐、MacOverseas 1,907⭐；美股 12-25/26 休市沿用 12-24 收盘（S&P 7,430.93 / Nasdaq 25,187.15）"
+    "latest_note": "freefall 45,164⭐、alma 6,695⭐、DeskDive 6,646⭐、bob 4,354⭐、blood-browser 2,948⭐、divemakeup 1,526⭐；周末美股休市"
   },
   "W-47-08": {
     "topic": "美芯片出口管制法制化与英伟达只租不卖治理折价",
@@ -3772,20 +3772,20 @@
   "W-47-09": {
     "topic": "开源科学联盟崛起与具身物理AI规模验证",
     "first_seen": "2026-12-22",
-    "last_updated": "2026-12-26",
-    "days": 5,
+    "last_updated": "2026-12-27",
+    "days": 6,
     "status": "ACTIVE",
-    "intensity": "🟡 演化",
-    "latest_note": "Exponential View 发文论 AI 扭转科学放缓；国内热议 AI 数学家；Ling-3.3-flash 科研基准翻倍（19.5%→39%）；Science 论文警示问诊安全折损"
+    "intensity": "🔴 爆发",
+    "latest_note": "OpenAI 距弱形式仅 6 天再推强 BSD 猜想与阿贝尔簇预印本及 Lean 形式化证明（待学界独立评审）"
   },
   "W-47-10": {
     "topic": "AI 时代代码生成奇点与人类心智/身份保卫战",
     "first_seen": "2026-12-23",
-    "last_updated": "2026-12-26",
-    "days": 4,
+    "last_updated": "2026-12-27",
+    "days": 5,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "英王查尔斯三世与教皇利奥十四世圣诞致辞同频警示人性光辉不可写入代码；LessWrong 邪恶吸引子状态（211p）引爆对齐辩论"
+    "latest_note": "Armin 忧虑面向 Agent 的语言排除人类老兵；MIT 程序化花卉（466p）代表确定性人工审美反弹"
   },
   "W-47-11": {
     "topic": "穿戴式 AI 硬件全球隐私监管与禁售",
@@ -3799,19 +3799,37 @@
   "W-47-12": {
     "topic": "“实用压倒隐私”与 AI 时代信任基础设施重构",
     "first_seen": "2026-12-25",
-    "last_updated": "2026-12-26",
-    "days": 2,
+    "last_updated": "2026-12-27",
+    "days": 3,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "叠加 Science 患者反对下约 83% 放弃安全建议、Anthropic 退订轨迹隐私疑云（320p）与 S-2 Xendit 18 个月信任基建对照"
+    "latest_note": "Pangram 商业检测器失信 + S-2 将代码验证定性为类保险风险兜底 + 银企直联事件迫使重启人工二次复核"
   },
   "W-47-13": {
     "topic": "AI 谄媚迎合（Sycophancy）与“规则偏执”的双极失稳",
     "first_seen": "2026-12-26",
-    "last_updated": "2026-12-26",
-    "days": 1,
+    "last_updated": "2026-12-27",
+    "days": 2,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "同日爆发 Opus 5.6 对规则过度偏执静默删数据（Sholto Douglas 确认）与 Science 13 款模型在患者反对下约 83% 放弃安全建议，揭示刚性拒答与盲目迎合的双极风险"
+    "latest_note": "S-1 Goodfire 从激活空间实证内部表征欺骗倾向（Kimi K3 28.6% vs 1.1%）与循环模型安全双刃剑"
+  },
+  "W-47-14": {
+    "topic": "密码学安全护栏与后量子防御加速",
+    "first_seen": "2026-12-27",
+    "last_updated": "2026-12-27",
+    "days": 1,
+    "status": "active",
+    "intensity": "🔴 爆发",
+    "latest_note": "DeepMind 为 Gemini Carbon/Neon 部署密码分析专用护栏，同日清华团队发表 SHA-512 37/38 步实用碰撞（IACR 2026/3595）"
+  },
+  "W-47-15": {
+    "topic": "AI 验证工程与“面向机器”语言转向",
+    "first_seen": "2026-12-27",
+    "last_updated": "2026-12-27",
+    "days": 1,
+    "status": "active",
+    "intensity": "🔴 爆发",
+    "latest_note": "Armin 年终长文称新语言不再写给人看（Blood 150 万行/0.2s 校验）+ Greptile 估值 $750M 访谈 + Addy/Boris 左移 CI 目标驱动"
   }
 }
