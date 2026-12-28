@@ -3831,5 +3831,95 @@
     "status": "active",
     "intensity": "🔴 爆发",
     "latest_note": "Armin 年终长文称新语言不再写给人看（Blood 150 万行/0.2s 校验）+ Greptile 估值 $750M 访谈 + Addy/Boris 左移 CI 目标驱动"
+  },
+  "W-48-01": {
+    "topic": "Anthropic 信任危机与 #DeClaude（承接 W-47-02）",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "Umber Finch 153 查询/136 字段采集曝光并移除 + @centendwiz 控诉封号偷研登 HN 1,386p + 工程师涉杀人删帖"
+  },
+  "W-48-02": {
+    "topic": "AI 驱动漏洞挖掘与供应链连环爆雷（承接 W-47-06/W-47-14）",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "Ansible Galaxy 0-day 入侵回溯 21 天 + Mistral 沙盒泄露 + 怀俄明州 EO 2026-0013 紧急状态 + OpenSSH 10.7 宣布加快发版并推进后量子签名"
+  },
+  "W-48-03": {
+    "topic": "中国《人工智能法（草案）》法典化立法",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "6 章 81 条首次提请十四届全国人大常委会第二十六次会议审议，专设分级分类与“关键人工智能”治理"
+  },
+  "W-48-04": {
+    "topic": "开源多模态视频旗舰与 AI 娱乐商业化",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "Sand.ai 开源 482B MoE 原生音画模型 MAGI-2（30s 1080p）+ Latent Space 披露 Q3 付费微短剧 Top 20 中 18 部为 AI 生成"
+  },
+  "W-48-05": {
+    "topic": "开源反圈地契约 vs “禁开源”监管博弈",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "MITNC-1.1 冲破 25,805⭐ 引入行为条件排除；Hinton 呼吁禁止前沿开源权重以防 2027“AI 切尔诺贝利”"
+  },
+  "W-48-06": {
+    "topic": "Agent 成本账与工具接口精简（承接 W-47-01/W-47-03）",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "腾讯混元 Hy4-Hypa 用 5 接口把仿真成功率拉至 64.7% 且省 66% Token；FastAPI 原生接 MCP；S-2 点明砍多余工具调用大于快解码"
+  },
+  "W-48-07": {
+    "topic": "端侧极小模型与单兵造物奇点（承接 W-47-07）",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🟡 演化",
+    "latest_note": "蚂蚁 DT-OCR-1.0 0.8B 在 OmniDocBench v1.6 达 97.83 分；Greg Brockman 称首次用手机做出 iOS App；alma/blood-browser 续涨"
+  },
+  "W-48-08": {
+    "topic": "国家排他安全架构错位与战略耐心（S-1）",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "WEF × 北约未来学家 Florence Gaub 直指公私协作仍困“临时拼凑”，叠加美古冲突与怀俄明网络紧急状态"
+  },
+  "W-48-09": {
+    "topic": "后训练范式收敛：采样 SFT × 蒸馏 × RL（S-2）",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🟡 演化",
+    "latest_note": "Harvard 2610.02140 用 MCMC 投影重写破解 SFT 遗忘，圆桌拆解其与 OPSD 单步等价性及 Theta 算力误区"
+  },
+  "W-48-10": {
+    "topic": "AI 时代人类灵性与地缘冲击（Dalio + 美古）",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🟡 演化",
+    "latest_note": "Ray Dalio 发布长文称人类发明了“更聪明的新物种”；美军 F-35 空袭哈瓦那港、古巴宣布断交"
   }
 }
