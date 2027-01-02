@@ -3835,29 +3835,29 @@
   "W-48-01": {
     "topic": "Anthropic 信任危机与 #DeClaude（承接 W-47-02）",
     "first_seen": "2026-12-28",
-    "last_updated": "2026-12-30",
-    "days": 3,
+    "last_updated": "2027-01-02",
+    "days": 4,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "叠加“破坏性扫描纸质书（巴拿马计划超 850 吨）”登上微博热搜，同时因 SpaceX 蒸馏事件获审计权，公众与行业信任双线承压。"
+    "latest_note": "CTO Rahul Patil 为 30 个月向 Sift 泄露聊天标题/位置公开致歉（#2），叠加 Dario 欢迎出口管制引发 P(Orwell) 争议（#1/S-2）。"
   },
   "W-48-02": {
     "topic": "AI 驱动漏洞挖掘与供应链连环爆雷（承接 W-47-06/W-47-14）",
     "first_seen": "2026-12-28",
-    "last_updated": "2026-12-30",
-    "days": 3,
+    "last_updated": "2027-01-02",
+    "days": 4,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "Google Gemini 4 代码失窃升级至 FBI 调查且 Helen Toner 质疑权重边界；AI 代理挖出潜伏 26 年 glibc 漏洞 CVE-2026-136270（HN 1,364p），节日安全关站潮发酵。"
+    "latest_note": "法国证件机构 France Titres（ANTS）半年二度遭 AI 驱动攻击潮攻陷（#8），Schneier 确认微软月修破 1,200–1,400（S-1）。"
   },
   "W-48-03": {
     "topic": "中国《人工智能法（草案）》法典化立法",
     "first_seen": "2026-12-28",
-    "last_updated": "2026-12-28",
-    "days": 1,
+    "last_updated": "2027-01-02",
+    "days": 2,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "6 章 81 条首次提请十四届全国人大常委会第二十六次会议审议，专设分级分类与“关键人工智能”治理"
+    "latest_note": "外媒集中聚焦 81 条草案第 74 条“开源开发者免责条款”与境外歧视性限制对等反制权（#6）。"
   },
   "W-48-04": {
     "topic": "开源多模态视频旗舰与 AI 娱乐商业化",
@@ -3871,29 +3871,29 @@
   "W-48-05": {
     "topic": "开源反圈地契约 vs “禁开源”监管博弈",
     "first_seen": "2026-12-28",
-    "last_updated": "2026-12-30",
-    "days": 3,
+    "last_updated": "2027-01-02",
+    "days": 4,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "蚂蚁 LLaDA3.0-Air-Preview 125B MIT 开源；Redwood Research 量化代码泄露追平窗仅约 4 个月，加剧闭源保护与开源生态对撞。"
+    "latest_note": "中国草案护航开源免责（#6）对撞美国出口管制生效（#1）与 S-2 批评华盛顿“反开源急转弯”。"
   },
   "W-48-06": {
     "topic": "Agent 成本账与工具接口精简（承接 W-47-01/W-47-03）",
     "first_seen": "2026-12-28",
-    "last_updated": "2026-12-30",
-    "days": 2,
+    "last_updated": "2027-01-02",
+    "days": 3,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "Beating Neural Nets with Code（HN 270p）与 Unute 形式化 Wasm 编译器确立“开发期用 AI 生成确定性零 Token 代码”的新降本范式。"
+    "latest_note": "Simon Willison 年度总结“工具入环”与“不再有 trivial 问题”（#9），folkbench-mcp 防降智榜单升温（#12）。"
   },
   "W-48-07": {
     "topic": "端侧极小模型与单兵造物奇点（承接 W-47-07）",
     "first_seen": "2026-12-28",
-    "last_updated": "2026-12-30",
-    "days": 3,
+    "last_updated": "2027-01-02",
+    "days": 4,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "yetone/alma（8,256⭐）、blood-browser（5,425⭐）、Bndrwe/bob（5,189⭐）、skyfall（3,396⭐）领跑 GitHub，Ladybird 登陆 Windows，Withings 撤回封禁 GrapheneOS。"
+    "latest_note": "yetone/alma 达 8,713⭐、Trapman 3,248⭐，二手 €105 戴尔旧主机跑通 27B 模型（15 tps）（#12）。"
   },
   "W-48-08": {
     "topic": "国家排他安全架构错位与战略耐心（S-1）",
@@ -3916,20 +3916,20 @@
   "W-48-10": {
     "topic": "AI 时代人类灵性与认知主权（Dalio + 达沃斯/TEDAI）",
     "first_seen": "2026-12-28",
-    "last_updated": "2026-12-30",
-    "days": 3,
+    "last_updated": "2027-01-02",
+    "days": 4,
     "status": "ACTIVE",
     "intensity": "🟡 演化",
-    "latest_note": "S-1 达沃斯 Jon Batiste（47m09s）与 S-2 TEDAI Andrea Colamedici（13m45s）同日发声，从“意义建构”与“认知主权”双面回应技术加速。"
+    "latest_note": "Stewart Brand（access to tools）逝世引发怀念潮（#11），Schneier 点破 AI 缺失“面对面人类互动”（S-1）。"
   },
   "W-48-11": {
     "topic": "2027 资本清算：OpenAI 烧钱、IPO 断崖与补强并购（S-1）",
     "first_seen": "2026-12-29",
-    "last_updated": "2026-12-30",
-    "days": 2,
+    "last_updated": "2027-01-02",
+    "days": 3,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "Azeem Azhar 发布 2026 AI 经济账本：总支出破 $200B，但大企业仅投 0.5%–1% 且仅 5%–7% 报告实质业务回报。"
+    "latest_note": "S-2 复盘 Anthropic $80B 年化营收/美光 87% 毛利率/私人软件信贷 14% 减记；《经济学人》质疑宏观生产率（#10）。"
   },
   "W-48-12": {
     "topic": "消费级平台默许训 AI 与国产算力全栈集结",
@@ -3961,11 +3961,11 @@
   "W-48-15": {
     "topic": "全球 AI 人机边界与主体资格法治同日落地",
     "first_seen": "2026-12-30",
-    "last_updated": "2026-12-30",
-    "days": 1,
+    "last_updated": "2027-01-02",
+    "days": 2,
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
-    "latest_note": "中国最高法 DABUS 终审拒认 AI 发明人、韩国急颁允许公共机构挂断失范 AI 来电指南、加州 AB 1609 于 2027-01-01 生效强制保障真人客服出口。"
+    "latest_note": "欧盟启动 2027 春季版权法修订推动 AI 训练公平报酬（#7），与 2026-12-30 日韩美中红线汇流。"
   },
   "W-48-16": {
     "topic": "具身智能长程任务与扩散 VLM 开源加速",
@@ -3975,5 +3975,32 @@
     "status": "ACTIVE",
     "intensity": "🔴 爆发",
     "latest_note": "小米发布并预告开源 Xiaomi-Robotics-2（自主洗衣叠衣超 25 分钟），蚂蚁开源 LLaDA3.0-Air-Preview 125B 块扩散加速模型。"
+  },
+  "W-48-17": {
+    "topic": "美国芯片出口管制法案生效与全链条追踪执法",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "ECMA 2026 三大子法案不签字自动生效，Amodei 公开力挺，迈入硬件防走私与盟友维保协管周期（#1）。"
+  },
+  "W-48-18": {
+    "topic": "Grok 5 循环架构价格战与消费端条款主权争端",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "1.8T 循环模型 $2/$6 盲测登顶扩至万人内测（#3），同步爆发消费版 ToS“不可撤销永久授权”热议（#4）。"
+  },
+  "W-48-19": {
+    "topic": "AI 自主科研漫游与人类验证带宽危机",
+    "first_seen": "2027-01-02",
+    "last_updated": "2027-01-02",
+    "days": 1,
+    "status": "ACTIVE",
+    "intensity": "🔴 爆发",
+    "latest_note": "OpenAI 允许智能体无目标探索数学构建“张量几何”（#5），学界证实生成理论快于人类理解验证。"
   }
 }
